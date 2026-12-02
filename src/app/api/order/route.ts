@@ -1,12 +1,11 @@
 import { randomInt } from "node:crypto";
 import { products } from "@/lib/catalog";
+import { graphMailConfig, sendGraphMail, shopMailbox } from "@/lib/graph-mail";
 import { cleanContact, renderOrderEmail } from "@/lib/order-message";
 import { estimateLines, isCanTier, type CartLineInput } from "@/lib/pricing";
 import { site } from "@/lib/site";
 
 export const runtime = "nodejs";
-
-const SHOP_EMAIL = process.env.ORDER_TO_EMAIL || site.email;
 
 export async function POST(request: Request) {
   if (!sameOrigin(request)) {
@@ -61,9 +60,7 @@ export async function POST(request: Request) {
     audience: "customer",
   });
 
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.ORDER_FROM_EMAIL;
-  if (!apiKey || !from) {
+  if (!graphMailConfig()) {
     return Response.json(
       {
         ok: false,
@@ -77,10 +74,9 @@ export async function POST(request: Request) {
     );
   }
 
-  const shop = await sendEmail(apiKey, {
-    from,
-    to: [SHOP_EMAIL],
-    reply_to: contactResult.contact.email,
+  const shop = await sendGraphMail({
+    to: shopMailbox,
+    replyTo: contactResult.contact.email,
     subject: `Order estimate ${reference} from ${contactResult.contact.name}`,
     text: shopText,
   });
@@ -98,10 +94,9 @@ export async function POST(request: Request) {
     );
   }
 
-  const copy = await sendEmail(apiKey, {
-    from,
-    to: [contactResult.contact.email],
-    reply_to: SHOP_EMAIL,
+  const copy = await sendGraphMail({
+    to: contactResult.contact.email,
+    replyTo: shopMailbox,
     subject: `We received your MB1Call order estimate ${reference}`,
     text: customerText,
   });
@@ -155,31 +150,5 @@ function sameOrigin(request: Request) {
     return new URL(origin).host === host;
   } catch {
     return false;
-  }
-}
-
-async function sendEmail(
-  apiKey: string,
-  payload: {
-    from: string;
-    to: string[];
-    reply_to: string;
-    subject: string;
-    text: string;
-  },
-) {
-  try {
-    const response = await fetch("https://api.resend.com/emails", {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${apiKey}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(payload),
-      signal: AbortSignal.timeout(12_000),
-    });
-    return { ok: response.ok };
-  } catch {
-    return { ok: false };
   }
 }

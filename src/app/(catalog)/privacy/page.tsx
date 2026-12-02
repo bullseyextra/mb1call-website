@@ -104,9 +104,9 @@ export default function PrivacyPage() {
             <h2 className="font-display text-2xl text-ink">Third-party links</h2>
             <p className="mt-2">
               Product sheets are PDFs from the manufacturer. The order estimate
-              is sent by email from this website. If an email provider delivers
-              that message, they process it only to deliver the email. We are
-              not responsible for the privacy practices of sites we link to.
+              is emailed through Microsoft 365 as info@mb1call.ca. Microsoft
+              processes that message to deliver it. We are not responsible for
+              the privacy practices of sites we link to.
             </p>
           </section>
           <section>

@@ -23,9 +23,30 @@ npm start
 
 ## Order email
 
-Sending an estimate needs two server environment variables. Add `RESEND_API_KEY` on Vercel as a Secret. Set `ORDER_FROM_EMAIL` to a sender on a domain verified in Resend, for example `MB1Call <info@mb1call.ca>`. `ORDER_TO_EMAIL` is optional and defaults to `info@mb1call.ca`.
+mb1call.ca mail is on Microsoft 365. The site sends the estimate with the Microsoft Graph `sendMail` API, as `info@mb1call.ca`, to `info@mb1call.ca`. Reply-To is the customer. A second message tries to copy the customer. Nothing is charged.
 
-See `.env.example`. Do not commit real keys. If the key or from-address is missing, or Resend rejects the send, the order stays in the browser and the page tells the customer to call 204-777-6590 or email info@mb1call.ca.
+On Vercel, add these four values as Secrets (Production and Preview). Do not commit them.
+
+| Name | What it is |
+| --- | --- |
+| `MS_TENANT_ID` | Directory (tenant) ID |
+| `MS_CLIENT_ID` | Application (client) ID |
+| `MS_CLIENT_SECRET` | Client secret value, not the secret ID |
+| `ORDER_SENDER_MAILBOX` | `info@mb1call.ca` |
+
+If any of them is missing, or Microsoft refuses the send, the order stays in the browser. The page tells the customer to call 204-777-6590 or email info@mb1call.ca.
+
+### Set this up in Microsoft (no coding)
+
+These steps follow the current Microsoft Learn guides linked below. You need someone who can register apps and grant admin consent, and someone who can run Exchange Online PowerShell if you lock the app to one mailbox.
+
+1. Open the [Microsoft Entra admin center](https://entra.microsoft.com) and go to **Identity > Applications > App registrations > New registration**. Name it something like “MB1Call website orders”. Choose **Accounts in this organizational directory only**. You can leave the redirect URI empty. Select **Register**. See [Register an application](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app).
+2. On the app’s **Overview** page, copy **Application (client) ID** into `MS_CLIENT_ID` and **Directory (tenant) ID** into `MS_TENANT_ID`.
+3. Open **API permissions > Add a permission > Microsoft Graph > Application permissions**. Search for **Mail.Send**, check it, and select **Add permissions**. This must be the Application permission, not the Delegated one. See [Get access without a user](https://learn.microsoft.com/en-us/graph/auth-v2-service) and [sendMail](https://learn.microsoft.com/en-us/graph/api/user-sendmail?view=graph-rest-1.0).
+4. On **API permissions**, select **Grant admin consent** for the organization. The Mail.Send row should say **Granted**. If you change permissions later, grant consent again.
+5. Open **Certificates & secrets > Client secrets > New client secret**. Add a description and an expiry. Microsoft limits a secret to **24 months or less** and recommends **less than 12 months**. Select **Add**, then copy the **Value** immediately. That value is `MS_CLIENT_SECRET`. It is not shown again. Write down the expiry and renew the secret before that date, then update Vercel. See [Add and manage app credentials](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-credentials?tabs=client-secret). Microsoft prefers a certificate over a secret for production; this site uses the secret the steps above create.
+6. Set `ORDER_SENDER_MAILBOX` to `info@mb1call.ca`. The mailbox needs an Exchange Online license. The app sends as that mailbox.
+7. Limit the app so it can send only as `info@mb1call.ca`, not as every mailbox in the tenant. A tenant-wide Mail.Send grant can send as anyone. Microsoft’s current way to scope an app is [Exchange Online RBAC for Applications](https://learn.microsoft.com/en-us/exchange/permissions-exo/application-rbac), which replaces application access policies. An Exchange administrator, in Exchange Online PowerShell, creates a management scope for that one mailbox and assigns the role **Application Mail.Send** to this app with that scope. Important: permissions granted in Entra and permissions granted in Exchange are added together. An unscoped Mail.Send consent in Entra is **not** limited by the Exchange scope. If you use the Exchange role assignment, remove the organization-wide Mail.Send consent in Entra so the Exchange scope is what actually applies. The older option, which does limit an Entra Mail.Send grant, is an [application access policy](https://learn.microsoft.com/en-us/graph/auth-limit-mailbox-access): put only `info@mb1call.ca` in a mail-enabled security group, then run `New-ApplicationAccessPolicy` with `AccessRight RestrictAccess` for this app’s client ID. Test with `Test-ApplicationAccessPolicy`. Policy changes can take more than an hour to apply.
 
 The order list is stored in the browser under `mb1call-order-v1`.
 
