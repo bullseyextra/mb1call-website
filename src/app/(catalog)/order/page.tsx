@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import { OrderBuilder } from "@/components/order/OrderBuilder";
+import { OrderStudio } from "@/components/order/OrderStudio";
+import { EstimateNotice } from "@/components/catalog/EstimateNotice";
 import { Container, Eyebrow, Heading, Prose, Section } from "@/components/LayoutBits";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Order estimate",
+  title: "Build an order",
   description:
-    "Build a MB1Call order and see a rough pre-tax product estimate. No payment. MB1Call confirms price, stock, taxes, and shipping. SOPPEC prices effective January 1, 2027.",
+    "Pick SOPPEC paint, flags, and stakes by category, choose a colour and quantity, and watch a rough pre-tax estimate. No payment.",
   path: "/order",
   index: false,
 });
@@ -14,19 +15,22 @@ export const metadata: Metadata = pageMeta({
 export default function OrderPage() {
   return (
     <Section>
-      <Container className="max-w-3xl">
+      <Container>
         <Eyebrow>No payment</Eyebrow>
         <Heading as="h1" className="mt-3">
-          Order estimate
+          Build an order
         </Heading>
         <Prose className="mt-5">
           <p>
-            Choose products in the catalog, then review the line list here. The subtotal is a rough
-            estimate of product only. MB1Call confirms the final price.
+            Choose a category, then a colour and a quantity. The estimate stays on this page. When
+            the list looks right, review it and send it to MB1Call.
           </p>
         </Prose>
         <div className="mt-8">
-          <OrderBuilder />
+          <OrderStudio />
+        </div>
+        <div className="mt-8">
+          <EstimateNotice />
         </div>
       </Container>
     </Section>

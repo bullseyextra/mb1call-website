@@ -12,6 +12,7 @@
       "pricingGroupLabel": "Fluo TP and Pro Marker",
       "summary": "Fluorescent inverted marking paint for construction, surveying, roadworks, and civil engineering, with the patented TP safety cap.",
       "callouts": [
+        "About 12 months on the 2027 can",
         "Patented TP safety cap",
         "Usable down to \u221215\u00b0C, from the manufacturer sheet",
         "Fluorescent, with covering power in a single pass",
@@ -67,8 +68,8 @@
           "swatch": "#7c3aed"
         }
       ],
-      "image": "/media/paint/fluo-tp.png",
-      "imageAlt": "SOPPEC Fluo TP fluorescent marking paint can",
+      "image": "/media/paint/2027/fluo-tp.png",
+      "imageAlt": "2027 SOPPEC Fluo TP marking paint can",
       "sheetHref": "/docs/SOPPEC-INC-FT-FLUO-TP-EN.pdf",
       "sheetLabel": "Fluo TP product sheet (PDF)",
       "pricing": {
@@ -112,45 +113,35 @@
           "id": "141504USCAN",
           "sku": "141504USCAN",
           "name": "Red",
-          "swatch": "#d0121a",
-          "image": "/media/paint/pro-marker-red.png",
-          "imageAlt": "SOPPEC Pro Marker red can"
+          "swatch": "#d0121a"
         },
         {
           "id": "141502USCAN",
           "sku": "141502USCAN",
           "name": "Yellow",
-          "swatch": "#ffe14a",
-          "image": "/media/paint/pro-marker-yellow.png",
-          "imageAlt": "SOPPEC Pro Marker yellow can"
+          "swatch": "#ffe14a"
         },
         {
           "id": "141500USCAN",
           "sku": "141500USCAN",
           "name": "White",
-          "swatch": "#f4f1ea",
-          "image": "/media/paint/pro-marker-white.png",
-          "imageAlt": "SOPPEC Pro Marker white can"
+          "swatch": "#f4f1ea"
         },
         {
           "id": "141503USCAN",
           "sku": "141503USCAN",
           "name": "Black",
-          "swatch": "#1a1a1a",
-          "image": "/media/paint/pro-marker-black.png",
-          "imageAlt": "SOPPEC Pro Marker black can"
+          "swatch": "#1a1a1a"
         },
         {
           "id": "141507USCAN",
           "sku": "141507USCAN",
           "name": "Grey",
-          "swatch": "#8e8e93",
-          "image": "/media/paint/pro-marker-grey.png",
-          "imageAlt": "SOPPEC Pro Marker grey can"
+          "swatch": "#8e8e93"
         }
       ],
-      "image": "/media/paint/pro-marker-red.png",
-      "imageAlt": "SOPPEC Pro Marker marking paint can",
+      "image": "/media/paint/2027/pro-marker.png",
+      "imageAlt": "2027 SOPPEC Pro Marker can",
       "sheetHref": "/docs/SOPPEC-INC-FT-PRO-MARKER-EN.pdf",
       "sheetLabel": "Pro Marker product sheet (PDF)",
       "pricing": {
@@ -178,6 +169,7 @@
       "pricingGroupLabel": "Fluo TP Hydro",
       "summary": "Fluorescent marking paint in the Fluo TP Hydro range. Orange and pink are on the 2027 Canada list.",
       "callouts": [
+        "Water-based, about 12 months on the 2027 can",
         "Fluorescent construction marking aerosol"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
@@ -211,7 +203,9 @@
           "fivePallets": 602,
           "tenPallets": 581
         }
-      }
+      },
+      "image": "/media/paint/2027/fluo-tp-hydro.png",
+      "imageAlt": "2027 SOPPEC Fluo TP Hydro can"
     },
     {
       "id": "ideal-spray",
@@ -242,17 +236,13 @@
           "id": "141825USCANCO",
           "sku": "141825USCANCO",
           "name": "Pink",
-          "swatch": "#ff4fa3",
-          "image": "/media/paint/ideal-spray-pink.png",
-          "imageAlt": "SOPPEC Ideal Spray pink can"
+          "swatch": "#ff4fa3"
         },
         {
           "id": "141813USCANCO",
           "sku": "141813USCANCO",
           "name": "Red",
-          "swatch": "#d0121a",
-          "image": "/media/paint/ideal-spray-red.png",
-          "imageAlt": "SOPPEC Ideal Spray red can"
+          "swatch": "#d0121a"
         },
         {
           "id": "141816USCANCO",
@@ -285,8 +275,8 @@
           "swatch": "#f4f1ea"
         }
       ],
-      "image": "/media/paint/ideal-spray-pink.png",
-      "imageAlt": "SOPPEC Ideal Spray fluorescent marking paint can",
+      "image": "/media/paint/2027/ideal-spray.png",
+      "imageAlt": "2027 SOPPEC Ideal Spray can",
       "sheetHref": "/docs/SOPPEC-INC-FT-IDEAL-SPRAY-EN.pdf",
       "sheetLabel": "Ideal Spray product sheet (PDF)",
       "pricing": {
@@ -314,6 +304,7 @@
       "pricingGroupLabel": "S-Mark",
       "summary": "S-Mark construction paint in standard white and black plus fluorescent colours.",
       "callouts": [
+        "About 6 months on the 2027 can",
         "Construction marking aerosol"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
@@ -383,7 +374,9 @@
           "fivePallets": 583,
           "tenPallets": 562
         }
-      }
+      },
+      "image": "/media/paint/2027/s-mark.png",
+      "imageAlt": "2027 SOPPEC S-Mark can"
     },
     {
       "id": "mark-and-go",
@@ -396,6 +389,7 @@
       "pricingGroupLabel": "Mark & Go",
       "summary": "Construction and utility marking paint in the Mark & Go range.",
       "callouts": [
+        "Chalk-based temporary mark, under 1 month on the 2027 can",
         "Construction marking aerosol"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
@@ -459,7 +453,9 @@
           "fivePallets": 583,
           "tenPallets": 562
         }
-      }
+      },
+      "image": "/media/paint/2027/mark-and-go.png",
+      "imageAlt": "2027 SOPPEC Mark and Go can"
     },
     {
       "id": "protect-mark",
@@ -499,7 +495,9 @@
           "fivePallets": 716,
           "tenPallets": 690
         }
-      }
+      },
+      "image": "/media/paint/2027/protect-mark.png",
+      "imageAlt": "2027 SOPPEC Protect Mark can"
     },
     {
       "id": "fluo-marker",
@@ -512,6 +510,7 @@
       "pricingGroupLabel": "Fluo Marker",
       "summary": "Fluorescent forestry marking paint.",
       "callouts": [
+        "About 4 years on the 2027 can",
         "Forestry marking aerosol"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
@@ -575,7 +574,9 @@
           "fivePallets": 780,
           "tenPallets": 751
         }
-      }
+      },
+      "image": "/media/paint/2027/fluo-marker.png",
+      "imageAlt": "2027 SOPPEC Fluo Marker forestry can"
     },
     {
       "id": "strong-marker",
@@ -588,6 +589,7 @@
       "pricingGroupLabel": "Strong Marker",
       "summary": "Strong Marker forestry paint, including a light blue.",
       "callouts": [
+        "About 6 years or more on the 2027 can",
         "Forestry marking aerosol"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
@@ -651,7 +653,9 @@
           "fivePallets": 894,
           "tenPallets": 861
         }
-      }
+      },
+      "image": "/media/paint/2027/strong-marker.png",
+      "imageAlt": "2027 SOPPEC Strong Marker forestry can"
     },
     {
       "id": "standard-marker",
@@ -664,6 +668,7 @@
       "pricingGroupLabel": "Standard Marker",
       "summary": "Standard forestry marking paint in blue, yellow, black, red, and green.",
       "callouts": [
+        "About 2 years on the 2027 can",
         "Forestry marking aerosol"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
@@ -715,7 +720,9 @@
           "fivePallets": 728,
           "tenPallets": 701
         }
-      }
+      },
+      "image": "/media/paint/2027/standard-marker.png",
+      "imageAlt": "2027 SOPPEC Standard Marker forestry can"
     },
     {
       "id": "wlt-marker",
@@ -728,6 +735,7 @@
       "pricingGroupLabel": "WLT Marker",
       "summary": "WLT Marker forestry paint in white, dark blue, pink, and light blue.",
       "callouts": [
+        "Wet log tree marker, about 6 months on the 2027 can",
         "Forestry marking aerosol"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
@@ -773,7 +781,9 @@
           "fivePallets": 894,
           "tenPallets": 861
         }
-      }
+      },
+      "image": "/media/paint/2027/wlt-marker.png",
+      "imageAlt": "2027 SOPPEC WLT Marker can"
     },
     {
       "id": "tracing",
@@ -850,7 +860,9 @@
           "fivePallets": 899,
           "tenPallets": 865
         }
-      }
+      },
+      "image": "/media/paint/2027/tracing.png",
+      "imageAlt": "2027 SOPPEC Tracing 500 ml line-marking can"
     },
     {
       "id": "ral-premium",
@@ -958,7 +970,9 @@
           "fivePallets": 785,
           "tenPallets": 757
         }
-      }
+      },
+      "image": "/media/paint/2027/ral-premium.png",
+      "imageAlt": "2027 SOPPEC RAL Premium touch-up can, RAL 1003"
     },
     {
       "id": "zinc-matt-97",
@@ -1001,7 +1015,9 @@
           "fivePallets": 1117,
           "tenPallets": 1075
         }
-      }
+      },
+      "image": "/media/paint/2027/zinc-matt-97.png",
+      "imageAlt": "2027 SOPPEC Galva Zinc Matt 97% can"
     },
     {
       "id": "zinc-alu-gloss",

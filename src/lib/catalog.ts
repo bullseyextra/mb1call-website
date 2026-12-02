@@ -64,8 +64,8 @@ export const categories: readonly Category[] = [
     title: "Construction & utility marking",
     summary:
       "SOPPEC inverted marking paint for construction, surveying, utilities, and roadworks. Fluorescent and standard colours, including Fluo TP, Pro Marker, and Ideal Spray.",
-    image: "/media/paint/all-cans.png",
-    imageAlt: "SOPPEC marking paint cans stocked by MB1Call",
+    image: "/media/paint/2027/construction.png",
+    imageAlt: "2027 SOPPEC construction marking cans: S-Mark, Fluo TP Hydro, Fluo TP, Pro Marker, and Ideal Spray",
   },
   {
     id: "forestry",
@@ -74,6 +74,8 @@ export const categories: readonly Category[] = [
     title: "Forestry marking",
     summary:
       "SOPPEC forestry aerosols: Fluo Marker, Strong Marker, Standard Marker, and WLT Marker.",
+    image: "/media/paint/2027/forestry.png",
+    imageAlt: "2027 SOPPEC forestry cans: Standard Marker, Fluo Marker, Strong Marker, and WLT Marker",
   },
   {
     id: "line",
@@ -81,6 +83,8 @@ export const categories: readonly Category[] = [
     navLabel: "Line marking",
     title: "Line marking",
     summary: "SOPPEC Tracing line-marking paint in 500 ml cans.",
+    image: "/media/paint/2027/tracing.png",
+    imageAlt: "2027 SOPPEC Tracing 500 ml line-marking can",
   },
   {
     id: "colours",
@@ -89,6 +93,8 @@ export const categories: readonly Category[] = [
     title: "RAL, Galva, and primer",
     summary:
       "RAL Premium touch-up colours, Galva zinc coatings, and Primer 500 ml.",
+    image: "/media/paint/2027/colours.png",
+    imageAlt: "2027 SOPPEC RAL 1003 touch-up can and Galva Zinc Matt 97% can",
   },
   {
     id: "accessories",

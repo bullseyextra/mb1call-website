@@ -66,7 +66,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/cart",
-        destination: "/order",
+        destination: "/order/review",
         permanent: false,
       },
       {

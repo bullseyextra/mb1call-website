@@ -39,6 +39,7 @@ function AddForm({ product }: { product: Product }) {
 
   const previewLine =
     preview.ok ? preview.estimate.lines.find((line) => line.variantId === variantId) : undefined;
+  const alreadyInOrder = lines.find((line) => line.variantId === variantId)?.quantity ?? 0;
 
   function add(event: React.FormEvent) {
     event.preventDefault();
@@ -140,26 +141,27 @@ function AddForm({ product }: { product: Product }) {
         />
       </label>
 
-      {caseSize && palletCans ? (
-        <div className="flex flex-wrap gap-2">
-          <QtyButton onClick={() => setQuantity(1)}>1 can</QtyButton>
-          <QtyButton onClick={() => setQuantity(caseSize)}>1 case ({caseSize})</QtyButton>
-          <QtyButton onClick={() => setQuantity(palletCans)}>
-            1 pallet ({palletCans.toLocaleString("en-CA")})
-          </QtyButton>
-        </div>
+      {product.pricing.mode === "cans" && caseSize && palletCans ? (
+        <PackButtons
+          breaks={product.pricing.breaks}
+          caseSize={caseSize}
+          palletCans={palletCans}
+          onPick={setQuantity}
+        />
       ) : null}
 
       {previewLine ? (
         <p className="text-sm text-ink-3">
           {previewLine.priced && previewLine.unitCents !== null && previewLine.lineCents !== null ? (
             <>
-              After this add, the line is {formatCAD(previewLine.unitCents)} per {product.unitLabel}.{" "}
-              {formatCount(previewLine.quantity, product.unitLabel)}{" "}
-              {previewLine.quantity === 1 ? "comes" : "come"} to{" "}
+              {alreadyInOrder > 0
+                ? `Already in the order: ${formatCount(alreadyInOrder, product.unitLabel)}. Adding this again makes it `
+                : "This add is "}
+              {formatCount(previewLine.quantity, product.unitLabel)} at {formatCAD(previewLine.unitCents)} per{" "}
+              {product.unitLabel},{" "}
               <strong className="text-ink">{formatCAD(previewLine.lineCents)}</strong>.{" "}
-              {product.pricingGroupLabel} would total{" "}
-              {formatCount(previewLine.groupQuantity, product.unitLabel)}, which is the{" "}
+              {product.pricingGroupLabel} would be{" "}
+              {formatCount(previewLine.groupQuantity, product.unitLabel)}, the{" "}
               {previewLine.tierLabel.toLowerCase()} rate.
             </>
           ) : (
@@ -176,10 +178,10 @@ function AddForm({ product }: { product: Product }) {
           Add to order
         </button>
         <Link
-          href="/order"
+          href="/order/review"
           className="inline-flex min-h-11 items-center rounded-full border border-line px-5 py-2.5 text-sm font-semibold hover:border-brand"
         >
-          View order
+          Review order
         </Link>
       </div>
       {message ? (
@@ -191,20 +193,41 @@ function AddForm({ product }: { product: Product }) {
   );
 }
 
-function QtyButton({
-  children,
-  onClick,
+function PackButtons({
+  breaks,
+  caseSize,
+  palletCans,
+  onPick,
 }: {
-  children: React.ReactNode;
-  onClick: () => void;
+  breaks: { unit: number; case: number; tenCases: number; pallet: number };
+  caseSize: number;
+  palletCans: number;
+  onPick: (quantity: number) => void;
 }) {
+  const tenCases = caseSize * 10;
+  const options = [
+    { quantity: 1, label: "1 can", price: breaks.unit },
+    { quantity: caseSize, label: `1 case (${caseSize})`, price: breaks.case },
+    { quantity: tenCases, label: `10 cases (${tenCases})`, price: breaks.tenCases },
+    {
+      quantity: palletCans,
+      label: `1 pallet (${palletCans.toLocaleString("en-CA")})`,
+      price: breaks.pallet,
+    },
+  ];
   return (
-    <button
-      type="button"
-      onClick={onClick}
-      className="rounded-full border border-line px-3 py-2 text-sm font-semibold hover:border-brand"
-    >
-      {children}
-    </button>
+    <div className="flex flex-wrap gap-2">
+      {options.map((option) => (
+        <button
+          key={option.quantity}
+          type="button"
+          onClick={() => onPick(option.quantity)}
+          className="rounded-2xl border border-line px-3 py-2 text-left text-sm font-semibold hover:border-brand"
+        >
+          <span className="block">{option.label}</span>
+          <span className="block text-xs text-brand">{formatCAD(option.price)} / can</span>
+        </button>
+      ))}
+    </div>
   );
 }
