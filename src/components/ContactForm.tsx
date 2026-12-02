@@ -57,7 +57,7 @@ export function ContactForm() {
       </label>
       <p className="text-sm text-muted">
         This opens an email to {site.email}. No payment is collected on this
-        site. For a structured order, use the order form.
+        site. For a line-item estimate, use the order builder.
       </p>
       <button
         type="submit"

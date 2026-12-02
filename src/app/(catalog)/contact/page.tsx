@@ -29,17 +29,12 @@ export default function ContactPage() {
           </p>
           <p>
             Questions, colour help, or a bulk order—the team replies from the
-            shop. We pride ourselves on fast, knowledgeable service. There is no
-            online payment on this site.
+            shop. There is no online payment. For a line-item estimate, use the
+            order builder.
           </p>
         </Prose>
         <div className="mt-8 flex flex-wrap gap-3">
-          <ButtonLink href={site.jotforms.info} external>
-            Information request
-          </ButtonLink>
-          <ButtonLink href={site.jotforms.order} external>
-            Make an order
-          </ButtonLink>
+          <ButtonLink href="/order">Build an order</ButtonLink>
           <ButtonLink href="/shop" variant="outline">
             Product information
           </ButtonLink>

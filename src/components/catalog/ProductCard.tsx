@@ -1,0 +1,57 @@
+import Link from "next/link";
+import { ProductVisual } from "@/components/catalog/ProductVisual";
+import { Swatch } from "@/components/catalog/Swatch";
+import { singleUnitCents, type Product } from "@/lib/catalog";
+import { formatCAD } from "@/lib/money";
+
+export function ProductCard({ product }: { product: Product }) {
+  const unit = singleUnitCents(product);
+  const swatches = product.variants.slice(0, 8);
+  const extra = product.variants.length - swatches.length;
+  return (
+    <article id={product.sectionId} className="flex h-full flex-col overflow-hidden rounded-3xl bg-cream ring-1 ring-line card-shadow">
+      <Link href={`/products/${product.slug}`} className="block">
+        <ProductVisual product={product} />
+      </Link>
+      <div className="flex flex-1 flex-col p-5">
+        <div className="flex flex-wrap items-center gap-2">
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand">
+            {product.brand}
+          </p>
+          {product.badge ? (
+            <span className="rounded-full bg-brand-soft px-2 py-0.5 text-xs font-semibold text-brand">
+              {product.badge}
+            </span>
+          ) : null}
+        </div>
+        <h2 className="mt-2 font-display text-3xl">
+          <Link href={`/products/${product.slug}`} className="hover:text-brand">
+            {product.name}
+          </Link>
+        </h2>
+        <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-3">{product.summary}</p>
+        {product.variants.length > 1 ? (
+          <ul className="mt-4 flex flex-wrap gap-2" aria-label="Colours">
+            {swatches.map((variant) => (
+              <li key={variant.id} title={variant.name}>
+                <Swatch hex={variant.swatch} />
+                <span className="sr-only">{variant.name}</span>
+              </li>
+            ))}
+            {extra > 0 ? <li className="text-xs text-muted">+{extra}</li> : null}
+          </ul>
+        ) : null}
+        <p className="mt-4 text-sm text-ink-3">{product.packSummary}</p>
+        <p className="mt-3 font-semibold">
+          {unit === null ? "Price on request" : `${formatCAD(unit)} / ${product.unitLabel}`}
+        </p>
+        <Link
+          href={`/products/${product.slug}`}
+          className="mt-4 inline-flex min-h-11 items-center self-start rounded-full border border-line px-4 py-2 text-sm font-semibold hover:border-brand hover:text-brand"
+        >
+          {product.variants.length > 1 ? "Choose colour and quantity" : "View and add"}
+        </Link>
+      </div>
+    </article>
+  );
+}

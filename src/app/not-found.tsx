@@ -9,8 +9,8 @@ export default function NotFound() {
       </p>
       <h1 className="mt-3 font-display text-5xl">That page is not here</h1>
       <p className="mx-auto mt-4 max-w-md text-ink-3">
-        The catalog lives under Shop. If you were looking for a cart or
-        checkout, this site does not have one—send an order request instead.
+        The catalog lives under Shop. An order estimate is at Order. There is
+        no payment on this site.
       </p>
       <div className="mt-8 flex justify-center gap-3">
         <ButtonLink href="/">Home</ButtonLink>

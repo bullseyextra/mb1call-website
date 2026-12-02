@@ -1,4 +1,5 @@
-import { categories, site } from "@/lib/site";
+import { categories } from "@/lib/catalog";
+import { site } from "@/lib/site";
 
 export function JsonLd() {
   const businessId = `${site.url}/#business`;
@@ -67,7 +68,7 @@ export function JsonLd() {
             "@type": "Offer",
             itemOffered: {
               "@type": "Product",
-              name: category.name,
+              name: category.title,
               description: category.summary,
               url: new URL(category.href, site.url).toString(),
             },

@@ -48,9 +48,11 @@ export default function PrivacyPage() {
               <li>Request a price list or product information</li>
             </ul>
             <p className="mt-3">
-              That can include your name, email address, phone number, shipping
-              address, company name, and any other details you choose to send.
-              This site does not run an account, cart, or online payment flow.
+              That can include your name, email address, phone number, company
+              name, and any other details you choose to send. The order builder
+              keeps the product list in your browser until you send it or clear
+              it. Sending an estimate emails that list to MB1Call. This site
+              does not take payment.
             </p>
           </section>
           <section>
@@ -93,17 +95,18 @@ export default function PrivacyPage() {
             <h2 className="font-display text-2xl text-ink">Cookies</h2>
             <p className="mt-2">
               This marketing site does not depend on advertising cookies. Your
-              browser may still store a small amount of technical data needed to
-              load pages. You can control cookies in your browser settings.
+              browser stores the order list locally so it is still there if you
+              leave and come back. You can clear it from the order page or from
+              your browser settings.
             </p>
           </section>
           <section>
             <h2 className="font-display text-2xl text-ink">Third-party links</h2>
             <p className="mt-2">
-              Order and information requests currently open on Jotform. Product
-              sheets and the price list are PDFs. We are not responsible for the
-              privacy practices of those third-party sites. Review their
-              policies if you submit information there.
+              Product sheets are PDFs from the manufacturer. The order estimate
+              is sent by email from this website. If an email provider delivers
+              that message, they process it only to deliver the email. We are
+              not responsible for the privacy practices of sites we link to.
             </p>
           </section>
           <section>

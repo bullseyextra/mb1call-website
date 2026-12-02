@@ -10,8 +10,9 @@ import {
   Prose,
   Section,
 } from "@/components/LayoutBits";
+import { getProduct, products } from "@/lib/catalog";
 import { canonicalUrl, pageMeta, pageSeo } from "@/lib/seo";
-import { media, paintLines, site } from "@/lib/site";
+import { media, site } from "@/lib/site";
 
 const pagePath = pageSeo.whereToBuySoppec.path;
 const pageUrl = canonicalUrl(pagePath);
@@ -46,7 +47,7 @@ const faqs = [
     question: "Is Soppec Fluo TP still available in Canada?",
     segments: [
       {
-        text: "Yes, MB1Call stocks Soppec Fluo TP in seven fluorescent colours. The colours are pink, red, orange, yellow, blue, green and purple, and we ship across Canada.",
+        text: "Yes. MB1Call stocks SOPPEC Fluo TP in seven fluorescent colours: pink, red, orange, yellow, green, blue, and violet. We ship across Canada.",
       },
     ],
   },
@@ -70,7 +71,7 @@ const faqs = [
     question: "How many cans are in a case?",
     segments: [
       {
-        text: "A case of Soppec marking paint holds 12 cans, and a pallet holds 76 cases. The minimum order is one case.",
+        text: "SOPPEC marking aerosols are packed 12 cans to a case and 76 cases to a pallet. RAL Premium and Galva touch-up paints are packed 6 to a case and 168 cases to a pallet. You can estimate single cans, cases, or pallets. MB1Call confirms what can ship.",
       },
     ],
   },
@@ -86,14 +87,14 @@ const faqs = [
     question: "How do I get pricing or an estimate?",
     segments: [
       {
-        text: `Current prices are on ${site.name}'s 2026 retail price list, with lower per-case pricing at 10+ cases, pallet and 5+ pallet levels. See the `,
+        text: "Paint estimates use SOPPEC's minimum suggested resale, effective January 1, 2027, with breaks for a single can, a case, 10 or more cases, a pallet, 5 or more pallets, and 10 or more pallets. See the ",
       },
-      { text: "price list", href: "/price-list" },
+      { text: "price page", href: "/price-list" },
       {
-        text: ". For an estimate that includes shipping, send an ",
+        text: " or build an ",
       },
-      { text: "order request", href: site.jotforms.order, external: true },
-      { text: "." },
+      { text: "order estimate", href: "/order" },
+      { text: ". Shipping and taxes are extra, and MB1Call confirms the final price." },
     ],
   },
   {
@@ -113,74 +114,32 @@ function faqAnswerText(faq: Faq) {
 const carriedLines = [
   {
     slug: "fluo-tp",
-    body: "Fluo TP is Soppec's fluorescent inverted marking paint. It comes in seven colours: pink, red, orange, yellow, blue, green and purple. The manufacturer rates it for use down to \u221215\u00B0C, says marks can last up to 12 months depending on conditions, and says marks are visible from more than 50 m.",
+    body: "Fluo TP is SOPPEC's fluorescent inverted marking paint. It comes in seven colours: pink, red, orange, yellow, green, blue, and violet. The manufacturer sheet rates it for use down to −15°C.",
   },
   {
     slug: "pro-marker",
     body: "Pro Marker comes in red, yellow, white, black and grey.",
   },
   {
-    slug: "ideal-spray-360",
-    body: "Ideal Spray 360\u00B0 comes in pink and orange.",
-  },
-] as const;
-
-const requestLines = [
-  {
-    name: "Fluo Marker",
-    description: "Soppec Fluo Marker for forestry, supplied on request.",
-  },
-  {
-    name: "Line tracer paint",
-    description: "Soppec line tracer paint, supplied on request.",
-  },
-  {
-    name: "Galva Zinc",
-    description: "Soppec Galva Zinc, supplied on request.",
-  },
-  {
-    name: "RAL Premium Acrylic",
-    description: "Soppec RAL Premium Acrylic, supplied on request.",
-  },
-  {
-    name: "Primer",
-    description: "Soppec Primer, supplied on request.",
-  },
-  {
-    name: "Duo",
-    description: "Soppec Duo, supplied on request.",
-  },
-  {
-    name: "Long and short marking wands",
-    description: "Soppec long and short marking wands, supplied on request.",
-  },
-  {
-    name: "Pin flags",
-    description:
-      'Standard 21" pin flags with a 4\u00D75" flag, in bundles of 100 and cases of 10 bundles. 30" pin flags are available on request.',
-  },
-  {
-    name: "Survey stakes",
-    description:
-      'Survey stakes in bundles of 50: 48" unpainted, 24" unpainted, and 48" pink-dipped.',
+    slug: "ideal-spray",
+    body: "Ideal Spray comes in pink, red, orange, yellow, green, blue, and white, and sprays in any position.",
   },
 ] as const;
 
 function paintLine(slug: (typeof carriedLines)[number]["slug"]) {
-  const line = paintLines.find((item) => item.slug === slug);
-  if (!line) {
+  const line = getProduct(slug);
+  if (!line?.image) {
     throw new Error(`Unknown paint line: ${slug}`);
   }
-  return line;
+  return { ...line, image: line.image };
 }
 
-const catalogItems = [
-  ...carriedLines.map((item) => ({
-    name: paintLine(item.slug).name,
-    description: item.body,
-  })),
-  ...requestLines,
-];
+const catalogItems = products
+  .filter((product) => product.inSoppecList || product.category === "flags" || product.category === "stakes")
+  .map((product) => ({
+    name: product.brand === "SOPPEC" ? `SOPPEC ${product.name}` : product.name,
+    description: product.summary,
+  }));
 
 const crumbs = [
   { name: "Home", path: "/" },
@@ -326,9 +285,7 @@ function FaqAnswer({ faq }: { faq: Faq }) {
 function OrderActions({ onDark = false }: { onDark?: boolean }) {
   return (
     <div className="flex flex-wrap gap-3">
-      <ButtonLink href={site.jotforms.order} external>
-        Send an order request
-      </ButtonLink>
+      <ButtonLink href="/order">Build an order estimate</ButtonLink>
       <ButtonLink
         href={`tel:${site.phoneTel}`}
         variant={onDark ? "ghost" : "outline"}
@@ -336,12 +293,8 @@ function OrderActions({ onDark = false }: { onDark?: boolean }) {
       >
         Call the Winnipeg desk {site.phoneDisplay}
       </ButtonLink>
-      <ButtonLink
-        href={site.priceList.href}
-        variant={onDark ? "ghost" : "outline"}
-        external
-      >
-        Download the 2026 price list
+      <ButtonLink href="/price-list" variant={onDark ? "ghost" : "outline"}>
+        See prices
       </ButtonLink>
     </div>
   );
@@ -439,7 +392,7 @@ export default function WhereToBuySoppecPage() {
                 >
                   <Image
                     src={line.image}
-                    alt={line.imageAlt}
+                    alt={line.imageAlt ?? line.name}
                     width={600}
                     height={900}
                     className="mx-auto h-40 w-auto object-contain"
@@ -449,22 +402,27 @@ export default function WhereToBuySoppecPage() {
                     {item.body}
                   </p>
                   <div className="mt-4">
-                    <ColorDots colors={line.colors} />
+                    <ColorDots colors={line.variants.map((variant) => variant.name)} />
                   </div>
                 </li>
               );
             })}
           </ul>
           <div className="mt-6 rounded-3xl bg-cream p-6 ring-1 ring-line">
-            <h3 className="font-display text-2xl">
-              Other Soppec lines on request
-            </h3>
+            <h3 className="font-display text-2xl">The rest of the 2027 list</h3>
             <p className="mt-3 max-w-3xl leading-relaxed text-ink-3">
-              We can also supply other Soppec products, including Fluo Marker
-              for forestry, line tracer paint, Galva Zinc, RAL Premium Acrylic,
-              Primer, and Duo, long and short marking wands. Ask us about these
-              when you send your request.
+              Forestry, line marking, RAL and Galva colours, primer, and accessories are in the
+              catalog, with their own pages. Pin flags and survey stakes keep their 2026 retail
+              prices.
             </p>
+            <ul className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
+              <li><TextLink href="/forestry">Forestry</TextLink></li>
+              <li><TextLink href="/line-marking">Line marking</TextLink></li>
+              <li><TextLink href="/colours">Colours</TextLink></li>
+              <li><TextLink href="/accessories">Accessories</TextLink></li>
+              <li><TextLink href="/pin-flags">Pin flags</TextLink></li>
+              <li><TextLink href="/survey-stakes">Survey stakes</TextLink></li>
+            </ul>
           </div>
         </Container>
       </Section>
@@ -489,23 +447,18 @@ export default function WhereToBuySoppecPage() {
             <Heading>Buying by the case or pallet</Heading>
             <Prose className="mt-5">
               <p>
-                A case of Soppec marking paint holds 12 cans. A pallet holds 76
-                cases.
+                SOPPEC marking aerosols are packed 12 cans to a case and 76 cases to a pallet.
+                RAL Premium and Galva are packed 6 cans to a case and 168 cases to a pallet.
               </p>
               <p>
-                The minimum order is one case. Pallets can mix products and
-                colours, so one pallet can hold Fluo TP, Pro Marker and Ideal
-                Spray 360&deg; together.
+                You can estimate a single can, a case, or a pallet. Cans in the same range are
+                added together, including every colour, and one rate applies to all of them.
+                Fluo TP and Pro Marker share a range.
               </p>
               <p>
-                Pricing is tiered by quantity on a single order: per case, 10
-                or more cases, per pallet, and 5 or more pallets. The more you
-                order at once, the lower the per-case price.
-              </p>
-              <p>
-                We don&apos;t list prices on this page so they never go out of
-                date. Current figures are on the{" "}
-                <TextLink href="/price-list">2026 retail price list</TextLink>.
+                The breaks are single can, case, 10 or more cases, pallet, 5 or more pallets, and
+                10 or more pallets. Suggested resale prices are effective January 1, 2027. See the{" "}
+                <TextLink href="/price-list">price page</TextLink> or open a product.
               </p>
             </Prose>
           </div>
@@ -533,29 +486,22 @@ export default function WhereToBuySoppecPage() {
           <div>
             <Heading>How to order</Heading>
             <Prose className="mt-5">
-              <p>We don&apos;t have an online cart. Ordering takes three steps.</p>
+              <p>There is no payment on this site. Ordering takes three steps.</p>
             </Prose>
             <ol className="mt-6 max-w-3xl list-decimal space-y-4 pl-5 text-ink-3">
               <li>
                 <strong className="text-ink">Choose what you need.</strong> Pick
-                the line, colours and number of cases or pallets.
+                the line, colour, and quantity. The page shows a rough product estimate.
               </li>
               <li>
-                <strong className="text-ink">Send your request.</strong> Use the{" "}
-                <TextLink href={site.jotforms.order} external>
-                  order request form
-                </TextLink>
-                , call{" "}
-                <TextLink href={`tel:${site.phoneTel}`}>
-                  {site.phoneDisplay}
-                </TextLink>{" "}
-                or email{" "}
+                <strong className="text-ink">Send the estimate.</strong> Use the{" "}
+                <TextLink href="/order">order builder</TextLink>, call{" "}
+                <TextLink href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</TextLink> or email{" "}
                 <TextLink href={`mailto:${site.email}`}>{site.email}</TextLink>.
               </li>
               <li>
-                <strong className="text-ink">Get your estimate.</strong> We
-                confirm stock and send an estimate that includes shipping or
-                delivery.
+                <strong className="text-ink">We confirm it.</strong> MB1Call checks stock and
+                replies with final pricing. Taxes and shipping are extra.
               </li>
             </ol>
             <Prose className="mt-6">
