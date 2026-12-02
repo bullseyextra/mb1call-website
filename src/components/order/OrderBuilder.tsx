@@ -4,6 +4,7 @@ import { FormEvent, useState } from "react";
 import Link from "next/link";
 import { useCart } from "@/components/cart/CartProvider";
 import { EstimateNotice } from "@/components/catalog/EstimateNotice";
+import { LineThumb } from "@/components/catalog/LineThumb";
 import { getVariant } from "@/lib/catalog";
 import { formatCAD, formatCount } from "@/lib/money";
 import { ESTIMATE_DISCLAIMER } from "@/lib/order-message";
@@ -80,13 +81,13 @@ export function OrderBuilder() {
         <div className="rounded-3xl bg-cream p-6 ring-1 ring-line">
           <h2 className="font-display text-3xl">Your order is empty</h2>
           <p className="mt-2 text-ink-3">
-            Pick a colour and quantity from the catalog. The estimate updates as you add lines.
+            Pick a colour and quantity in the order builder. The estimate updates as you add lines.
           </p>
           <Link
-            href="/shop"
+            href="/order"
             className="mt-5 inline-flex min-h-11 items-center rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-night"
           >
-            Browse the catalog
+            Build an order
           </Link>
         </div>
       ) : (
@@ -97,14 +98,19 @@ export function OrderBuilder() {
             return (
               <li key={line.variantId} className="rounded-3xl bg-cream p-5 ring-1 ring-line">
                 <div className="flex flex-wrap items-start justify-between gap-3">
-                  <div>
+                  <div className="flex min-w-0 items-center gap-3">
+                    <LineThumb variantId={line.variantId} />
+                    <div>
                     <h2 className="font-display text-2xl">
                       {line.productName}
-                      <span className="text-ink-3"> · {line.variantName}</span>
+                      {line.variantName === line.productName ? null : (
+                        <span className="text-ink-3"> · {line.variantName}</span>
+                      )}
                     </h2>
                     <p className="mt-1 text-sm text-muted">
                       {line.sku ? `SKU ${line.sku}` : "No SKU listed"}
                     </p>
+                    </div>
                   </div>
                   <p className="font-semibold">
                     {line.lineCents === null ? "Price on request" : formatCAD(line.lineCents)}
@@ -251,13 +257,18 @@ function Confirmation({
       </div>
       <ul className="space-y-3">
         {estimate.lines.map((line) => (
-          <li key={line.variantId} className="rounded-2xl bg-cream px-4 py-3 text-sm ring-1 ring-line">
+          <li key={line.variantId} className="flex items-center gap-3 rounded-2xl bg-cream px-4 py-3 text-sm ring-1 ring-line">
+            <LineThumb variantId={line.variantId} />
+            <span>
             <span className="font-semibold">
-              {line.productName} · {line.variantName}
+              {line.variantName === line.productName
+                ? line.productName
+                : `${line.productName} · ${line.variantName}`}
             </span>
             <span className="mt-1 block text-ink-3">
               {formatCount(line.quantity, line.unitLabel)} · {line.tierLabel} ·{" "}
               {line.lineCents === null ? "Price on request" : formatCAD(line.lineCents)}
+            </span>
             </span>
           </li>
         ))}

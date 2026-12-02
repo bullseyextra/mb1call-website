@@ -10,14 +10,14 @@
       "source": "soppec-2027",
       "pricingGroup": "fluo-tp-promarker",
       "pricingGroupLabel": "Fluo TP and Pro Marker",
-      "summary": "Fluorescent inverted marking paint for construction, surveying, roadworks, and civil engineering, with the patented TP safety cap.",
+      "summary": "Fluorescent inverted marking paint for survey layout and identification, and for roadworks, earthworks, pipework, and general construction. It uses the patented TP safety cap.",
       "callouts": [
-        "About 12 months on the 2027 can",
-        "Patented TP safety cap",
-        "Usable down to \u221215\u00b0C, from the manufacturer sheet",
-        "Fluorescent, with covering power in a single pass",
-        "Dries in about 10 minutes at 20\u00b0C",
-        "4-year shelf life on the manufacturer sheet"
+        "Concrete, asphalt, grass, gravel, sand, stone, and wood",
+        "Up to 12 months, including on wet surfaces, depending on the surface, application, and UV",
+        "Usable from \u221220\u00b0C to 50\u00b0C",
+        "Dries in about 10 minutes",
+        "A full can dropped from 1.5 m stays intact",
+        "Apply head down and purge head up; works with the one-wheel applicator and gun handle"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -95,13 +95,14 @@
       "source": "soppec-2027",
       "pricingGroup": "fluo-tp-promarker",
       "pricingGroupLabel": "Fluo TP and Pro Marker",
-      "summary": "Non-fluorescent worksite marker for identification and signage on construction sites, roads, earthworks, pipework, and building projects.",
+      "summary": "Non-fluorescent worksite marker for roads, signage, earthworks, pipework, building work, and electrical identification. It uses the same patented TP safety cap as Fluo TP.",
       "callouts": [
-        "Patented TP safety cap",
-        "Usable down to \u221215\u00b0C, from the manufacturer sheet",
-        "Marking duration over 12 months, depending on conditions and surface",
-        "Dries in about 5 minutes at 20\u00b0C",
-        "4-year shelf life on the manufacturer sheet"
+        "Concrete, asphalt, sand, wood, and grass, including when the surface is wet",
+        "More than 12 months, depending on conditions, with resistance to weather and UV",
+        "Usable from \u221220\u00b0C to 50\u00b0C",
+        "Dries in about 10 minutes",
+        "Strong covering power for painting over older marks",
+        "Canada list colours: red, yellow, white, black, and grey"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -167,10 +168,14 @@
       "source": "soppec-2027",
       "pricingGroup": "fluo-tp-hydro",
       "pricingGroupLabel": "Fluo TP Hydro",
-      "summary": "Fluorescent marking paint in the Fluo TP Hydro range. Orange and pink are on the 2027 Canada list.",
+      "summary": "Water-based fluorescent inverted paint for the same construction and survey marking as Fluo TP, with about 20% less VOC and less odour. The TP cap locks and is rated for a 1.5 m drop onto concrete.",
       "callouts": [
-        "Water-based, about 12 months on the 2027 can",
-        "Fluorescent construction marking aerosol"
+        "About 20% of the formula is water",
+        "Visible from more than 50 m",
+        "Usable from \u221215\u00b0C to 50\u00b0C",
+        "High pigment concentration for one-coat coverage",
+        "SOPPEC rates one can at up to 80 linear metres or 104 symbols",
+        "Orange and pink are the colours on the 2027 Canada list"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -216,15 +221,14 @@
       "source": "soppec-2027",
       "pricingGroup": "ideal-spray",
       "pricingGroupLabel": "Ideal Spray",
-      "summary": "Fluorescent marking paint with a multidirectional valve, so it sprays upright, sideways, or upside down.",
+      "summary": "Fluorescent marking paint with a 360\u00b0 valve, so it sprays upright, sideways, or upside down. Used for earthworks, landscaping, sewers, mines, tunnels, and vertical or horizontal second-fix work.",
       "callouts": [
-        "Sprays in any position (multidirectional valve)",
-        "Usable down to \u221215\u00b0C, from the manufacturer sheet",
-        "Marking duration about 12 months, depending on conditions and surface",
-        "Strongly fluorescent",
-        "Dries in about 10 minutes at 20\u00b0C",
-        "Do not purge the can after use",
-        "4-year shelf life on the manufacturer sheet"
+        "Any-position spray; do not purge the can",
+        "Concrete, asphalt, grass, and wood, including wet surfaces",
+        "About 12 months, depending on conditions and surface",
+        "Usable from \u221220\u00b0C to 50\u00b0C",
+        "Dries in about 10 minutes",
+        "Hold the can within about 10 cm of the surface"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -302,10 +306,14 @@
       "source": "soppec-2027",
       "pricingGroup": "s-mark",
       "pricingGroupLabel": "S-Mark",
-      "summary": "S-Mark construction paint in standard white and black plus fluorescent colours.",
+      "summary": "Everyday ground marking for roadworks, earthworks, piping, buildings, electrical work, and locating underground utilities. The TP cap matches the paint colour.",
       "callouts": [
-        "About 6 months on the 2027 can",
-        "Construction marking aerosol"
+        "Concrete, asphalt, grass, gravel, sand, stone, and wood",
+        "Fluorescent marks up to 6 months, depending on conditions, surface, and UV",
+        "White and black may last longer than the fluorescent colours",
+        "Usable down to \u221215\u00b0C",
+        "Dries in about 10 minutes",
+        "About 55 m by 2 cm from one can with the one-wheel applicator"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -387,10 +395,11 @@
       "source": "soppec-2027",
       "pricingGroup": "mark-and-go",
       "pricingGroupLabel": "Mark & Go",
-      "summary": "Construction and utility marking paint in the Mark & Go range.",
+      "summary": "Temporary construction marking paint. The 2027 can is labelled chalk-based, for a mark that lasts under a month. SOPPEC does not publish a separate Mark & Go specification page.",
       "callouts": [
-        "Chalk-based temporary mark, under 1 month on the 2027 can",
-        "Construction marking aerosol"
+        "Chalk-based temporary mark",
+        "Under 1 month, as printed on the 2027 can",
+        "Seven colours on the Canada list: white, red, orange, yellow, green, blue, and pink"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -466,9 +475,14 @@
       "source": "soppec-2027",
       "pricingGroup": "protect-mark",
       "pricingGroupLabel": "Protect Mark",
-      "summary": "Protect Mark construction aerosol. One product on the 2027 Canada list.",
+      "summary": "Clear aerosol varnish that covers a chalk line or spray mark so the mark stays visible longer.",
       "callouts": [
-        "Construction marking aerosol"
+        "Resists UV and mechanical wear",
+        "Colourless when applied",
+        "Usable down to \u221215\u00b0C",
+        "Dries in 5 to 10 minutes",
+        "Patented TP safety cap",
+        "Works with the one-wheel applicator and gun handle"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -496,8 +510,8 @@
           "tenPallets": 690
         }
       },
-      "image": "/media/paint/2027/protect-mark.png",
-      "imageAlt": "2027 SOPPEC Protect Mark can"
+      "image": "/media/soppec/protect-mark.png",
+      "imageAlt": "SOPPEC Protect Mark clear protective coat can"
     },
     {
       "id": "fluo-marker",
@@ -508,10 +522,14 @@
       "source": "soppec-2027",
       "pricingGroup": "fluo-marker",
       "pricingGroupLabel": "Fluo Marker",
-      "summary": "Fluorescent forestry marking paint.",
+      "summary": "Fluorescent forestry marker for short and medium-term work: trees to fell, thinning, temporary stand or plot boundaries, logs awaiting sale, and lumber inventories.",
       "callouts": [
-        "About 4 years on the 2027 can",
-        "Forestry marking aerosol"
+        "Highly visible on timber, including from a distance",
+        "1 to 2 years, depending on the surface, application, and UV",
+        "Usable from \u221215\u00b0C to 50\u00b0C",
+        "Dries in about 5 minutes",
+        "Use head up and purge head down",
+        "Works with the forestry spray handle"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -587,10 +605,14 @@
       "source": "soppec-2027",
       "pricingGroup": "strong-marker",
       "pricingGroupLabel": "Strong Marker",
-      "summary": "Strong Marker forestry paint, including a light blue.",
+      "summary": "Non-fluorescent forestry marker for long-term tree marks, stand and plot boundaries, trees to leave standing, and trail marks.",
       "callouts": [
-        "About 6 years or more on the 2027 can",
-        "Forestry marking aerosol"
+        "Adhesion and covering power on timber, with good weather resistance",
+        "4 to 6 years, depending on conditions and surface",
+        "Usable from \u221220\u00b0C to 50\u00b0C",
+        "Dries in about 1 to 1.5 hours",
+        "Shake for at least a minute before use, then purge head down",
+        "Canada list includes a light blue as well as the standard forestry colours"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -666,10 +688,13 @@
       "source": "soppec-2027",
       "pricingGroup": "standard-marker",
       "pricingGroupLabel": "Standard Marker",
-      "summary": "Standard forestry marking paint in blue, yellow, black, red, and green.",
+      "summary": "Non-fluorescent forestry marker for temporary timber identification in sawmills, and for logs, pallets, wood panels, and stencils.",
       "callouts": [
-        "About 2 years on the 2027 can",
-        "Forestry marking aerosol"
+        "Adhesion and covering power on wood",
+        "1 to 2 years, depending on conditions and surface",
+        "Usable from \u221220\u00b0C to 50\u00b0C",
+        "Dries in about 10 minutes",
+        "Use head up with the forestry spray handle"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -733,10 +758,13 @@
       "source": "soppec-2027",
       "pricingGroup": "wlt-marker",
       "pricingGroupLabel": "WLT Marker",
-      "summary": "WLT Marker forestry paint in white, dark blue, pink, and light blue.",
+      "summary": "Wet-wood forestry marker developed for the North American market. Used on standing timber, sawn lumber, logs, pulpwood, and railroad ties.",
       "callouts": [
-        "Wet log tree marker, about 6 months on the 2027 can",
-        "Forestry marking aerosol"
+        "Adhesion on wet, damp, or dry wood",
+        "Visibility up to 6 months",
+        "Fast drying and good weather resistance",
+        "Use head up with the forestry spray handle",
+        "Canada list colours: white, dark blue, pink, and light blue"
       ],
       "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -794,10 +822,14 @@
       "source": "soppec-2027",
       "pricingGroup": "tracing",
       "pricingGroupLabel": "Tracing",
-      "summary": "Line-marking paint in a 500 ml can for tracing and layout lines.",
+      "summary": "Line-marking paint for indoor and outdoor layout in low-traffic areas: warehouses, sports grounds, cycle paths, and car parks.",
       "callouts": [
         "500 ml can",
-        "Line marking"
+        "Crisp lines from a purpose-made nozzle",
+        "Dries in about 15 to 20 minutes",
+        "Apply from +5\u00b0C to 30\u00b0C",
+        "Use with a line-marking trolley or spray handle",
+        "The 2027 Canada list includes white, blue, black, red, green, and yellow"
       ],
       "packSummary": "500 ml can. 12 cans per case. 76 cases per pallet (912 cans).",
       "unitLabel": "can",
@@ -873,11 +905,14 @@
       "source": "soppec-2027",
       "pricingGroup": "ral-premium",
       "pricingGroupLabel": "RAL Premium",
-      "summary": "RAL Premium touch-up aerosols for colour-matched marks and repairs.",
+      "summary": "Acrylic premium touch-up paint for metal, indoors and outdoors. SOPPEC says no primer is required on metal.",
       "callouts": [
-        "Touch-up aerosol",
-        "Case of 6",
-        "Pallet of 168 cases (1,008 cans)"
+        "High coverage and fast drying",
+        "Interior and exterior",
+        "Shake for at least 2 minutes and spray about 25 cm from the surface",
+        "About 2 m\u00b2 per can, depending on the surface",
+        "Several thin coats cover better than one thick coat",
+        "Gloss and matt RAL colours on the 2027 Canada list, including jet black in both finishes"
       ],
       "packSummary": "6 cans per case. 168 cases per pallet (1,008 cans). Fill is 400 ml where the 2027 list states it.",
       "unitLabel": "can",
@@ -983,11 +1018,13 @@
       "source": "soppec-2027",
       "pricingGroup": "zinc-matt-97",
       "pricingGroupLabel": "Galva Zinc Matt 97%",
-      "summary": "Cold galvanizing paint, zinc matt 97%, in a 400 ml can.",
+      "summary": "Cold galvanizing spray, 97% zinc, for bare or galvanized steel such as pipes. It forms a self-protecting primer layer and can be spot welded.",
       "callouts": [
-        "400 ml can",
-        "Zinc matt 97%",
-        "Cold galvanizing paint"
+        "Heat resistance up to 350\u00b0C",
+        "Dust-free in about 10 to 15 minutes; touch dry in about 20 to 30 minutes",
+        "Can be painted over after about 24 hours",
+        "Epoxy-ester binder with high-purity zinc",
+        "Clean, dry, grease-free metal; spray about 25 cm away in thin coats"
       ],
       "packSummary": "400 ml can. 6 cans per case. 168 cases per pallet (1,008 cans).",
       "unitLabel": "can",
@@ -1028,11 +1065,13 @@
       "source": "soppec-2027",
       "pricingGroup": "zinc-alu-gloss",
       "pricingGroupLabel": "Galva Zinc Alu Gloss",
-      "summary": "Cold galvanizing paint, zinc aluminium gloss, in a 400 ml can.",
+      "summary": "Gloss cold-galvanizing spray that protects against corrosion and restores shine on galvanized steel and other metal. Used on damaged zinc plating, welds, drillings, fences, and metal structures.",
       "callouts": [
-        "400 ml can",
-        "Zinc aluminium gloss",
-        "Cold galvanizing paint"
+        "Primer and finish in one coat system",
+        "Heat resistance up to 250\u00b0C",
+        "Epoxy-ester binder with high-purity zinc",
+        "Clean, dry metal; several thin coats, about 20 minutes between coats",
+        "One finish on the Canada list, SKU 424000USCAN"
       ],
       "packSummary": "400 ml can. 6 cans per case. 168 cases per pallet (1,008 cans).",
       "unitLabel": "can",
@@ -1060,7 +1099,9 @@
           "fivePallets": 913,
           "tenPallets": 880
         }
-      }
+      },
+      "image": "/media/soppec/zinc-alu-gloss.png",
+      "imageAlt": "SOPPEC Galva Zinc Alu Gloss cold galvanizing can"
     },
     {
       "id": "primer-500",
@@ -1071,10 +1112,14 @@
       "source": "soppec-2027",
       "pricingGroup": "primer-500",
       "pricingGroupLabel": "Primer 500 ml",
-      "summary": "Primer in a 500 ml can. The 2027 list prices it per can and does not publish a SKU or a case count.",
+      "summary": "SOPPEC Colors primer in a 500 ml can, for preparing metal, wood, plastic, and similar surfaces before paint. The 2027 Canada list does not print an item code for this primer.",
       "callouts": [
-        "500 ml can",
-        "No SKU on the 2027 list"
+        "500 ml, as printed on the SOPPEC primer can",
+        "Bare steel, lightly rusted steel, plastic, and wood",
+        "Dust dry in about 10 to 15 minutes; touch dry in about 15 to 25 minutes",
+        "Leave about 12 hours between coats; heat resistance listed at 110\u00b0C",
+        "Clean, dry, grease-free surface; spray about 25 cm away",
+        "No item code on the 2027 Canada list"
       ],
       "packSummary": "500 ml can. Case size is not listed, so you pick the quantity tier yourself.",
       "unitLabel": "can",
@@ -1100,7 +1145,9 @@
           "tenPallets": 943
         },
         "note": "The 2027 list does not say how many Primer cans are in a case or on a pallet. Pick the tier that matches the quantity you mean to order. MB1Call will confirm the case size."
-      }
+      },
+      "image": "/media/soppec/primer.png",
+      "imageAlt": "SOPPEC Colors primer can, 500 ml"
     },
     {
       "id": "duo-marking-wand",
@@ -1111,10 +1158,12 @@
       "source": "mb1call-2026",
       "pricingGroup": "duo-marking-wand",
       "pricingGroupLabel": "Duo marking wand",
-      "summary": "Duo marking wand. The 2027 list calls this the new duo wand. MB1Call's current retail price is kept.",
+      "summary": "Marking wand with a wheel that comes off, for line striping or sport marking without bending. Compatible with SOPPEC Construction and SOPPEC Line aerosols.",
       "callouts": [
-        "Sold individually",
-        "2026 retail price kept"
+        "Wheel installs and removes without tools",
+        "Built to reduce awkward postures",
+        "Fits different aerosol sizes",
+        "Black; reference 442617USCAN"
       ],
       "packSummary": "Sold individually.",
       "unitLabel": "each",
@@ -1143,7 +1192,9 @@
             "label": "10 or more"
           }
         ]
-      }
+      },
+      "image": "/media/soppec/duo-wand.png",
+      "imageAlt": "SOPPEC duo marking wand with a removable wheel"
     },
     {
       "id": "single-wheel-pvc-wand",
@@ -1154,9 +1205,11 @@
       "source": "soppec-2027",
       "pricingGroup": "single-wheel-pvc-wand",
       "pricingGroupLabel": "Single-wheel PVC marking wand",
-      "summary": "Single-wheel PVC wand for applying inverted marking paint.",
+      "summary": "One-wheel applicator for upright line marking with SOPPEC aerosols, so the user does not have to bend and spray by hand.",
       "callouts": [
-        "Sold individually"
+        "Lightweight PVC wand with one wheel",
+        "Fits different aerosol sizes",
+        "Reference 441617 on the SOPPEC page"
       ],
       "packSummary": "Sold individually. Price on request.",
       "unitLabel": "each",
@@ -1173,7 +1226,9 @@
       ],
       "pricing": {
         "mode": "on-request"
-      }
+      },
+      "image": "/media/soppec/single-wheel.png",
+      "imageAlt": "SOPPEC one-wheel marking wand"
     },
     {
       "id": "wheel-free-marking-wand",
@@ -1216,9 +1271,10 @@
       "source": "soppec-2027",
       "pricingGroup": "pvc-marking-spray-gun",
       "pricingGroupLabel": "PVC marking spray gun",
-      "summary": "PVC spray gun handle for marking aerosols.",
+      "summary": "Lightweight plastic spray-gun handle for professional ground marking, including stencil work.",
       "callouts": [
-        "Sold individually"
+        "Fits different aerosol sizes",
+        "Reference 432447"
       ],
       "packSummary": "Sold individually. Price on request.",
       "unitLabel": "each",
@@ -1235,7 +1291,9 @@
       ],
       "pricing": {
         "mode": "on-request"
-      }
+      },
+      "image": "/media/soppec/spray-gun.png",
+      "imageAlt": "SOPPEC plastic marking spray gun handle"
     },
     {
       "id": "metal-forestry-spray-handle",
@@ -1246,9 +1304,11 @@
       "source": "soppec-2027",
       "pricingGroup": "metal-forestry-spray-handle",
       "pricingGroupLabel": "Metal forestry spray handle",
-      "summary": "Metal spray handle for forestry marking.",
+      "summary": "Metal handle that clips onto a forestry-cap aerosol so the can is easier to aim and hold.",
       "callouts": [
-        "Sold individually"
+        "Metal construction",
+        "Only for aerosols with a forestry cap",
+        "Reference 432442"
       ],
       "packSummary": "Sold individually. Price on request.",
       "unitLabel": "each",
@@ -1265,7 +1325,9 @@
       ],
       "pricing": {
         "mode": "on-request"
-      }
+      },
+      "image": "/media/soppec/forestry-handle.png",
+      "imageAlt": "SOPPEC metal forestry spray handle on a can"
     },
     {
       "id": "universal-plastic-spray-handle",
@@ -1276,9 +1338,10 @@
       "source": "soppec-2027",
       "pricingGroup": "universal-plastic-spray-handle",
       "pricingGroupLabel": "Universal plastic spray handle",
-      "summary": "Universal plastic spray handle for marking aerosols.",
+      "summary": "Plastic handle for SOPPEC touch-up aerosols. It clips on, keeps paint off the fingers, and can be used with gloves.",
       "callouts": [
-        "Sold individually"
+        "Fits different aerosol sizes",
+        "Reference 444000"
       ],
       "packSummary": "Sold individually. Price on request.",
       "unitLabel": "each",
@@ -1295,7 +1358,9 @@
       ],
       "pricing": {
         "mode": "on-request"
-      }
+      },
+      "image": "/media/soppec/universal-handle.png",
+      "imageAlt": "SOPPEC universal plastic spray handle on an aerosol"
     },
     {
       "id": "driver-purespray-trolley",
@@ -1336,7 +1401,7 @@
       "source": "mb1call-2026",
       "pricingGroup": "pin-flags-21",
       "pricingGroupLabel": "21-inch pin flags",
-      "summary": "21-inch stake with a 4 \u00d7 5-inch flag. Bundles of 100, cases of 10 bundles. All colours use the same 2026 retail price.",
+      "summary": "Pin flags for construction, surveying, and utility marking. A 21-inch staff with a 4 \u00d7 5-inch flag, sold in bundles of 100. A case is 10 bundles. All six colours use the same 2026 retail price.",
       "callouts": [
         "21-inch staff",
         "4 \u00d7 5-inch flag",
@@ -1419,7 +1484,7 @@
       "source": "mb1call-2026",
       "pricingGroup": "pin-flags-30",
       "pricingGroupLabel": "30-inch pin flags",
-      "summary": "30-inch stake with a 4 \u00d7 5-inch flag. Bundles of 100, cases of 10 bundles. All colours use the same 2026 retail price.",
+      "summary": "Longer pin flags for the same field marking. A 30-inch staff with a 4 \u00d7 5-inch flag, sold in bundles of 100. A case is 10 bundles. All six colours use the same 2026 retail price.",
       "callouts": [
         "30-inch staff",
         "4 \u00d7 5-inch flag",
@@ -1502,7 +1567,7 @@
       "source": "mb1call-2026",
       "pricingGroup": "stake-48-unpainted",
       "pricingGroupLabel": "48-inch survey stakes, unpainted",
-      "summary": "48\" \u00d7 5/8\" \u00d7 1\u00bd\" unpainted wooden lath, bundles of 50.",
+      "summary": "Unpainted 48-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. The 2026 sheet prices a bundle, 10 or more bundles, and a 40-bundle pallet.",
       "callouts": [
         "Bundle of 50",
         "5/8\" \u00d7 1\u00bd\" lath",
@@ -1554,7 +1619,7 @@
       "source": "mb1call-2026",
       "pricingGroup": "stake-48-pink",
       "pricingGroupLabel": "48-inch survey stakes, pink dipped",
-      "summary": "48\" \u00d7 5/8\" \u00d7 1\u00bd\" pink-dipped wooden lath, bundles of 50. The 2026 sheet lists this size as painted.",
+      "summary": "Pink-dipped 48-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. The 2026 sheet lists this size as painted. Only the 48-inch stake is dipped.",
       "callouts": [
         "Bundle of 50",
         "5/8\" \u00d7 1\u00bd\" lath",
@@ -1606,7 +1671,7 @@
       "source": "mb1call-2026",
       "pricingGroup": "stake-24-unpainted",
       "pricingGroupLabel": "24-inch survey stakes, unpainted",
-      "summary": "24\" \u00d7 5/8\" \u00d7 1\u00bd\" unpainted wooden lath, bundles of 50. The 24-inch size is not pink-dipped. Pallets are listed as 40 or 80 bundles; the pallet price starts at 40.",
+      "summary": "Unpainted 24-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. This length is not pink-dipped. Pallets are listed as 40 or 80 bundles, and the pallet price starts at 40.",
       "callouts": [
         "Bundle of 50",
         "5/8\" \u00d7 1\u00bd\" lath",

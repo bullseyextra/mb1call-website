@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AddToOrder } from "@/components/catalog/AddToOrder";
+import { LineThumb } from "@/components/catalog/LineThumb";
 import { useCart } from "@/components/cart/CartProvider";
 import {
   categories,
@@ -114,13 +115,18 @@ function EstimateSummary() {
             : `${estimate.unpricedCount} lines are price on request and are not included.`}
         </p>
       ) : null}
-      <ul className="mt-4 hidden space-y-2 text-sm lg:block">
+      <ul className="mt-4 space-y-2 text-sm">
         {estimate.lines.slice(0, 6).map((line) => (
-          <li key={line.variantId} className="flex justify-between gap-3">
-            <span>
-              {line.productName} · {line.variantName}
+          <li key={line.variantId} className="flex items-center justify-between gap-3">
+            <span className="flex min-w-0 items-center gap-2">
+              <LineThumb variantId={line.variantId} />
+              <span>
+              {line.variantName === line.productName
+                ? line.productName
+                : `${line.productName} · ${line.variantName}`}
               <span className="block text-xs text-white/60">
                 {formatCount(line.quantity, line.unitLabel)}
+              </span>
               </span>
             </span>
             <span className="shrink-0">
