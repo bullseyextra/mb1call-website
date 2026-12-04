@@ -166,6 +166,7 @@ function AddForm({ product }: { product: Product }) {
               {product.pricingGroupLabel} would be{" "}
               {formatCount(previewLine.groupQuantity, product.unitLabel)}, the{" "}
               {previewLine.tierLabel.toLowerCase()} rate.
+              {previewLine.tierNote ? ` ${previewLine.tierNote}` : ""}
             </>
           ) : (
             <>This line is price on request, so it will not change the estimated subtotal.</>

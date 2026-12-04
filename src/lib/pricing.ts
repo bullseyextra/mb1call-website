@@ -92,6 +92,8 @@ export type EstimatedLine = {
   lineCents: number | null;
   tier: string;
   tierLabel: string;
+  /** Extra sentence, such as the 5-pallet note. Not part of the tier name. */
+  tierNote?: string;
   groupQuantity: number;
   groupLabel: string;
   priced: boolean;
@@ -267,6 +269,7 @@ export function estimateLines(
     let unitCents: number | null = null;
     let tier = "on-request";
     let tierLabel = "Price on request";
+    let tierNote: string | undefined;
     let groupQuantity = line.quantity;
 
     if (pricing.mode === "cans") {
@@ -278,10 +281,10 @@ export function estimateLines(
         pricing.capAtPallet === true,
       );
       tier = canTier;
-      tierLabel =
-        canTier === "pallet" && pricing.capAtPallet
-          ? "Pallet. 5 or more pallets: contact MB1Call for special pricing."
-          : CAN_TIER_LABEL[canTier];
+      tierLabel = CAN_TIER_LABEL[canTier];
+      if (canTier === "pallet" && pricing.capAtPallet) {
+        tierNote = "5 or more pallets: contact MB1Call for special pricing.";
+      }
       const rate = pricing.breaks[canTier];
       if (rate === undefined) {
         return { ok: false, error: "That quantity does not have a listed price." };
@@ -338,6 +341,7 @@ export function estimateLines(
           lineCents: shares[index],
           tier,
           tierLabel,
+          tierNote,
           groupQuantity,
           groupLabel: line.product.pricingGroupLabel,
           priced: true,
@@ -362,6 +366,7 @@ export function estimateLines(
       lineCents: unitCents === null ? null : unitCents * line.quantity,
       tier,
       tierLabel,
+      tierNote,
       groupQuantity,
       groupLabel: line.product.pricingGroupLabel,
       priced: unitCents !== null,

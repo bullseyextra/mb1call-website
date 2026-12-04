@@ -274,6 +274,11 @@ test("2027 retail pallet price stays at $6.67 and does not invent a 5-pallet rat
   const fivePallets = estimateLines([{ variantId: "fluo-tp-red", quantity: 4560 }], [retail]);
   assert.equal(onePallet.ok && onePallet.estimate.subtotalCents, 912 * 667);
   assert.equal(fivePallets.ok && fivePallets.estimate.lines[0].tier, "pallet");
+  assert.equal(fivePallets.ok && fivePallets.estimate.lines[0].tierLabel, "Pallet");
+  assert.equal(
+    fivePallets.ok && fivePallets.estimate.lines[0].tierNote,
+    "5 or more pallets: contact MB1Call for special pricing.",
+  );
   assert.equal(fivePallets.ok && fivePallets.estimate.subtotalCents, 4560 * 667);
 
   const flags30 = {

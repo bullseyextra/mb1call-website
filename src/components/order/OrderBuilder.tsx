@@ -122,6 +122,7 @@ export function OrderBuilder() {
                     ? ` · ${formatCAD(line.unitCents)} per ${line.unitLabel}`
                     : ""}
                   . Range total: {formatCount(line.groupQuantity, line.unitLabel)} of {line.groupLabel}.
+                  {line.tierNote ? ` ${line.tierNote}` : ""}
                 </p>
                 <div className="mt-4 flex flex-wrap items-end gap-3">
                   <label className="text-sm font-semibold">

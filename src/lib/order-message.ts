@@ -47,7 +47,7 @@ export function renderOrderEmail({
     return [
       `${index + 1}. ${line.productName} — ${line.variantName} (${sku})`,
       `   ${money}`,
-      `   Tier: ${line.tierLabel}`,
+      `   Tier: ${line.tierLabel}${line.tierNote ? `. ${line.tierNote}` : ""}`,
       `   Range: ${line.groupLabel}, ${formatCount(line.groupQuantity, line.unitLabel)} in this order`,
     ].join("\n");
   });
