@@ -65,6 +65,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/products/zinc-matt-97",
+        destination: "/products/zinc-matte-97",
+        permanent: true,
+      },
+      {
         source: "/cart",
         destination: "/order/review",
         permanent: false,

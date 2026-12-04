@@ -55,8 +55,11 @@ if (cents("mark-and-go", "unit") !== 1023 || cents("fluo-tp-hydro", "unit") !== 
 if (cents("ral-premium", "unit") !== 1379 || product("ral-premium").pricing.caseSize !== 6) {
   fail("RAL pack or price does not match.");
 }
-if (product("zinc-matt-97").pricing.palletCases !== 76 || product("zinc-matt-97").pricing.caseSize !== 6) {
+if (product("zinc-matte-97").pricing.palletCases !== 76 || product("zinc-matte-97").pricing.caseSize !== 6) {
   fail("Galva retail pack is 6 per case and a pallet price at 76 cases.");
+}
+if (product("zinc-matte-97").name !== "Galva Zinc Matte 97%") {
+  fail("Galva zinc product name must be Galva Zinc Matte 97%.");
 }
 if (product("primer-500").pricing.mode !== "cans" || product("primer-500").pricing.caseSize !== 12) {
   fail("Primer should use the 12-can retail columns.");

@@ -93,7 +93,7 @@ export const categories: readonly Category[] = [
     summary:
       "RAL Premium touch-up colours, Galva zinc coatings, and Primer 500 ml.",
     image: "/media/paint/2027/colours.png",
-    imageAlt: "2027 SOPPEC RAL 1003 touch-up can and Galva Zinc Matt 97% can",
+    imageAlt: "2027 SOPPEC RAL 1003 touch-up can and Galva Zinc Matte 97% can",
   },
   {
     id: "accessories",

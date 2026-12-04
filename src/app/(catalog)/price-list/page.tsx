@@ -22,7 +22,7 @@ const paintRows = [
   ["ideal-spray", "Ideal Spray 360°", "12 cans"],
   ["protect-mark", "Protect Mark", "12 cans"],
   ["tracing", "Tracing – Line Tracer", "12 cans"],
-  ["zinc-matt-97", "Galva Zinc Matt 97%", "6 cans per case"],
+  ["zinc-matte-97", "Galva Zinc Matte 97%", "6 cans per case"],
   ["ral-premium", "RAL Premium Acrylic", "6 cans per case"],
   ["primer-500", "Primer", "12 cans"],
 ] as const;

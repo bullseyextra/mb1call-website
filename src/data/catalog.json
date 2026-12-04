@@ -1005,13 +1005,13 @@
     },
     {
       "id": "zinc-matt-97",
-      "slug": "zinc-matt-97",
-      "name": "Galva Zinc Matt 97%",
+      "slug": "zinc-matte-97",
+      "name": "Galva Zinc Matte 97%",
       "category": "colours",
       "brand": "SOPPEC",
       "source": "soppec-2027",
       "pricingGroup": "zinc-matt-97",
-      "pricingGroupLabel": "Galva Zinc Matt 97%",
+      "pricingGroupLabel": "Galva Zinc Matte 97%",
       "summary": "Cold galvanizing spray, 97% zinc, for bare or galvanized steel such as pipes. It forms a self-protecting primer layer and can be spot welded.",
       "callouts": [
         "Heat resistance up to 350\u00b0C",
@@ -1023,13 +1023,13 @@
       "packSummary": "6 cans per case. MB1Call's 2027 retail pallet price starts at 76 cases (456 cans).",
       "unitLabel": "can",
       "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
-      "sectionId": "galva-zinc-matt",
+      "sectionId": "galva-zinc-matte",
       "inSoppecList": true,
       "variants": [
         {
           "id": "424001USCAN",
           "sku": "424001USCAN",
-          "name": "Zinc matt 97%",
+          "name": "Galva Zinc Matte 97%",
           "swatch": "#a8a8a4",
           "volume": "400 ml"
         }
@@ -1047,7 +1047,7 @@
         "capAtPallet": true
       },
       "image": "/media/paint/2027/zinc-matt-97.png",
-      "imageAlt": "2027 SOPPEC Galva Zinc Matt 97% can"
+      "imageAlt": "2027 SOPPEC Galva Zinc Matte 97% can"
     },
     {
       "id": "zinc-alu-gloss",
