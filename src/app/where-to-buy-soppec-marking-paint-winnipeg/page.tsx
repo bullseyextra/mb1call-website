@@ -71,7 +71,7 @@ const faqs = [
     question: "How many cans are in a case?",
     segments: [
       {
-        text: "SOPPEC marking aerosols are packed 12 cans to a case and 76 cases to a pallet. RAL Premium and Galva touch-up paints are packed 6 to a case and 168 cases to a pallet. You can estimate single cans, cases, or pallets. MB1Call confirms what can ship.",
+        text: "On the 2027 MB1Call retail list, marking aerosols are 12 cans per case and the pallet price starts at 76 cases. RAL Premium and Galva Zinc Matt 97% are 6 cans per case, with the pallet price also starting at 76 cases. Five or more pallets: contact MB1Call for special pricing.",
       },
     ],
   },
@@ -412,8 +412,8 @@ export default function WhereToBuySoppecPage() {
             <h3 className="font-display text-2xl">The rest of the 2027 list</h3>
             <p className="mt-3 max-w-3xl leading-relaxed text-ink-3">
               Forestry, line marking, RAL and Galva colours, primer, and accessories are in the
-              catalog, with their own pages. Pin flags and survey stakes keep their 2026 retail
-              prices.
+              catalog, with their own pages. Pin flags and survey stakes are on the 2027 retail
+              price list.
             </p>
             <ul className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
               <li><TextLink href="/forestry">Forestry</TextLink></li>
@@ -448,7 +448,7 @@ export default function WhereToBuySoppecPage() {
             <Prose className="mt-5">
               <p>
                 SOPPEC marking aerosols are packed 12 cans to a case and 76 cases to a pallet.
-                RAL Premium and Galva are packed 6 cans to a case and 168 cases to a pallet.
+                On the 2027 retail list, RAL Premium and Galva Zinc Matt 97% are 6 cans per case, and the pallet price starts at 76 cases.
               </p>
               <p>
                 You can estimate a single can, a case, or a pallet. Cans in the same range are

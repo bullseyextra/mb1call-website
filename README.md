@@ -55,9 +55,10 @@ The order list is stored in the browser under `mb1call-order-v1`.
 `src/data/catalog.json` is the public price file.
 
 - SOPPEC paint uses minimum suggested resale per can, effective January 1, 2027.
-- Quantity breaks (single can, case, 10+ cases, pallet, 5+ pallets, 10+ pallets) use the total cans in that range. Fluo TP and Pro Marker are one range. Marking aerosols are 12 per case and 76 cases per pallet. RAL and Galva are 6 per case and 168 cases per pallet.
+- The 2027 MB1Call retail list prices a single can or mixed case, a case, 10+ cases, and a pallet of 76 cases. Fluo TP and Pro Marker do not share a case price. Their pallet rate is $6.67 per can. RAL Premium and Galva Zinc Matt 97% are 6 per case, and that pallet price also starts at 76 cases. Five or more pallets are special pricing by request, not an automatic lower rate. Products not on the retail list keep their earlier prices.
 - Primer 500 ml has no SKU and no listed case size. The customer picks the tier.
-- Accessories are price on request, except the duo marking wand at the 2026 retail price ($66.99 each, $62.99 at 10 or more).
+- Accessories are price on request, except the duo marking wand at the 2027 retail price ($68.99 each, $63.99 at 10 or more).
+- Fluo TP and Pro Marker pallet price on the MB1Call 2027 retail list is $6.67 per can. Do not change it to $6.66.
 - Pin flags and survey stakes keep the June 2026 retail prices.
 
 Do not put distributor tier prices in this repository. The word on the site is estimate, not quote.

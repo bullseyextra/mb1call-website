@@ -11,10 +11,12 @@ export type OrderContact = {
 };
 
 export const ESTIMATE_DISCLAIMER = [
-  "This is a rough estimate of the product subtotal. It is pre-tax and does not include shipping.",
-  "MB1Call confirms final pricing and availability. Taxes and shipping are extra.",
-  "SOPPEC suggested resale prices are effective January 1, 2027.",
-  "Pin flags, survey stakes, and the duo marking wand use MB1Call's 2026 retail prices.",
+  "This is a rough estimate of the product subtotal. It is pre-tax.",
+  "Prices are in Canadian dollars. Applicable taxes are extra.",
+  "Pallet orders to a major Canadian city include free shipping on the 2027 retail list. Shipping is extra on other orders.",
+  "Ordering 5 or more pallets: contact MB1Call for special pricing.",
+  "MB1Call confirms final pricing and availability.",
+  "SOPPEC suggested resale prices, where they still apply, are effective January 1, 2027.",
   "Nothing is charged on this website.",
 ].join(" ");
 
@@ -37,9 +39,11 @@ export function renderOrderEmail({
   const lines = estimate.lines.map((line, index) => {
     const sku = line.sku ? `SKU ${line.sku}` : "No SKU listed";
     const money =
-      line.lineCents === null || line.unitCents === null
+      line.lineCents === null
         ? "Price on request — not included in the estimate"
-        : `${formatCount(line.quantity, line.unitLabel)} × ${formatCAD(line.unitCents)} = ${formatCAD(line.lineCents)}`;
+        : line.unitCents === null
+          ? `${formatCount(line.quantity, line.unitLabel)} = ${formatCAD(line.lineCents)}`
+          : `${formatCount(line.quantity, line.unitLabel)} × ${formatCAD(line.unitCents)} = ${formatCAD(line.lineCents)}`;
     return [
       `${index + 1}. ${line.productName} — ${line.variantName} (${sku})`,
       `   ${money}`,

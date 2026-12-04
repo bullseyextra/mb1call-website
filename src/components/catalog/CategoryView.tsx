@@ -31,8 +31,9 @@ export function CategoryView({ categoryId }: { categoryId: CategoryId }) {
             <p>{category.summary}</p>
             {categoryId === "construction" ? (
               <p>
-                Marking aerosols are packed 12 cans to a case and 76 cases to a pallet (912 cans).
-                Fluo TP and Pro Marker share one price range, so their cans add together.{" "}
+                Marking aerosols are packed 12 cans to a case. The 2027 retail pallet price starts
+                at 76 cases. A mix of different products stays at the single-can price until each
+                product reaches a full case.{" "}
                 <Link href="/where-to-buy-soppec-marking-paint-winnipeg" className="font-semibold text-brand">
                   Where to buy SOPPEC marking paint in Winnipeg
                 </Link>
@@ -41,8 +42,9 @@ export function CategoryView({ categoryId }: { categoryId: CategoryId }) {
             ) : null}
             {categoryId === "colours" ? (
               <p>
-                RAL Premium and Galva are packed 6 cans to a case and 168 cases to a pallet (1,008 cans).
-                Primer 500 ml has no SKU, and its case size is not on the list, so you choose the price tier.
+                On the 2027 MB1Call retail list, RAL Premium and Galva Zinc Matt 97% are 6 cans per
+                case, and the pallet price starts at 76 cases. Primer uses the 12-can case columns.
+                Five or more pallets: contact MB1Call for special pricing.
               </p>
             ) : null}
             {categoryId === "forestry" || categoryId === "line" ? (

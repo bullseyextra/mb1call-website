@@ -162,7 +162,7 @@ export const pageSeo = {
   priceList: {
     title: "Price list",
     description:
-      "SOPPEC 2027 suggested resale estimates, plus 2026 retail prices for pin flags, survey stakes, and the duo marking wand. No payment online.",
+      "MB1Call 2027 retail prices for marking paint, the duo wand, pin flags, and survey stakes. Canadian dollars plus applicable taxes.",
     path: "/price-list",
   },
 } as const satisfies Record<string, PageMetaInput>;

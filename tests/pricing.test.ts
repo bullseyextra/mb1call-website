@@ -258,6 +258,44 @@ test("money formats the worked totals", () => {
   assert.equal(formatCAD(0), "$0.00");
 });
 
+test("2027 retail pallet price stays at $6.67 and does not invent a 5-pallet rate", () => {
+  const retail = paint("fluo-tp", "fluo-tp", "Fluo TP", {
+    ...fluoBreaks,
+    pallet: 667,
+  });
+  retail.pricing = {
+    mode: "cans",
+    caseSize: 12,
+    palletCases: 76,
+    capAtPallet: true,
+    breaks: { unit: 1111, case: 908, tenCases: 769, pallet: 667 },
+  };
+  const onePallet = estimateLines([{ variantId: "fluo-tp-red", quantity: 912 }], [retail]);
+  const fivePallets = estimateLines([{ variantId: "fluo-tp-red", quantity: 4560 }], [retail]);
+  assert.equal(onePallet.ok && onePallet.estimate.subtotalCents, 912 * 667);
+  assert.equal(fivePallets.ok && fivePallets.estimate.lines[0].tier, "pallet");
+  assert.equal(fivePallets.ok && fivePallets.estimate.subtotalCents, 4560 * 667);
+
+  const flags30 = {
+    id: "pin-flags-30",
+    name: "30-inch pin flags",
+    pricingGroup: "pin-flags-30",
+    pricingGroupLabel: "30-inch pin flags",
+    unitLabel: "bundle",
+    pricing: {
+      mode: "quantity" as const,
+      casePack: 10,
+      caseTotalCents: 16275,
+      breaks: [{ minQty: 1, unitCents: 1890, label: "Bundle" }],
+    },
+    variants: [{ id: "flag-30", name: "Pink" }],
+  };
+  const ten = estimateLines([{ variantId: "flag-30", quantity: 10 }], [flags30]);
+  const eleven = estimateLines([{ variantId: "flag-30", quantity: 11 }], [flags30]);
+  assert.equal(ten.ok && ten.estimate.subtotalCents, 16275);
+  assert.equal(eleven.ok && eleven.estimate.subtotalCents, 16275 + 1890);
+});
+
 test("tier bands cover every can count without a gap", () => {
   const bands = tierBands(12, 76);
   assert.equal(bands[0].min, 1);

@@ -41,7 +41,13 @@ function cents(slug, tier) {
 }
 
 if (cents("fluo-tp", "unit") !== 1111 || cents("pro-marker", "case") !== 908) {
-  fail("Fluo TP / Pro Marker suggested resale does not match.");
+  fail("Fluo TP / Pro Marker retail price does not match.");
+}
+if (cents("fluo-tp", "pallet") !== 667 || cents("pro-marker", "pallet") !== 667) {
+  fail("Fluo TP / Pro Marker pallet price must stay $6.67.");
+}
+if (product("fluo-tp").pricing.breaks.fivePallets || product("fluo-tp").pricing.breaks.tenPallets) {
+  fail("The 2027 retail list has no automatic 5+ or 10+ pallet price.");
 }
 if (cents("mark-and-go", "unit") !== 1023 || cents("fluo-tp-hydro", "unit") !== 1059) {
   fail("Mark & Go or Hydro suggested resale does not match.");
@@ -49,15 +55,22 @@ if (cents("mark-and-go", "unit") !== 1023 || cents("fluo-tp-hydro", "unit") !== 
 if (cents("ral-premium", "unit") !== 1379 || product("ral-premium").pricing.caseSize !== 6) {
   fail("RAL pack or price does not match.");
 }
-if (product("zinc-matt-97").pricing.palletCases !== 168) fail("Galva pallet size is wrong.");
-if (product("primer-500").pricing.mode !== "manual-tier") fail("Primer tier should be manual.");
-if (product("duo-marking-wand").pricing.breaks[0].unitCents !== 6699) fail("Duo wand price changed.");
+if (product("zinc-matt-97").pricing.palletCases !== 76 || product("zinc-matt-97").pricing.caseSize !== 6) {
+  fail("Galva retail pack is 6 per case and a pallet price at 76 cases.");
+}
+if (product("primer-500").pricing.mode !== "cans" || product("primer-500").pricing.caseSize !== 12) {
+  fail("Primer should use the 12-can retail columns.");
+}
+if (product("duo-marking-wand").pricing.breaks[0].unitCents !== 6899) fail("Duo wand price must be $68.99.");
+if (product("duo-marking-wand").pricing.breaks[1].unitCents !== 6399) fail("Duo wand 10+ price must be $63.99.");
 if (product("pvc-marking-spray-gun").pricing.mode !== "on-request") fail("Spray gun must be price on request.");
-if (product("pin-flags-21").pricing.breaks[0].unitCents !== 1575) fail("21-inch flag price changed.");
+if (product("pin-flags-21").pricing.breaks[0].unitCents !== 1650) fail("21-inch flag bundle must be $16.50.");
+if (product("pin-flags-21").pricing.breaks[1].unitCents !== 1428) fail("21-inch flag case rate must be $14.28.");
+if (product("pin-flags-30").pricing.caseTotalCents !== 16275) fail("30-inch flag case must be $162.75.");
 if (product("stake-24-unpainted").pricing.breaks[2].unitCents !== 3358) fail("24-inch stake price changed.");
 
-const grouped = product("fluo-tp").pricingGroup === product("pro-marker").pricingGroup;
+const separateLines = product("fluo-tp").pricingGroup !== product("pro-marker").pricingGroup;
 const separated = product("fluo-tp").pricingGroup !== product("mark-and-go").pricingGroup;
-if (!grouped || !separated) fail("Pricing groups are wrong.");
+if (!separateLines || !separated) fail("A mixed case of different products must not share a case price.");
 
 console.log(`Catalog OK: ${listed.length} SOPPEC lines, ${products.length} products, ${ids.length} variants.`);

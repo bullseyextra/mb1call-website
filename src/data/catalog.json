@@ -1,5 +1,5 @@
 {
-  "notice": "Public prices only. SOPPEC figures are minimum suggested resale per can, effective January 1, 2027. Pin flags, survey stakes, and the duo marking wand use MB1Call 2026 retail prices. Other accessories are price on request.",
+  "notice": "MB1Call 2027 retail prices for the items on the retail list. Canadian dollars. Applicable taxes are extra. Products not on that list keep their previous published prices. Five or more pallets: contact MB1Call for special pricing.",
   "products": [
     {
       "id": "fluo-tp",
@@ -8,8 +8,8 @@
       "category": "construction",
       "brand": "SOPPEC",
       "source": "soppec-2027",
-      "pricingGroup": "fluo-tp-promarker",
-      "pricingGroupLabel": "Fluo TP and Pro Marker",
+      "pricingGroup": "fluo-tp",
+      "pricingGroupLabel": "Fluo TP",
       "summary": "Fluorescent inverted marking paint for survey layout and identification, and for roadworks, earthworks, pipework, and general construction. It uses the patented TP safety cap.",
       "callouts": [
         "Concrete, asphalt, grass, gravel, sand, stone, and wood",
@@ -19,9 +19,9 @@
         "A full can dropped from 1.5 m stays intact",
         "Apply head down and purge head up; works with the one-wheel applicator and gun handle"
       ],
-      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans). A mixed case of different products uses the single-can price until this product reaches 12 cans.",
       "unitLabel": "can",
-      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "fluo-tp",
       "inSoppecList": true,
       "variants": [
@@ -80,10 +80,9 @@
           "unit": 1111,
           "case": 908,
           "tenCases": 769,
-          "pallet": 666,
-          "fivePallets": 632,
-          "tenPallets": 610
-        }
+          "pallet": 667
+        },
+        "capAtPallet": true
       }
     },
     {
@@ -93,8 +92,8 @@
       "category": "construction",
       "brand": "SOPPEC",
       "source": "soppec-2027",
-      "pricingGroup": "fluo-tp-promarker",
-      "pricingGroupLabel": "Fluo TP and Pro Marker",
+      "pricingGroup": "pro-marker",
+      "pricingGroupLabel": "Pro Marker",
       "summary": "Non-fluorescent worksite marker for roads, signage, earthworks, pipework, building work, and electrical identification. It uses the same patented TP safety cap as Fluo TP.",
       "callouts": [
         "Concrete, asphalt, sand, wood, and grass, including when the surface is wet",
@@ -104,9 +103,9 @@
         "Strong covering power for painting over older marks",
         "Canada list colours: red, yellow, white, black, and grey"
       ],
-      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans). A mixed case of different products uses the single-can price until this product reaches 12 cans.",
       "unitLabel": "can",
-      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "pro-marker",
       "inSoppecList": true,
       "variants": [
@@ -153,10 +152,9 @@
           "unit": 1111,
           "case": 908,
           "tenCases": 769,
-          "pallet": 666,
-          "fivePallets": 632,
-          "tenPallets": 610
-        }
+          "pallet": 667
+        },
+        "capAtPallet": true
       }
     },
     {
@@ -230,9 +228,9 @@
         "Dries in about 10 minutes",
         "Hold the can within about 10 cm of the surface"
       ],
-      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans). A mixed case of different products uses the single-can price until this product reaches 12 cans.",
       "unitLabel": "can",
-      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "ideal-spray-360",
       "inSoppecList": true,
       "variants": [
@@ -291,10 +289,9 @@
           "unit": 1195,
           "case": 978,
           "tenCases": 827,
-          "pallet": 716,
-          "fivePallets": 680,
-          "tenPallets": 656
-        }
+          "pallet": 716
+        },
+        "capAtPallet": true
       }
     },
     {
@@ -401,9 +398,9 @@
         "Under 1 month, as printed on the 2027 can",
         "Seven colours on the Canada list: white, red, orange, yellow, green, blue, and pink"
       ],
-      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans). A mixed case of different products uses the single-can price until this product reaches 12 cans.",
       "unitLabel": "can",
-      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "mark-and-go",
       "inSoppecList": true,
       "variants": [
@@ -458,13 +455,13 @@
           "unit": 1023,
           "case": 837,
           "tenCases": 709,
-          "pallet": 614,
-          "fivePallets": 583,
-          "tenPallets": 562
-        }
+          "pallet": 614
+        },
+        "capAtPallet": true
       },
       "image": "/media/paint/2027/mark-and-go.png",
-      "imageAlt": "2027 SOPPEC Mark and Go can"
+      "imageAlt": "2027 SOPPEC Mark and Go can",
+      "badge": "NEW"
     },
     {
       "id": "protect-mark",
@@ -484,9 +481,9 @@
         "Patented TP safety cap",
         "Works with the one-wheel applicator and gun handle"
       ],
-      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans). A mixed case of different products uses the single-can price until this product reaches 12 cans.",
       "unitLabel": "can",
-      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "protect-mark",
       "inSoppecList": true,
       "variants": [
@@ -505,10 +502,9 @@
           "unit": 1257,
           "case": 1029,
           "tenCases": 870,
-          "pallet": 754,
-          "fivePallets": 716,
-          "tenPallets": 690
-        }
+          "pallet": 754
+        },
+        "capAtPallet": true
       },
       "image": "/media/soppec/protect-mark.png",
       "imageAlt": "SOPPEC Protect Mark clear protective coat can"
@@ -831,9 +827,9 @@
         "Use with a line-marking trolley or spray handle",
         "The 2027 Canada list includes white, blue, black, red, green, and yellow"
       ],
-      "packSummary": "500 ml can. 12 cans per case. 76 cases per pallet (912 cans).",
+      "packSummary": "500 ml can. 12 cans per case. Pallet price starts at 76 cases (912 cans).",
       "unitLabel": "can",
-      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "tracing",
       "inSoppecList": true,
       "variants": [
@@ -888,10 +884,9 @@
           "unit": 1578,
           "case": 1291,
           "tenCases": 1092,
-          "pallet": 946,
-          "fivePallets": 899,
-          "tenPallets": 865
-        }
+          "pallet": 946
+        },
+        "capAtPallet": true
       },
       "image": "/media/paint/2027/tracing.png",
       "imageAlt": "2027 SOPPEC Tracing 500 ml line-marking can"
@@ -914,9 +909,9 @@
         "Several thin coats cover better than one thick coat",
         "Gloss and matt RAL colours on the 2027 Canada list, including jet black in both finishes"
       ],
-      "packSummary": "6 cans per case. 168 cases per pallet (1,008 cans). Fill is 400 ml where the 2027 list states it.",
+      "packSummary": "6 cans per case. MB1Call's 2027 retail pallet price starts at 76 cases (456 cans).",
       "unitLabel": "can",
-      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "ral-premium",
       "inSoppecList": true,
       "variants": [
@@ -996,15 +991,14 @@
       "pricing": {
         "mode": "cans",
         "caseSize": 6,
-        "palletCases": 168,
+        "palletCases": 76,
         "breaks": {
           "unit": 1379,
           "case": 1128,
           "tenCases": 955,
-          "pallet": 828,
-          "fivePallets": 785,
-          "tenPallets": 757
-        }
+          "pallet": 828
+        },
+        "capAtPallet": true
       },
       "image": "/media/paint/2027/ral-premium.png",
       "imageAlt": "2027 SOPPEC RAL Premium touch-up can, RAL 1003"
@@ -1026,9 +1020,9 @@
         "Epoxy-ester binder with high-purity zinc",
         "Clean, dry, grease-free metal; spray about 25 cm away in thin coats"
       ],
-      "packSummary": "400 ml can. 6 cans per case. 168 cases per pallet (1,008 cans).",
+      "packSummary": "6 cans per case. MB1Call's 2027 retail pallet price starts at 76 cases (456 cans).",
       "unitLabel": "can",
-      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "galva-zinc-matt",
       "inSoppecList": true,
       "variants": [
@@ -1043,15 +1037,14 @@
       "pricing": {
         "mode": "cans",
         "caseSize": 6,
-        "palletCases": 168,
+        "palletCases": 76,
         "breaks": {
           "unit": 1960,
           "case": 1604,
           "tenCases": 1357,
-          "pallet": 1176,
-          "fivePallets": 1117,
-          "tenPallets": 1075
-        }
+          "pallet": 1176
+        },
+        "capAtPallet": true
       },
       "image": "/media/paint/2027/zinc-matt-97.png",
       "imageAlt": "2027 SOPPEC Galva Zinc Matt 97% can"
@@ -1121,9 +1114,9 @@
         "Clean, dry, grease-free surface; spray about 25 cm away",
         "No item code on the 2027 Canada list"
       ],
-      "packSummary": "500 ml can. Case size is not listed, so you pick the quantity tier yourself.",
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans), the same columns as the other aerosols on the 2027 MB1Call retail list.",
       "unitLabel": "can",
-      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027. No SKU is listed.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "primer-500",
       "inSoppecList": true,
       "variants": [
@@ -1135,16 +1128,16 @@
         }
       ],
       "pricing": {
-        "mode": "manual-tier",
+        "mode": "cans",
         "breaks": {
           "unit": 1718,
           "case": 1406,
           "tenCases": 1190,
-          "pallet": 1031,
-          "fivePallets": 979,
-          "tenPallets": 943
+          "pallet": 1031
         },
-        "note": "The 2027 list does not say how many Primer cans are in a case or on a pallet. Pick the tier that matches the quantity you mean to order. MB1Call will confirm the case size."
+        "caseSize": 12,
+        "palletCases": 76,
+        "capAtPallet": true
       },
       "image": "/media/soppec/primer.png",
       "imageAlt": "SOPPEC Colors primer can, 500 ml"
@@ -1155,7 +1148,7 @@
       "name": "Duo marking wand",
       "category": "accessories",
       "brand": "SOPPEC",
-      "source": "mb1call-2026",
+      "source": "mb1call-2027",
       "pricingGroup": "duo-marking-wand",
       "pricingGroupLabel": "Duo marking wand",
       "summary": "Marking wand with a wheel that comes off, for line striping or sport marking without bending. Compatible with SOPPEC Construction and SOPPEC Line aerosols.",
@@ -1167,7 +1160,7 @@
       ],
       "packSummary": "Sold individually.",
       "unitLabel": "each",
-      "priceNote": "MB1Call 2026 retail price: $66.99 each, or $62.99 each at 10 or more. The 2027 list does not publish a suggested resale for this wand.",
+      "priceNote": "MB1Call 2027 retail price: $68.99 each, or $63.99 each when you order 10 or more.",
       "sectionId": "duo-marking-wand",
       "inSoppecList": true,
       "variants": [
@@ -1183,12 +1176,12 @@
         "breaks": [
           {
             "minQty": 1,
-            "unitCents": 6699,
+            "unitCents": 6899,
             "label": "Each"
           },
           {
             "minQty": 10,
-            "unitCents": 6299,
+            "unitCents": 6399,
             "label": "10 or more"
           }
         ]
@@ -1398,19 +1391,19 @@
       "name": "21-inch pin flags",
       "category": "flags",
       "brand": "MB1Call",
-      "source": "mb1call-2026",
+      "source": "mb1call-2027",
       "pricingGroup": "pin-flags-21",
       "pricingGroupLabel": "21-inch pin flags",
-      "summary": "Pin flags for construction, surveying, and utility marking. A 21-inch staff with a 4 \u00d7 5-inch flag, sold in bundles of 100. A case is 10 bundles. All six colours use the same 2026 retail price.",
+      "summary": "Pin flags for construction, surveying, and utility marking. A 21-inch staff with a 4 \u00d7 5-inch flag, sold in bundles of 100. A case is 10 bundles. All six colours use the same 2027 retail price.",
       "callouts": [
         "21-inch staff",
         "4 \u00d7 5-inch flag",
         "Bundle of 100",
         "Case of 10 bundles"
       ],
-      "packSummary": "Bundle of 100. A case is 10 bundles ($136.00). At 10 or more bundles of 21-inch flags, every bundle is estimated at $13.60.",
+      "packSummary": "Bundle of 100. A case of 10 bundles is $142.80 ($14.28 a bundle).",
       "unitLabel": "bundle",
-      "priceNote": "MB1Call 2026 retail price. Not a 2027 SOPPEC suggested resale price.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra.",
       "sectionId": "pin-flags-21",
       "image": "/media/flags/orange.png",
       "imageAlt": "21-inch pin flags",
@@ -1420,13 +1413,13 @@
         "breaks": [
           {
             "minQty": 1,
-            "unitCents": 1575,
-            "label": "Bundle ($15.75)"
+            "unitCents": 1650,
+            "label": "Bundle"
           },
           {
             "minQty": 10,
-            "unitCents": 1360,
-            "label": "Case rate, 10 or more bundles ($13.60 each)"
+            "unitCents": 1428,
+            "label": "Case of 10 bundles"
           }
         ]
       },
@@ -1481,35 +1474,32 @@
       "name": "30-inch pin flags",
       "category": "flags",
       "brand": "MB1Call",
-      "source": "mb1call-2026",
+      "source": "mb1call-2027",
       "pricingGroup": "pin-flags-30",
       "pricingGroupLabel": "30-inch pin flags",
-      "summary": "Longer pin flags for the same field marking. A 30-inch staff with a 4 \u00d7 5-inch flag, sold in bundles of 100. A case is 10 bundles. All six colours use the same 2026 retail price.",
+      "summary": "Longer pin flags for the same field marking. A 30-inch staff with a 4 \u00d7 5-inch flag, sold in bundles of 100. A case is 10 bundles. All six colours use the same 2027 retail price.",
       "callouts": [
         "30-inch staff",
         "4 \u00d7 5-inch flag",
         "Bundle of 100",
         "Case of 10 bundles"
       ],
-      "packSummary": "Bundle of 100. A case is 10 bundles ($155.00). At 10 or more bundles of 30-inch flags, every bundle is estimated at $15.50.",
+      "packSummary": "Bundle of 100. A case of 10 bundles is $162.75. Extra bundles under the next case stay at $18.90.",
       "unitLabel": "bundle",
-      "priceNote": "MB1Call 2026 retail price. Not a 2027 SOPPEC suggested resale price.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra.",
       "sectionId": "pin-flags-30",
       "image": "/media/flags/pink.png",
       "imageAlt": "30-inch pin flags",
       "inSoppecList": false,
       "pricing": {
         "mode": "quantity",
+        "casePack": 10,
+        "caseTotalCents": 16275,
         "breaks": [
           {
             "minQty": 1,
-            "unitCents": 1800,
-            "label": "Bundle ($18.00)"
-          },
-          {
-            "minQty": 10,
-            "unitCents": 1550,
-            "label": "Case rate, 10 or more bundles ($15.50 each)"
+            "unitCents": 1890,
+            "label": "Bundle"
           }
         ]
       },
@@ -1564,18 +1554,18 @@
       "name": "48-inch survey stakes, unpainted",
       "category": "stakes",
       "brand": "MB1Call",
-      "source": "mb1call-2026",
+      "source": "mb1call-2027",
       "pricingGroup": "stake-48-unpainted",
       "pricingGroupLabel": "48-inch survey stakes, unpainted",
-      "summary": "Unpainted 48-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. The 2026 sheet prices a bundle, 10 or more bundles, and a 40-bundle pallet.",
+      "summary": "Unpainted 48-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. The 2027 retail list prices a bundle, 10 or more bundles, and a 40-bundle pallet.",
       "callouts": [
         "Bundle of 50",
         "5/8\" \u00d7 1\u00bd\" lath",
         "40 bundles per pallet"
       ],
-      "packSummary": "Bundle of 50. Ten or more bundles use the 10+ rate. Forty bundles is the pallet price on the 2026 sheet.",
+      "packSummary": "Bundle of 50. Ten or more bundles use the 10+ rate. Forty bundles is the pallet price on the 2027 retail list.",
       "unitLabel": "bundle",
-      "priceNote": "MB1Call 2026 retail price. Not a 2027 SOPPEC suggested resale price.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra.",
       "sectionId": "stake-48-unpainted",
       "image": "/media/stakes/48-inch.png",
       "imageAlt": "Unpainted 48-inch wooden survey lath",
@@ -1616,18 +1606,18 @@
       "name": "48-inch survey stakes, pink dipped",
       "category": "stakes",
       "brand": "MB1Call",
-      "source": "mb1call-2026",
+      "source": "mb1call-2027",
       "pricingGroup": "stake-48-pink",
       "pricingGroupLabel": "48-inch survey stakes, pink dipped",
-      "summary": "Pink-dipped 48-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. The 2026 sheet lists this size as painted. Only the 48-inch stake is dipped.",
+      "summary": "Pink-dipped 48-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. The 2027 retail list lists this size as painted. Only the 48-inch stake is dipped.",
       "callouts": [
         "Bundle of 50",
         "5/8\" \u00d7 1\u00bd\" lath",
         "40 bundles per pallet"
       ],
-      "packSummary": "Bundle of 50. Ten or more bundles use the 10+ rate. Forty bundles is the pallet price on the 2026 sheet.",
+      "packSummary": "Bundle of 50. Ten or more bundles use the 10+ rate. Forty bundles is the pallet price on the 2027 retail list.",
       "unitLabel": "bundle",
-      "priceNote": "MB1Call 2026 retail price. Not a 2027 SOPPEC suggested resale price.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra.",
       "sectionId": "stake-48-pink",
       "image": "/media/stakes/selection.png",
       "imageAlt": "Pink-dipped wooden survey stakes",
@@ -1668,7 +1658,7 @@
       "name": "24-inch survey stakes, unpainted",
       "category": "stakes",
       "brand": "MB1Call",
-      "source": "mb1call-2026",
+      "source": "mb1call-2027",
       "pricingGroup": "stake-24-unpainted",
       "pricingGroupLabel": "24-inch survey stakes, unpainted",
       "summary": "Unpainted 24-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. This length is not pink-dipped. Pallets are listed as 40 or 80 bundles, and the pallet price starts at 40.",
@@ -1677,9 +1667,9 @@
         "5/8\" \u00d7 1\u00bd\" lath",
         "Pallet price from 40 bundles (40 or 80 bundles per pallet)"
       ],
-      "packSummary": "Bundle of 50. Ten or more bundles use the 10+ rate. Forty bundles is the pallet price on the 2026 sheet.",
+      "packSummary": "Bundle of 50. Ten or more bundles use the 10+ rate. Forty bundles is the pallet price on the 2027 retail list.",
       "unitLabel": "bundle",
-      "priceNote": "MB1Call 2026 retail price. Not a 2027 SOPPEC suggested resale price.",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra.",
       "sectionId": "stake-24-unpainted",
       "image": "/media/stakes/24-inch.png",
       "imageAlt": "Unpainted 24-inch wooden survey lath",
@@ -1700,7 +1690,7 @@
           {
             "minQty": 40,
             "unitCents": 3358,
-            "label": "Pallet (40 bundles)"
+            "label": "Pallet (40 or 80 bundles)"
           }
         ]
       },

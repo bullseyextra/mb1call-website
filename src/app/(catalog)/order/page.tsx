@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { OrderStudio } from "@/components/order/OrderStudio";
 import { EstimateNotice } from "@/components/catalog/EstimateNotice";
+import { RetailPromo } from "@/components/catalog/RetailPromo";
 import { Container, Eyebrow, Heading, Prose, Section } from "@/components/LayoutBits";
 import { pageMeta } from "@/lib/seo";
 
@@ -26,6 +27,9 @@ export default function OrderPage() {
             the list looks right, review it and send it to MB1Call.
           </p>
         </Prose>
+        <div className="mt-8">
+          <RetailPromo />
+        </div>
         <div className="mt-8">
           <OrderStudio />
         </div>

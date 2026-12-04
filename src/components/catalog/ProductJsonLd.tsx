@@ -36,7 +36,7 @@ export function ProductJsonLd({ product }: { product: Product }) {
             lowPrice: dollars(low),
             highPrice: dollars(high),
             offerCount: product.variants.length,
-            priceValidFrom: product.source === "soppec-2027" ? "2027-01-01" : "2026-06-01",
+            priceValidFrom: product.source === "mb1call-2026" ? "2026-06-01" : "2027-01-01",
             url,
             seller: { "@type": "Organization", name: site.name },
           }

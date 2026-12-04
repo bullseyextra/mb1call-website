@@ -1,6 +1,5 @@
 import raw from "@/data/catalog.json";
 import type { CanBreaks, CanTier, Pricing } from "@/lib/pricing";
-import { CAN_TIERS } from "@/lib/pricing";
 
 export type CategoryId =
   | "construction"
@@ -27,7 +26,7 @@ export type Product = {
   name: string;
   category: CategoryId;
   brand: "SOPPEC" | "MB1Call";
-  source: "soppec-2027" | "mb1call-2026";
+  source: "soppec-2027" | "mb1call-2026" | "mb1call-2027";
   inSoppecList: boolean;
   pricingGroup: string;
   pricingGroupLabel: string;
@@ -110,7 +109,7 @@ export const categories: readonly Category[] = [
     navLabel: "Pin flags",
     title: "Pin flags",
     summary:
-      "Pin flags on a 21-inch or 30-inch staff, with a 4 × 5-inch flag. 2026 retail prices, bundles of 100.",
+      "Pin flags on a 21-inch or 30-inch staff, with a 4 × 5-inch flag. 2027 retail prices, bundles of 100.",
     image: "/media/flags/orange.png",
     imageAlt: "Orange survey pin flag",
   },
@@ -120,7 +119,7 @@ export const categories: readonly Category[] = [
     navLabel: "Survey stakes",
     title: "Survey stakes",
     summary:
-      "Wooden survey lath in 24-inch and 48-inch lengths, bundles of 50. 2026 retail prices. Only the 48-inch size is pink-dipped.",
+      "Wooden survey lath in 24-inch and 48-inch lengths, bundles of 50. 2027 retail prices. Only the 48-inch size is pink-dipped.",
     image: "/media/stakes/selection.png",
     imageAlt: "Wooden survey stakes with pink-dipped ends",
   },
@@ -132,9 +131,18 @@ function isRecord(value: unknown): value is Record<string, unknown> {
 
 function breaks(value: unknown): CanBreaks {
   if (!isRecord(value)) throw new Error("Price breaks are missing.");
+  const required = ["unit", "case", "tenCases", "pallet"] as const;
   const out = {} as CanBreaks;
-  for (const tier of CAN_TIERS) {
+  for (const tier of required) {
     const amount = value[tier];
+    if (typeof amount !== "number" || !Number.isInteger(amount) || amount <= 0) {
+      throw new Error(`Bad ${tier} price.`);
+    }
+    out[tier] = amount;
+  }
+  for (const tier of ["fivePallets", "tenPallets"] as const) {
+    const amount = value[tier];
+    if (amount === undefined) continue;
     if (typeof amount !== "number" || !Number.isInteger(amount) || amount <= 0) {
       throw new Error(`Bad ${tier} price.`);
     }
@@ -155,6 +163,7 @@ function readPricing(value: unknown): Pricing {
       mode: "cans",
       caseSize: value.caseSize,
       palletCases: value.palletCases,
+      capAtPallet: value.capAtPallet === true,
       breaks: breaks(value.breaks),
     };
   }
@@ -168,6 +177,9 @@ function readPricing(value: unknown): Pricing {
     }
     return {
       mode: "quantity",
+      casePack: typeof value.casePack === "number" ? value.casePack : undefined,
+      caseTotalCents:
+        typeof value.caseTotalCents === "number" ? value.caseTotalCents : undefined,
       breaks: value.breaks.map((band) => {
         if (!isRecord(band)) throw new Error("Bad quantity break.");
         if (
@@ -326,7 +338,14 @@ export function lowestUnitCents(product: Product): number | null {
       product.pricing.breaks[0]?.unitCents ?? 0,
     );
   }
-  return product.pricing.breaks.tenPallets;
+  const pricing = product.pricing;
+  if (pricing.mode !== "cans" && pricing.mode !== "manual-tier") return null;
+  const listed = (
+    ["unit", "case", "tenCases", "pallet", "fivePallets", "tenPallets"] as const
+  )
+    .map((tier) => pricing.breaks[tier])
+    .filter((amount): amount is number => typeof amount === "number");
+  return listed.length > 0 ? Math.min(...listed) : null;
 }
 
 export function singleUnitCents(product: Product): number | null {
@@ -335,7 +354,9 @@ export function singleUnitCents(product: Product): number | null {
     const first = [...product.pricing.breaks].sort((a, b) => a.minQty - b.minQty)[0];
     return first?.unitCents ?? null;
   }
-  return product.pricing.breaks.unit;
+  const pricing = product.pricing;
+  if (pricing.mode !== "cans" && pricing.mode !== "manual-tier") return null;
+  return pricing.breaks.unit;
 }
 
 export function defaultOrderQuantity(product: Product) {

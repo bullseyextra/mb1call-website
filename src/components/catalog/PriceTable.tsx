@@ -33,12 +33,17 @@ export function PriceTable({ product }: { product: Product }) {
             </tr>
           </thead>
           <tbody>
-            {(Object.keys(CAN_TIER_LABEL) as CanTier[]).map((tier) => (
+            {(Object.keys(CAN_TIER_LABEL) as CanTier[]).map((tier) => {
+              if (product.pricing.mode !== "manual-tier") return null;
+              const price = product.pricing.breaks[tier];
+              if (price === undefined) return null;
+              return (
               <tr key={tier} className="border-t border-line">
                 <td className="py-2">{CAN_TIER_LABEL[tier]}</td>
-                <td className="py-2">{formatCAD(product.pricing.mode === "manual-tier" ? product.pricing.breaks[tier] : 0)}</td>
+                <td className="py-2">{formatCAD(price)}</td>
               </tr>
-            ))}
+              );
+            })}
           </tbody>
         </table>
         </div>
@@ -52,6 +57,9 @@ export function PriceTable({ product }: { product: Product }) {
         <p className="text-sm text-ink-3">
           The estimate uses one rate for every {product.unitLabel} in {product.pricingGroupLabel},
           based on the total quantity of that range in the order.
+          {product.pricing.casePack && product.pricing.caseTotalCents
+            ? ` A full case of ${product.pricing.casePack} is ${formatCAD(product.pricing.caseTotalCents)}. Leftover bundles stay at the bundle price.`
+            : ""}
         </p>
         <div className="overflow-x-auto">
         <table className="w-full min-w-[18rem] text-left text-sm">
@@ -76,13 +84,23 @@ export function PriceTable({ product }: { product: Product }) {
     );
   }
 
-  const bands = tierBands(product.pricing.caseSize, product.pricing.palletCases);
+  const bands = tierBands(
+    product.pricing.caseSize,
+    product.pricing.palletCases,
+    product.pricing.capAtPallet === true,
+  );
   return (
     <div className="space-y-3">
-      <p className="text-sm text-ink-3">{shared} One rate then applies to every can in that range.</p>
+      <p className="text-sm text-ink-3">
+        {shared} One rate then applies to every can of that product. A mixed case of different
+        products stays at the single-can price until each product reaches a full case.
+        {product.pricing.capAtPallet
+          ? " Five or more pallets are not given a lower automatic price. Contact MB1Call for special pricing."
+          : ""}
+      </p>
       <div className="overflow-x-auto">
       <table className="w-full min-w-[22rem] text-left text-sm">
-        <caption className="sr-only">Suggested resale per can by quantity</caption>
+        <caption className="sr-only">Price per can by quantity</caption>
         <thead>
           <tr className="text-muted">
             <th className="py-2 font-semibold">Tier</th>
@@ -91,7 +109,11 @@ export function PriceTable({ product }: { product: Product }) {
           </tr>
         </thead>
         <tbody>
-          {bands.map((band) => (
+          {bands.map((band) => {
+            if (product.pricing.mode !== "cans") return null;
+            const price = product.pricing.breaks[band.tier];
+            if (price === undefined) return null;
+            return (
             <tr key={band.tier} className="border-t border-line">
               <td className="py-2 pr-3">{band.label}</td>
               <td className="py-2 pr-3">
@@ -99,9 +121,10 @@ export function PriceTable({ product }: { product: Product }) {
                   ? `${formatCount(band.min, "can")} or more`
                   : `${formatCount(band.min, "can")}–${formatCount(band.max, "can")}`}
               </td>
-              <td className="py-2">{formatCAD(product.pricing.mode === "cans" ? product.pricing.breaks[band.tier] : 0)}</td>
+              <td className="py-2">{formatCAD(price)}</td>
             </tr>
-          ))}
+            );
+          })}
         </tbody>
       </table>
       </div>

@@ -116,11 +116,14 @@ function AddForm({ product }: { product: Product }) {
             onChange={(event) => setTier(event.target.value as CanTier)}
             className="mt-2 w-full rounded-2xl border border-line bg-paper px-3 py-2 font-normal"
           >
-            {(Object.keys(CAN_TIER_LABEL) as CanTier[]).map((item) => (
+            {(Object.keys(CAN_TIER_LABEL) as CanTier[]).map((item) => {
+              const price = product.pricing.mode === "manual-tier" ? product.pricing.breaks[item] : undefined;
+              return (
               <option key={item} value={item}>
-                {CAN_TIER_LABEL[item]} · {formatCAD(product.pricing.mode === "manual-tier" ? product.pricing.breaks[item] : 0)} / can
+                {CAN_TIER_LABEL[item]} · {price === undefined ? "Not listed" : `${formatCAD(price)} / can`}
               </option>
-            ))}
+              );
+            })}
           </select>
           <span className="mt-2 block font-normal text-muted">{product.pricing.note}</span>
         </label>
