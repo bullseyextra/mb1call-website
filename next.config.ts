@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 // Framework preset is also set in vercel.json so Git deploys are not treated as
 // a static "Other" project (which 404s / while still serving /public files).
 const nextConfig: NextConfig = {
+  // Dev server is started as localhost. Opening 127.0.0.1 otherwise blocks
+  // hydration assets in Next.js 16.
+  allowedDevOrigins: ["127.0.0.1"],
   async redirects() {
     return [
       {
@@ -42,30 +45,38 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/price-list/Soppec-retail-prices-2026-June-1.pdf",
-        destination: "/docs/Soppec-retail-prices-2026-June-1.pdf",
+        destination: "/price-list",
         permanent: true,
       },
-      // Soppec Fluo TP Hydro is no longer carried. Old Shopify product URLs
-      // (and the mb1call.com domain redirect that preserves the path) land here.
       {
-        source: "/products/:slug(fluo-tp-hydro(?:-[A-Za-z0-9-]+)?)",
-        destination: "/marking-paint",
+        source: "/docs/Soppec-retail-prices-2026-June-1.pdf",
+        destination: "/price-list",
+        permanent: true,
+      },
+      {
+        source: "/products/:slug(fluo-tp-hydro-[A-Za-z0-9-]+)",
+        destination: "/products/fluo-tp-hydro",
         permanent: true,
       },
       {
         source:
           "/collections/:collection/products/:slug(fluo-tp-hydro(?:-[A-Za-z0-9-]+)?)",
-        destination: "/marking-paint",
+        destination: "/products/fluo-tp-hydro",
+        permanent: true,
+      },
+      {
+        source: "/products/zinc-matt-97",
+        destination: "/products/zinc-matte-97",
         permanent: true,
       },
       {
         source: "/cart",
-        destination: "/shop",
+        destination: "/order/review",
         permanent: false,
       },
       {
         source: "/checkout",
-        destination: "/contact",
+        destination: "/order",
         permanent: false,
       },
     ];

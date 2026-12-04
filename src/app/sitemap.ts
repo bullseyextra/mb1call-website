@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { products } from "@/lib/catalog";
 import { canonicalUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -18,11 +19,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     { path: "/pin-flags", priority: 0.8, changeFrequency: "monthly" },
     { path: "/survey-stakes", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/forestry", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/line-marking", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/colours", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/accessories", priority: 0.75, changeFrequency: "monthly" },
     { path: "/about", priority: 0.7, changeFrequency: "monthly" },
     { path: "/contact", priority: 0.8, changeFrequency: "monthly" },
     { path: "/price-list", priority: 0.6, changeFrequency: "monthly" },
     { path: "/privacy", priority: 0.3, changeFrequency: "monthly" },
   ];
+
+  for (const product of products) {
+    entries.push({
+      path: `/products/${product.slug}`,
+      priority: 0.7,
+      changeFrequency: "monthly",
+    });
+  }
 
   return entries.map((entry) => ({
     url: canonicalUrl(entry.path),

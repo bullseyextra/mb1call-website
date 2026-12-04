@@ -4,10 +4,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useState } from "react";
 import { Logo } from "@/components/Logo";
-import { shopLinks, site } from "@/lib/site";
+import { useCart } from "@/components/cart/CartProvider";
+import { isShopPath, shopLinks } from "@/lib/catalog";
+import { site } from "@/lib/site";
 
 export function Header() {
   const pathname = usePathname();
+  const { ready, lines } = useCart();
   const [open, setOpen] = useState(false);
   const [shopOpen, setShopOpen] = useState(false);
   const shopId = useId();
@@ -42,10 +45,7 @@ export function Header() {
               <Link
                 href="/shop"
                 className={`rounded-full px-3 py-2 text-sm font-semibold ${
-                  pathname.startsWith("/shop") ||
-                  pathname.startsWith("/marking-paint") ||
-                  pathname.startsWith("/pin-flags") ||
-                  pathname.startsWith("/survey-stakes")
+                  isShopPath(pathname)
                     ? "text-brand"
                     : "text-white/90 hover:text-white"
                 }`}
@@ -69,7 +69,7 @@ export function Header() {
                 id={shopId}
                 className="absolute left-0 top-full z-20 min-w-52 rounded-2xl bg-cream py-2 text-ink shadow-xl ring-1 ring-line"
               >
-                {shopLinks.map((item) => (
+                {shopLinks().map((item) => (
                   <li key={item.href}>
                     <Link
                       href={item.href}
@@ -90,18 +90,16 @@ export function Header() {
         <div className="ml-auto hidden items-center gap-2 lg:ml-6 lg:flex">
           <Link
             href="/price-list"
+            className="rounded-full px-3 py-2 text-sm font-semibold text-white/90 hover:text-white"
+          >
+            Prices
+          </Link>
+          <Link
+            href="/order"
             className="rounded-full bg-brand px-4 py-2 text-sm font-semibold text-night hover:bg-brand-dark"
           >
-            Price list
+            Order{ready && lines.length > 0 ? ` (${lines.length})` : ""}
           </Link>
-          <a
-            href={site.jotforms.order}
-            className="rounded-full border border-brand bg-transparent px-4 py-2 text-sm font-semibold text-white hover:bg-brand hover:text-night"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Order now
-          </a>
         </div>
         <button
           type="button"
@@ -128,7 +126,7 @@ export function Header() {
             <MobileLink href="/shop" onNavigate={() => setOpen(false)}>
               Shop
             </MobileLink>
-            {shopLinks.map((item) => (
+            {shopLinks().map((item) => (
               <MobileLink
                 key={item.href}
                 href={item.href}
@@ -144,14 +142,13 @@ export function Header() {
             <MobileLink href="/price-list" onNavigate={() => setOpen(false)}>
               Price list
             </MobileLink>
-            <a
-              href={site.jotforms.order}
+            <Link
+              href="/order"
               className="mt-3 rounded-full bg-brand px-4 py-3 text-center text-sm font-semibold text-night"
-              target="_blank"
-              rel="noopener noreferrer"
+              onClick={() => setOpen(false)}
             >
-              Order now
-            </a>
+              Order{ready && lines.length > 0 ? ` (${lines.length})` : ""}
+            </Link>
             <a
               href={`tel:${site.phoneTel}`}
               className="rounded-full border border-white/20 px-4 py-3 text-center text-sm font-semibold"

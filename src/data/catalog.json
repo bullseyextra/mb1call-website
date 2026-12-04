@@ -1,0 +1,1708 @@
+{
+  "notice": "MB1Call 2027 retail prices for the items on the retail list. Canadian dollars. Applicable taxes are extra. Products not on that list keep their previous published prices. Five or more pallets: contact MB1Call for special pricing.",
+  "products": [
+    {
+      "id": "fluo-tp",
+      "slug": "fluo-tp",
+      "name": "Fluo TP",
+      "category": "construction",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "fluo-tp",
+      "pricingGroupLabel": "Fluo TP",
+      "summary": "Fluorescent inverted marking paint for survey layout and identification, and for roadworks, earthworks, pipework, and general construction. It uses the patented TP safety cap.",
+      "callouts": [
+        "Concrete, asphalt, grass, gravel, sand, stone, and wood",
+        "Up to 12 months, including on wet surfaces, depending on the surface, application, and UV",
+        "Usable from \u221220\u00b0C to 50\u00b0C",
+        "Dries in about 10 minutes",
+        "A full can dropped from 1.5 m stays intact",
+        "Apply head down and purge head up; works with the one-wheel applicator and gun handle"
+      ],
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans). A mixed case of different products uses the single-can price until this product reaches 12 cans.",
+      "unitLabel": "can",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
+      "sectionId": "fluo-tp",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "541525USCAN",
+          "sku": "541525USCAN",
+          "name": "Pink",
+          "swatch": "#ff4fa3"
+        },
+        {
+          "id": "541513USCAN",
+          "sku": "541513USCAN",
+          "name": "Red",
+          "swatch": "#d0121a"
+        },
+        {
+          "id": "541516USCAN",
+          "sku": "541516USCAN",
+          "name": "Orange",
+          "swatch": "#ff6a00"
+        },
+        {
+          "id": "541517USCAN",
+          "sku": "541517USCAN",
+          "name": "Yellow",
+          "swatch": "#ffe14a"
+        },
+        {
+          "id": "541518USCAN",
+          "sku": "541518USCAN",
+          "name": "Green",
+          "swatch": "#1f8a3b"
+        },
+        {
+          "id": "541519USCAN",
+          "sku": "541519USCAN",
+          "name": "Blue",
+          "swatch": "#1d4ed8"
+        },
+        {
+          "id": "541520USCAN",
+          "sku": "541520USCAN",
+          "name": "Violet",
+          "swatch": "#7c3aed"
+        }
+      ],
+      "image": "/media/paint/2027/fluo-tp.png",
+      "imageAlt": "2027 SOPPEC Fluo TP marking paint can",
+      "sheetHref": "/docs/SOPPEC-INC-FT-FLUO-TP-EN.pdf",
+      "sheetLabel": "Fluo TP product sheet (PDF)",
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1111,
+          "case": 908,
+          "tenCases": 769,
+          "pallet": 667
+        },
+        "capAtPallet": true
+      }
+    },
+    {
+      "id": "pro-marker",
+      "slug": "pro-marker",
+      "name": "Pro Marker",
+      "category": "construction",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "pro-marker",
+      "pricingGroupLabel": "Pro Marker",
+      "summary": "Non-fluorescent worksite marker for roads, signage, earthworks, pipework, building work, and electrical identification. It uses the same patented TP safety cap as Fluo TP.",
+      "callouts": [
+        "Concrete, asphalt, sand, wood, and grass, including when the surface is wet",
+        "More than 12 months, depending on conditions, with resistance to weather and UV",
+        "Usable from \u221220\u00b0C to 50\u00b0C",
+        "Dries in about 10 minutes",
+        "Strong covering power for painting over older marks",
+        "Canada list colours: red, yellow, white, black, and grey"
+      ],
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans). A mixed case of different products uses the single-can price until this product reaches 12 cans.",
+      "unitLabel": "can",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
+      "sectionId": "pro-marker",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "141504USCAN",
+          "sku": "141504USCAN",
+          "name": "Red",
+          "swatch": "#d0121a"
+        },
+        {
+          "id": "141502USCAN",
+          "sku": "141502USCAN",
+          "name": "Yellow",
+          "swatch": "#ffe14a"
+        },
+        {
+          "id": "141500USCAN",
+          "sku": "141500USCAN",
+          "name": "White",
+          "swatch": "#f4f1ea"
+        },
+        {
+          "id": "141503USCAN",
+          "sku": "141503USCAN",
+          "name": "Black",
+          "swatch": "#1a1a1a"
+        },
+        {
+          "id": "141507USCAN",
+          "sku": "141507USCAN",
+          "name": "Grey",
+          "swatch": "#8e8e93"
+        }
+      ],
+      "image": "/media/paint/2027/pro-marker.png",
+      "imageAlt": "2027 SOPPEC Pro Marker can",
+      "sheetHref": "/docs/SOPPEC-INC-FT-PRO-MARKER-EN.pdf",
+      "sheetLabel": "Pro Marker product sheet (PDF)",
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1111,
+          "case": 908,
+          "tenCases": 769,
+          "pallet": 667
+        },
+        "capAtPallet": true
+      }
+    },
+    {
+      "id": "fluo-tp-hydro",
+      "slug": "fluo-tp-hydro",
+      "name": "Fluo TP Hydro",
+      "category": "construction",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "fluo-tp-hydro",
+      "pricingGroupLabel": "Fluo TP Hydro",
+      "summary": "Water-based fluorescent inverted paint for the same construction and survey marking as Fluo TP, with about 20% less VOC and less odour. The TP cap locks and is rated for a 1.5 m drop onto concrete.",
+      "callouts": [
+        "About 20% of the formula is water",
+        "Visible from more than 50 m",
+        "Usable from \u221215\u00b0C to 50\u00b0C",
+        "High pigment concentration for one-coat coverage",
+        "SOPPEC rates one can at up to 80 linear metres or 104 symbols",
+        "Orange and pink are the colours on the 2027 Canada list"
+      ],
+      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "unitLabel": "can",
+      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "sectionId": "fluo-tp-hydro",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "543525USCAN",
+          "sku": "543525USCAN",
+          "name": "Pink",
+          "swatch": "#ff4fa3"
+        },
+        {
+          "id": "543516USCAN",
+          "sku": "543516USCAN",
+          "name": "Orange",
+          "swatch": "#ff6a00"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1059,
+          "case": 866,
+          "tenCases": 732,
+          "pallet": 635,
+          "fivePallets": 602,
+          "tenPallets": 581
+        }
+      },
+      "image": "/media/paint/2027/fluo-tp-hydro.png",
+      "imageAlt": "2027 SOPPEC Fluo TP Hydro can"
+    },
+    {
+      "id": "ideal-spray",
+      "slug": "ideal-spray",
+      "name": "Ideal Spray",
+      "category": "construction",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "ideal-spray",
+      "pricingGroupLabel": "Ideal Spray",
+      "summary": "Fluorescent marking paint with a 360\u00b0 valve, so it sprays upright, sideways, or upside down. Used for earthworks, landscaping, sewers, mines, tunnels, and vertical or horizontal second-fix work.",
+      "callouts": [
+        "Any-position spray; do not purge the can",
+        "Concrete, asphalt, grass, and wood, including wet surfaces",
+        "About 12 months, depending on conditions and surface",
+        "Usable from \u221220\u00b0C to 50\u00b0C",
+        "Dries in about 10 minutes",
+        "Hold the can within about 10 cm of the surface"
+      ],
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans). A mixed case of different products uses the single-can price until this product reaches 12 cans.",
+      "unitLabel": "can",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
+      "sectionId": "ideal-spray-360",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "141825USCANCO",
+          "sku": "141825USCANCO",
+          "name": "Pink",
+          "swatch": "#ff4fa3"
+        },
+        {
+          "id": "141813USCANCO",
+          "sku": "141813USCANCO",
+          "name": "Red",
+          "swatch": "#d0121a"
+        },
+        {
+          "id": "141816USCANCO",
+          "sku": "141816USCANCO",
+          "name": "Orange",
+          "swatch": "#ff6a00"
+        },
+        {
+          "id": "141817USCANCO",
+          "sku": "141817USCANCO",
+          "name": "Yellow",
+          "swatch": "#ffe14a"
+        },
+        {
+          "id": "141818USCANCO",
+          "sku": "141818USCANCO",
+          "name": "Green",
+          "swatch": "#1f8a3b"
+        },
+        {
+          "id": "141819USCANCO",
+          "sku": "141819USCANCO",
+          "name": "Blue",
+          "swatch": "#1d4ed8"
+        },
+        {
+          "id": "141800USCANCO",
+          "sku": "141800USCANCO",
+          "name": "White",
+          "swatch": "#f4f1ea"
+        }
+      ],
+      "image": "/media/paint/2027/ideal-spray.png",
+      "imageAlt": "2027 SOPPEC Ideal Spray can",
+      "sheetHref": "/docs/SOPPEC-INC-FT-IDEAL-SPRAY-EN.pdf",
+      "sheetLabel": "Ideal Spray product sheet (PDF)",
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1195,
+          "case": 978,
+          "tenCases": 827,
+          "pallet": 716
+        },
+        "capAtPallet": true
+      }
+    },
+    {
+      "id": "s-mark",
+      "slug": "s-mark",
+      "name": "S-Mark",
+      "category": "construction",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "s-mark",
+      "pricingGroupLabel": "S-Mark",
+      "summary": "Everyday ground marking for roadworks, earthworks, piping, buildings, electrical work, and locating underground utilities. The TP cap matches the paint colour.",
+      "callouts": [
+        "Concrete, asphalt, grass, gravel, sand, stone, and wood",
+        "Fluorescent marks up to 6 months, depending on conditions, surface, and UV",
+        "White and black may last longer than the fluorescent colours",
+        "Usable down to \u221215\u00b0C",
+        "Dries in about 10 minutes",
+        "About 55 m by 2 cm from one can with the one-wheel applicator"
+      ],
+      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "unitLabel": "can",
+      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "sectionId": "s-mark",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "141900USCAN",
+          "sku": "141900USCAN",
+          "name": "White",
+          "swatch": "#f4f1ea"
+        },
+        {
+          "id": "141903USCAN",
+          "sku": "141903USCAN",
+          "name": "Black",
+          "swatch": "#1a1a1a"
+        },
+        {
+          "id": "141925USCAN",
+          "sku": "141925USCAN",
+          "name": "Fluorescent pink",
+          "swatch": "#ff4fa3"
+        },
+        {
+          "id": "141913USCAN",
+          "sku": "141913USCAN",
+          "name": "Fluorescent red",
+          "swatch": "#ff2d2d"
+        },
+        {
+          "id": "141916USCAN",
+          "sku": "141916USCAN",
+          "name": "Fluorescent orange",
+          "swatch": "#ff6a00"
+        },
+        {
+          "id": "141917USCAN",
+          "sku": "141917USCAN",
+          "name": "Fluorescent yellow",
+          "swatch": "#ffe14a"
+        },
+        {
+          "id": "141918USCAN",
+          "sku": "141918USCAN",
+          "name": "Fluorescent green",
+          "swatch": "#3ddc5a"
+        },
+        {
+          "id": "141919USCAN",
+          "sku": "141919USCAN",
+          "name": "Fluorescent blue",
+          "swatch": "#3d7eff"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1023,
+          "case": 837,
+          "tenCases": 709,
+          "pallet": 614,
+          "fivePallets": 583,
+          "tenPallets": 562
+        }
+      },
+      "image": "/media/paint/2027/s-mark.png",
+      "imageAlt": "2027 SOPPEC S-Mark can"
+    },
+    {
+      "id": "mark-and-go",
+      "slug": "mark-and-go",
+      "name": "Mark & Go",
+      "category": "construction",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "mark-and-go",
+      "pricingGroupLabel": "Mark & Go",
+      "summary": "Temporary construction marking paint. The 2027 can is labelled chalk-based, for a mark that lasts under a month. SOPPEC does not publish a separate Mark & Go specification page.",
+      "callouts": [
+        "Chalk-based temporary mark",
+        "Under 1 month, as printed on the 2027 can",
+        "Seven colours on the Canada list: white, red, orange, yellow, green, blue, and pink"
+      ],
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans). A mixed case of different products uses the single-can price until this product reaches 12 cans.",
+      "unitLabel": "can",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
+      "sectionId": "mark-and-go",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "182025USCAN",
+          "sku": "182025USCAN",
+          "name": "Pink",
+          "swatch": "#ff4fa3"
+        },
+        {
+          "id": "182013USCAN",
+          "sku": "182013USCAN",
+          "name": "Red",
+          "swatch": "#d0121a"
+        },
+        {
+          "id": "182016USCAN",
+          "sku": "182016USCAN",
+          "name": "Orange",
+          "swatch": "#ff6a00"
+        },
+        {
+          "id": "182017USCAN",
+          "sku": "182017USCAN",
+          "name": "Yellow",
+          "swatch": "#ffe14a"
+        },
+        {
+          "id": "182018USCAN",
+          "sku": "182018USCAN",
+          "name": "Green",
+          "swatch": "#1f8a3b"
+        },
+        {
+          "id": "182019USCAN",
+          "sku": "182019USCAN",
+          "name": "Blue",
+          "swatch": "#1d4ed8"
+        },
+        {
+          "id": "182000USCAN",
+          "sku": "182000USCAN",
+          "name": "White",
+          "swatch": "#f4f1ea"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1023,
+          "case": 837,
+          "tenCases": 709,
+          "pallet": 614
+        },
+        "capAtPallet": true
+      },
+      "image": "/media/paint/2027/mark-and-go.png",
+      "imageAlt": "2027 SOPPEC Mark and Go can",
+      "badge": "NEW"
+    },
+    {
+      "id": "protect-mark",
+      "slug": "protect-mark",
+      "name": "Protect Mark",
+      "category": "construction",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "protect-mark",
+      "pricingGroupLabel": "Protect Mark",
+      "summary": "Clear aerosol varnish that covers a chalk line or spray mark so the mark stays visible longer.",
+      "callouts": [
+        "Resists UV and mechanical wear",
+        "Colourless when applied",
+        "Usable down to \u221215\u00b0C",
+        "Dries in 5 to 10 minutes",
+        "Patented TP safety cap",
+        "Works with the one-wheel applicator and gun handle"
+      ],
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans). A mixed case of different products uses the single-can price until this product reaches 12 cans.",
+      "unitLabel": "can",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
+      "sectionId": "protect-mark",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "142000USCAN",
+          "sku": "142000USCAN",
+          "name": "Protect Mark",
+          "swatch": "#3a3f4b"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1257,
+          "case": 1029,
+          "tenCases": 870,
+          "pallet": 754
+        },
+        "capAtPallet": true
+      },
+      "image": "/media/soppec/protect-mark.png",
+      "imageAlt": "SOPPEC Protect Mark clear protective coat can"
+    },
+    {
+      "id": "fluo-marker",
+      "slug": "fluo-marker",
+      "name": "Fluo Marker",
+      "category": "forestry",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "fluo-marker",
+      "pricingGroupLabel": "Fluo Marker",
+      "summary": "Fluorescent forestry marker for short and medium-term work: trees to fell, thinning, temporary stand or plot boundaries, logs awaiting sale, and lumber inventories.",
+      "callouts": [
+        "Highly visible on timber, including from a distance",
+        "1 to 2 years, depending on the surface, application, and UV",
+        "Usable from \u221215\u00b0C to 50\u00b0C",
+        "Dries in about 5 minutes",
+        "Use head up and purge head down",
+        "Works with the forestry spray handle"
+      ],
+      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "unitLabel": "can",
+      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "sectionId": "fluo-marker",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "131325USCAN",
+          "sku": "131325USCAN",
+          "name": "Pink",
+          "swatch": "#ff4fa3"
+        },
+        {
+          "id": "131313USCAN",
+          "sku": "131313USCAN",
+          "name": "Red",
+          "swatch": "#d0121a"
+        },
+        {
+          "id": "131316USCAN",
+          "sku": "131316USCAN",
+          "name": "Orange",
+          "swatch": "#ff6a00"
+        },
+        {
+          "id": "131317USCAN",
+          "sku": "131317USCAN",
+          "name": "Yellow",
+          "swatch": "#ffe14a"
+        },
+        {
+          "id": "131318USCAN",
+          "sku": "131318USCAN",
+          "name": "Green",
+          "swatch": "#1f8a3b"
+        },
+        {
+          "id": "131319USCAN",
+          "sku": "131319USCAN",
+          "name": "Blue",
+          "swatch": "#1d4ed8"
+        },
+        {
+          "id": "131300USCAN",
+          "sku": "131300USCAN",
+          "name": "White",
+          "swatch": "#f4f1ea"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1369,
+          "case": 1121,
+          "tenCases": 948,
+          "pallet": 821,
+          "fivePallets": 780,
+          "tenPallets": 751
+        }
+      },
+      "image": "/media/paint/2027/fluo-marker.png",
+      "imageAlt": "2027 SOPPEC Fluo Marker forestry can"
+    },
+    {
+      "id": "strong-marker",
+      "slug": "strong-marker",
+      "name": "Strong Marker",
+      "category": "forestry",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "strong-marker",
+      "pricingGroupLabel": "Strong Marker",
+      "summary": "Non-fluorescent forestry marker for long-term tree marks, stand and plot boundaries, trees to leave standing, and trail marks.",
+      "callouts": [
+        "Adhesion and covering power on timber, with good weather resistance",
+        "4 to 6 years, depending on conditions and surface",
+        "Usable from \u221220\u00b0C to 50\u00b0C",
+        "Dries in about 1 to 1.5 hours",
+        "Shake for at least a minute before use, then purge head down",
+        "Canada list includes a light blue as well as the standard forestry colours"
+      ],
+      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "unitLabel": "can",
+      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "sectionId": "strong-marker",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "131704USCAN",
+          "sku": "131704USCAN",
+          "name": "Red",
+          "swatch": "#d0121a"
+        },
+        {
+          "id": "131706USCAN",
+          "sku": "131706USCAN",
+          "name": "Orange",
+          "swatch": "#ff6a00"
+        },
+        {
+          "id": "131702USCAN",
+          "sku": "131702USCAN",
+          "name": "Yellow",
+          "swatch": "#ffe14a"
+        },
+        {
+          "id": "131705USCAN",
+          "sku": "131705USCAN",
+          "name": "Green",
+          "swatch": "#1f8a3b"
+        },
+        {
+          "id": "131700USCAN",
+          "sku": "131700USCAN",
+          "name": "White",
+          "swatch": "#f4f1ea"
+        },
+        {
+          "id": "131703USCAN",
+          "sku": "131703USCAN",
+          "name": "Black",
+          "swatch": "#1a1a1a"
+        },
+        {
+          "id": "131710USCAN",
+          "sku": "131710USCAN",
+          "name": "Light blue",
+          "swatch": "#7ec8ff"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1570,
+          "case": 1284,
+          "tenCases": 1087,
+          "pallet": 942,
+          "fivePallets": 894,
+          "tenPallets": 861
+        }
+      },
+      "image": "/media/paint/2027/strong-marker.png",
+      "imageAlt": "2027 SOPPEC Strong Marker forestry can"
+    },
+    {
+      "id": "standard-marker",
+      "slug": "standard-marker",
+      "name": "Standard Marker",
+      "category": "forestry",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "standard-marker",
+      "pricingGroupLabel": "Standard Marker",
+      "summary": "Non-fluorescent forestry marker for temporary timber identification in sawmills, and for logs, pallets, wood panels, and stencils.",
+      "callouts": [
+        "Adhesion and covering power on wood",
+        "1 to 2 years, depending on conditions and surface",
+        "Usable from \u221220\u00b0C to 50\u00b0C",
+        "Dries in about 10 minutes",
+        "Use head up with the forestry spray handle"
+      ],
+      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "unitLabel": "can",
+      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "sectionId": "standard-marker",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "231904USCAN",
+          "sku": "231904USCAN",
+          "name": "Red",
+          "swatch": "#d0121a"
+        },
+        {
+          "id": "231902USCAN",
+          "sku": "231902USCAN",
+          "name": "Yellow",
+          "swatch": "#ffe14a"
+        },
+        {
+          "id": "231905USCAN",
+          "sku": "231905USCAN",
+          "name": "Green",
+          "swatch": "#1f8a3b"
+        },
+        {
+          "id": "231901USCAN",
+          "sku": "231901USCAN",
+          "name": "Blue",
+          "swatch": "#1d4ed8"
+        },
+        {
+          "id": "231903USCAN",
+          "sku": "231903USCAN",
+          "name": "Black",
+          "swatch": "#1a1a1a"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1277,
+          "case": 1044,
+          "tenCases": 884,
+          "pallet": 766,
+          "fivePallets": 728,
+          "tenPallets": 701
+        }
+      },
+      "image": "/media/paint/2027/standard-marker.png",
+      "imageAlt": "2027 SOPPEC Standard Marker forestry can"
+    },
+    {
+      "id": "wlt-marker",
+      "slug": "wlt-marker",
+      "name": "WLT Marker",
+      "category": "forestry",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "wlt-marker",
+      "pricingGroupLabel": "WLT Marker",
+      "summary": "Wet-wood forestry marker developed for the North American market. Used on standing timber, sawn lumber, logs, pulpwood, and railroad ties.",
+      "callouts": [
+        "Adhesion on wet, damp, or dry wood",
+        "Visibility up to 6 months",
+        "Fast drying and good weather resistance",
+        "Use head up with the forestry spray handle",
+        "Canada list colours: white, dark blue, pink, and light blue"
+      ],
+      "packSummary": "12 cans per case. 76 cases per pallet (912 cans).",
+      "unitLabel": "can",
+      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "sectionId": "wlt-marker",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "132309USCAN",
+          "sku": "132309USCAN",
+          "name": "Pink",
+          "swatch": "#ff4fa3"
+        },
+        {
+          "id": "132300USCAN",
+          "sku": "132300USCAN",
+          "name": "White",
+          "swatch": "#f4f1ea"
+        },
+        {
+          "id": "132310USCAN",
+          "sku": "132310USCAN",
+          "name": "Light blue",
+          "swatch": "#7ec8ff"
+        },
+        {
+          "id": "132301USCAN",
+          "sku": "132301USCAN",
+          "name": "Dark blue",
+          "swatch": "#0b3a82"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1570,
+          "case": 1284,
+          "tenCases": 1087,
+          "pallet": 942,
+          "fivePallets": 894,
+          "tenPallets": 861
+        }
+      },
+      "image": "/media/paint/2027/wlt-marker.png",
+      "imageAlt": "2027 SOPPEC WLT Marker can"
+    },
+    {
+      "id": "tracing",
+      "slug": "tracing",
+      "name": "Tracing",
+      "category": "line",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "tracing",
+      "pricingGroupLabel": "Tracing",
+      "summary": "Line-marking paint for indoor and outdoor layout in low-traffic areas: warehouses, sports grounds, cycle paths, and car parks.",
+      "callouts": [
+        "500 ml can",
+        "Crisp lines from a purpose-made nozzle",
+        "Dries in about 15 to 20 minutes",
+        "Apply from +5\u00b0C to 30\u00b0C",
+        "Use with a line-marking trolley or spray handle",
+        "The 2027 Canada list includes white, blue, black, red, green, and yellow"
+      ],
+      "packSummary": "500 ml can. 12 cans per case. Pallet price starts at 76 cases (912 cans).",
+      "unitLabel": "can",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
+      "sectionId": "tracing",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "151604USCAN",
+          "sku": "151604USCAN",
+          "name": "Red",
+          "swatch": "#d0121a",
+          "volume": "500 ml"
+        },
+        {
+          "id": "251602USCAN",
+          "sku": "251602USCAN",
+          "name": "Yellow",
+          "swatch": "#ffe14a",
+          "volume": "500 ml"
+        },
+        {
+          "id": "151605USCAN",
+          "sku": "151605USCAN",
+          "name": "Green",
+          "swatch": "#1f8a3b",
+          "volume": "500 ml"
+        },
+        {
+          "id": "151601USCAN",
+          "sku": "151601USCAN",
+          "name": "Blue",
+          "swatch": "#1d4ed8",
+          "volume": "500 ml"
+        },
+        {
+          "id": "151600USCAN",
+          "sku": "151600USCAN",
+          "name": "White",
+          "swatch": "#f4f1ea",
+          "volume": "500 ml"
+        },
+        {
+          "id": "151603USCAN",
+          "sku": "151603USCAN",
+          "name": "Black",
+          "swatch": "#1a1a1a",
+          "volume": "500 ml"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 12,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1578,
+          "case": 1291,
+          "tenCases": 1092,
+          "pallet": 946
+        },
+        "capAtPallet": true
+      },
+      "image": "/media/paint/2027/tracing.png",
+      "imageAlt": "2027 SOPPEC Tracing 500 ml line-marking can"
+    },
+    {
+      "id": "ral-premium",
+      "slug": "ral-premium",
+      "name": "RAL Premium",
+      "category": "colours",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "ral-premium",
+      "pricingGroupLabel": "RAL Premium",
+      "summary": "Acrylic premium touch-up paint for metal, indoors and outdoors. SOPPEC says no primer is required on metal.",
+      "callouts": [
+        "High coverage and fast drying",
+        "Interior and exterior",
+        "Shake for at least 2 minutes and spray about 25 cm from the surface",
+        "About 2 m\u00b2 per can, depending on the surface",
+        "Several thin coats cover better than one thick coat",
+        "Gloss and matt RAL colours on the 2027 Canada list, including jet black in both finishes"
+      ],
+      "packSummary": "6 cans per case. MB1Call's 2027 retail pallet price starts at 76 cases (456 cans).",
+      "unitLabel": "can",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
+      "sectionId": "ral-premium",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "name": "RAL 1003 Yellow gloss",
+          "swatch": "#f5c400",
+          "volume": "400 ml",
+          "id": "424103USCAN",
+          "sku": "424103USCAN"
+        },
+        {
+          "name": "RAL 1023 Traffic yellow gloss",
+          "swatch": "#f0c419",
+          "id": "424107USCAN",
+          "sku": "424107USCAN"
+        },
+        {
+          "name": "RAL 2010 Signal orange gloss",
+          "swatch": "#ff5a1f",
+          "id": "424151USCAN",
+          "sku": "424151USCAN"
+        },
+        {
+          "name": "RAL 3020 Traffic red gloss",
+          "swatch": "#c1121f",
+          "volume": "400 ml",
+          "id": "424113USCAN",
+          "sku": "424113USCAN"
+        },
+        {
+          "name": "RAL 5002 Ultramarine blue gloss",
+          "swatch": "#1e3a8a",
+          "id": "424152USCAN",
+          "sku": "424152USCAN"
+        },
+        {
+          "name": "RAL 6005 Moss green gloss",
+          "swatch": "#2f4538",
+          "volume": "400 ml",
+          "id": "424120USCAN",
+          "sku": "424120USCAN"
+        },
+        {
+          "name": "RAL 7001 Silver grey gloss",
+          "swatch": "#c5c7c4",
+          "volume": "400 ml",
+          "id": "424124USCAN",
+          "sku": "424124USCAN"
+        },
+        {
+          "name": "RAL 7024 Graphite grey gloss",
+          "swatch": "#474a51",
+          "id": "424126USCAN",
+          "sku": "424126USCAN"
+        },
+        {
+          "name": "RAL 9005 Jet black gloss",
+          "swatch": "#161616",
+          "volume": "400 ml",
+          "id": "424131USCAN",
+          "sku": "424131USCAN"
+        },
+        {
+          "name": "RAL 9005 Jet black matt",
+          "swatch": "#161616",
+          "volume": "400 ml",
+          "id": "424133USCAN",
+          "sku": "424133USCAN"
+        },
+        {
+          "name": "RAL 9016 Traffic white gloss",
+          "swatch": "#f7f7f5",
+          "id": "424138USCAN",
+          "sku": "424138USCAN"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 6,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1379,
+          "case": 1128,
+          "tenCases": 955,
+          "pallet": 828
+        },
+        "capAtPallet": true
+      },
+      "image": "/media/paint/2027/ral-premium.png",
+      "imageAlt": "2027 SOPPEC RAL Premium touch-up can, RAL 1003"
+    },
+    {
+      "id": "zinc-matt-97",
+      "slug": "zinc-matte-97",
+      "name": "Galva Zinc Matte 97%",
+      "category": "colours",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "zinc-matt-97",
+      "pricingGroupLabel": "Galva Zinc Matte 97%",
+      "summary": "Cold galvanizing spray, 97% zinc, for bare or galvanized steel such as pipes. It forms a self-protecting primer layer and can be spot welded.",
+      "callouts": [
+        "Heat resistance up to 350\u00b0C",
+        "Dust-free in about 10 to 15 minutes; touch dry in about 20 to 30 minutes",
+        "Can be painted over after about 24 hours",
+        "Epoxy-ester binder with high-purity zinc",
+        "Clean, dry, grease-free metal; spray about 25 cm away in thin coats"
+      ],
+      "packSummary": "6 cans per case. MB1Call's 2027 retail pallet price starts at 76 cases (456 cans).",
+      "unitLabel": "can",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
+      "sectionId": "galva-zinc-matte",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "424001USCAN",
+          "sku": "424001USCAN",
+          "name": "Galva Zinc Matte 97%",
+          "swatch": "#a8a8a4",
+          "volume": "400 ml"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 6,
+        "palletCases": 76,
+        "breaks": {
+          "unit": 1960,
+          "case": 1604,
+          "tenCases": 1357,
+          "pallet": 1176
+        },
+        "capAtPallet": true
+      },
+      "image": "/media/paint/2027/zinc-matt-97.png",
+      "imageAlt": "2027 SOPPEC Galva Zinc Matte 97% can"
+    },
+    {
+      "id": "zinc-alu-gloss",
+      "slug": "zinc-alu-gloss",
+      "name": "Galva Zinc Alu Gloss",
+      "category": "colours",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "zinc-alu-gloss",
+      "pricingGroupLabel": "Galva Zinc Alu Gloss",
+      "summary": "Gloss cold-galvanizing spray that protects against corrosion and restores shine on galvanized steel and other metal. Used on damaged zinc plating, welds, drillings, fences, and metal structures.",
+      "callouts": [
+        "Primer and finish in one coat system",
+        "Heat resistance up to 250\u00b0C",
+        "Epoxy-ester binder with high-purity zinc",
+        "Clean, dry metal; several thin coats, about 20 minutes between coats",
+        "One finish on the Canada list, SKU 424000USCAN"
+      ],
+      "packSummary": "400 ml can. 6 cans per case. 168 cases per pallet (1,008 cans).",
+      "unitLabel": "can",
+      "priceNote": "SOPPEC minimum suggested resale per can, effective January 1, 2027.",
+      "sectionId": "galva-zinc-alu",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "424000USCAN",
+          "sku": "424000USCAN",
+          "name": "Zinc alu gloss",
+          "swatch": "#d5d5d2",
+          "volume": "400 ml"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "caseSize": 6,
+        "palletCases": 168,
+        "breaks": {
+          "unit": 1604,
+          "case": 1312,
+          "tenCases": 1111,
+          "pallet": 962,
+          "fivePallets": 913,
+          "tenPallets": 880
+        }
+      },
+      "image": "/media/soppec/zinc-alu-gloss.png",
+      "imageAlt": "SOPPEC Galva Zinc Alu Gloss cold galvanizing can"
+    },
+    {
+      "id": "primer-500",
+      "slug": "primer-500",
+      "name": "Primer 500 ml",
+      "category": "colours",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "primer-500",
+      "pricingGroupLabel": "Primer 500 ml",
+      "summary": "SOPPEC Colors primer in a 500 ml can, for preparing metal, wood, plastic, and similar surfaces before paint. The 2027 Canada list does not print an item code for this primer.",
+      "callouts": [
+        "500 ml, as printed on the SOPPEC primer can",
+        "Bare steel, lightly rusted steel, plastic, and wood",
+        "Dust dry in about 10 to 15 minutes; touch dry in about 15 to 25 minutes",
+        "Leave about 12 hours between coats; heat resistance listed at 110\u00b0C",
+        "Clean, dry, grease-free surface; spray about 25 cm away",
+        "No item code on the 2027 Canada list"
+      ],
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans), the same columns as the other aerosols on the 2027 MB1Call retail list.",
+      "unitLabel": "can",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
+      "sectionId": "primer-500",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "primer-500-ml",
+          "name": "Primer 500 ml",
+          "swatch": "#c4b8a5",
+          "volume": "500 ml"
+        }
+      ],
+      "pricing": {
+        "mode": "cans",
+        "breaks": {
+          "unit": 1718,
+          "case": 1406,
+          "tenCases": 1190,
+          "pallet": 1031
+        },
+        "caseSize": 12,
+        "palletCases": 76,
+        "capAtPallet": true
+      },
+      "image": "/media/soppec/primer.png",
+      "imageAlt": "SOPPEC Colors primer can, 500 ml"
+    },
+    {
+      "id": "duo-marking-wand",
+      "slug": "duo-marking-wand",
+      "name": "Duo marking wand",
+      "category": "accessories",
+      "brand": "SOPPEC",
+      "source": "mb1call-2027",
+      "pricingGroup": "duo-marking-wand",
+      "pricingGroupLabel": "Duo marking wand",
+      "summary": "Marking wand with a wheel that comes off, for line striping or sport marking without bending. Compatible with SOPPEC Construction and SOPPEC Line aerosols.",
+      "callouts": [
+        "Wheel installs and removes without tools",
+        "Built to reduce awkward postures",
+        "Fits different aerosol sizes",
+        "Black; reference 442617USCAN"
+      ],
+      "packSummary": "Sold individually.",
+      "unitLabel": "each",
+      "priceNote": "MB1Call 2027 retail price: $68.99 each, or $63.99 each when you order 10 or more.",
+      "sectionId": "duo-marking-wand",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "442617USCAN",
+          "sku": "442617USCAN",
+          "name": "Duo marking wand",
+          "swatch": "#2a3142"
+        }
+      ],
+      "pricing": {
+        "mode": "quantity",
+        "breaks": [
+          {
+            "minQty": 1,
+            "unitCents": 6899,
+            "label": "Each"
+          },
+          {
+            "minQty": 10,
+            "unitCents": 6399,
+            "label": "10 or more"
+          }
+        ]
+      },
+      "image": "/media/soppec/duo-wand.png",
+      "imageAlt": "SOPPEC duo marking wand with a removable wheel"
+    },
+    {
+      "id": "single-wheel-pvc-wand",
+      "slug": "single-wheel-pvc-wand",
+      "name": "Single-wheel PVC marking wand",
+      "category": "accessories",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "single-wheel-pvc-wand",
+      "pricingGroupLabel": "Single-wheel PVC marking wand",
+      "summary": "One-wheel applicator for upright line marking with SOPPEC aerosols, so the user does not have to bend and spray by hand.",
+      "callouts": [
+        "Lightweight PVC wand with one wheel",
+        "Fits different aerosol sizes",
+        "Reference 441617 on the SOPPEC page"
+      ],
+      "packSummary": "Sold individually. Price on request.",
+      "unitLabel": "each",
+      "priceNote": "Price on request. It can still be added to the order.",
+      "sectionId": "single-wheel-pvc-wand",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "441617",
+          "sku": "441617",
+          "name": "Single-wheel PVC marking wand",
+          "swatch": "#2a3142"
+        }
+      ],
+      "pricing": {
+        "mode": "on-request"
+      },
+      "image": "/media/soppec/single-wheel.png",
+      "imageAlt": "SOPPEC one-wheel marking wand"
+    },
+    {
+      "id": "wheel-free-marking-wand",
+      "slug": "wheel-free-marking-wand",
+      "name": "Wheel-free marking wand",
+      "category": "accessories",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "wheel-free-marking-wand",
+      "pricingGroupLabel": "Wheel-free marking wand",
+      "summary": "Wheel-free marking wand. The 2027 list marks this wand as limited quantity.",
+      "callouts": [
+        "Limited quantity",
+        "Sold individually"
+      ],
+      "packSummary": "Sold individually. Price on request.",
+      "unitLabel": "each",
+      "priceNote": "Price on request. It can still be added to the order.",
+      "sectionId": "wheel-free-marking-wand",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "441617USCAN",
+          "sku": "441617USCAN",
+          "name": "Wheel-free marking wand",
+          "swatch": "#2a3142"
+        }
+      ],
+      "badge": "Limited quantity",
+      "pricing": {
+        "mode": "on-request"
+      }
+    },
+    {
+      "id": "pvc-marking-spray-gun",
+      "slug": "pvc-marking-spray-gun",
+      "name": "PVC marking spray gun",
+      "category": "accessories",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "pvc-marking-spray-gun",
+      "pricingGroupLabel": "PVC marking spray gun",
+      "summary": "Lightweight plastic spray-gun handle for professional ground marking, including stencil work.",
+      "callouts": [
+        "Fits different aerosol sizes",
+        "Reference 432447"
+      ],
+      "packSummary": "Sold individually. Price on request.",
+      "unitLabel": "each",
+      "priceNote": "Price on request. It can still be added to the order.",
+      "sectionId": "pvc-marking-spray-gun",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "432447",
+          "sku": "432447",
+          "name": "PVC marking spray gun",
+          "swatch": "#2a3142"
+        }
+      ],
+      "pricing": {
+        "mode": "on-request"
+      },
+      "image": "/media/soppec/spray-gun.png",
+      "imageAlt": "SOPPEC plastic marking spray gun handle"
+    },
+    {
+      "id": "metal-forestry-spray-handle",
+      "slug": "metal-forestry-spray-handle",
+      "name": "Metal forestry spray handle",
+      "category": "accessories",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "metal-forestry-spray-handle",
+      "pricingGroupLabel": "Metal forestry spray handle",
+      "summary": "Metal handle that clips onto a forestry-cap aerosol so the can is easier to aim and hold.",
+      "callouts": [
+        "Metal construction",
+        "Only for aerosols with a forestry cap",
+        "Reference 432442"
+      ],
+      "packSummary": "Sold individually. Price on request.",
+      "unitLabel": "each",
+      "priceNote": "Price on request. It can still be added to the order.",
+      "sectionId": "metal-forestry-spray-handle",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "432442",
+          "sku": "432442",
+          "name": "Metal forestry spray handle",
+          "swatch": "#2a3142"
+        }
+      ],
+      "pricing": {
+        "mode": "on-request"
+      },
+      "image": "/media/soppec/forestry-handle.png",
+      "imageAlt": "SOPPEC metal forestry spray handle on a can"
+    },
+    {
+      "id": "universal-plastic-spray-handle",
+      "slug": "universal-plastic-spray-handle",
+      "name": "Universal plastic spray handle",
+      "category": "accessories",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "universal-plastic-spray-handle",
+      "pricingGroupLabel": "Universal plastic spray handle",
+      "summary": "Plastic handle for SOPPEC touch-up aerosols. It clips on, keeps paint off the fingers, and can be used with gloves.",
+      "callouts": [
+        "Fits different aerosol sizes",
+        "Reference 444000"
+      ],
+      "packSummary": "Sold individually. Price on request.",
+      "unitLabel": "each",
+      "priceNote": "Price on request. It can still be added to the order.",
+      "sectionId": "universal-plastic-spray-handle",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "444000",
+          "sku": "444000",
+          "name": "Universal plastic spray handle",
+          "swatch": "#2a3142"
+        }
+      ],
+      "pricing": {
+        "mode": "on-request"
+      },
+      "image": "/media/soppec/universal-handle.png",
+      "imageAlt": "SOPPEC universal plastic spray handle on an aerosol"
+    },
+    {
+      "id": "driver-purespray-trolley",
+      "slug": "driver-purespray-trolley",
+      "name": "Driver Purespray four-wheel trolley",
+      "category": "accessories",
+      "brand": "SOPPEC",
+      "source": "soppec-2027",
+      "pricingGroup": "driver-purespray-trolley",
+      "pricingGroupLabel": "Driver Purespray four-wheel trolley",
+      "summary": "Four-wheel Driver Purespray trolley for line marking.",
+      "callouts": [
+        "Sold individually"
+      ],
+      "packSummary": "Sold individually. Price on request.",
+      "unitLabel": "each",
+      "priceNote": "Price on request. It can still be added to the order.",
+      "sectionId": "driver-purespray-trolley",
+      "inSoppecList": true,
+      "variants": [
+        {
+          "id": "441600PURE",
+          "sku": "441600PURE",
+          "name": "Driver Purespray four-wheel trolley",
+          "swatch": "#2a3142"
+        }
+      ],
+      "pricing": {
+        "mode": "on-request"
+      }
+    },
+    {
+      "id": "pin-flags-21",
+      "slug": "pin-flags-21",
+      "name": "21-inch pin flags",
+      "category": "flags",
+      "brand": "MB1Call",
+      "source": "mb1call-2027",
+      "pricingGroup": "pin-flags-21",
+      "pricingGroupLabel": "21-inch pin flags",
+      "summary": "Pin flags for construction, surveying, and utility marking. A 21-inch staff with a 4 \u00d7 5-inch flag, sold in bundles of 100. A case is 10 bundles. All six colours use the same 2027 retail price.",
+      "callouts": [
+        "21-inch staff",
+        "4 \u00d7 5-inch flag",
+        "Bundle of 100",
+        "Case of 10 bundles"
+      ],
+      "packSummary": "Bundle of 100. A case of 10 bundles is $142.80 ($14.28 a bundle).",
+      "unitLabel": "bundle",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra.",
+      "sectionId": "pin-flags-21",
+      "image": "/media/flags/orange.png",
+      "imageAlt": "21-inch pin flags",
+      "inSoppecList": false,
+      "pricing": {
+        "mode": "quantity",
+        "breaks": [
+          {
+            "minQty": 1,
+            "unitCents": 1650,
+            "label": "Bundle"
+          },
+          {
+            "minQty": 10,
+            "unitCents": 1428,
+            "label": "Case of 10 bundles"
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "pin-flags-21-pink",
+          "name": "Pink",
+          "swatch": "#ff4fa3",
+          "image": "/media/flags/pink.png",
+          "imageAlt": "Pink pin flag"
+        },
+        {
+          "id": "pin-flags-21-orange",
+          "name": "Orange",
+          "swatch": "#ff6a00",
+          "image": "/media/flags/orange.png",
+          "imageAlt": "Orange pin flag"
+        },
+        {
+          "id": "pin-flags-21-red",
+          "name": "Red",
+          "swatch": "#d0121a",
+          "image": "/media/flags/red.png",
+          "imageAlt": "Red pin flag"
+        },
+        {
+          "id": "pin-flags-21-yellow",
+          "name": "Yellow",
+          "swatch": "#ffe14a",
+          "image": "/media/flags/yellow.png",
+          "imageAlt": "Yellow pin flag"
+        },
+        {
+          "id": "pin-flags-21-green",
+          "name": "Green",
+          "swatch": "#1f8a3b",
+          "image": "/media/flags/green.png",
+          "imageAlt": "Green pin flag"
+        },
+        {
+          "id": "pin-flags-21-blue",
+          "name": "Blue",
+          "swatch": "#1d4ed8",
+          "image": "/media/flags/blue.png",
+          "imageAlt": "Blue pin flag"
+        }
+      ]
+    },
+    {
+      "id": "pin-flags-30",
+      "slug": "pin-flags-30",
+      "name": "30-inch pin flags",
+      "category": "flags",
+      "brand": "MB1Call",
+      "source": "mb1call-2027",
+      "pricingGroup": "pin-flags-30",
+      "pricingGroupLabel": "30-inch pin flags",
+      "summary": "Longer pin flags for the same field marking. A 30-inch staff with a 4 \u00d7 5-inch flag, sold in bundles of 100. A case is 10 bundles. All six colours use the same 2027 retail price.",
+      "callouts": [
+        "30-inch staff",
+        "4 \u00d7 5-inch flag",
+        "Bundle of 100",
+        "Case of 10 bundles"
+      ],
+      "packSummary": "Bundle of 100. A case of 10 bundles is $162.75. Extra bundles under the next case stay at $18.90.",
+      "unitLabel": "bundle",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra.",
+      "sectionId": "pin-flags-30",
+      "image": "/media/flags/pink.png",
+      "imageAlt": "30-inch pin flags",
+      "inSoppecList": false,
+      "pricing": {
+        "mode": "quantity",
+        "casePack": 10,
+        "caseTotalCents": 16275,
+        "breaks": [
+          {
+            "minQty": 1,
+            "unitCents": 1890,
+            "label": "Bundle"
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "pin-flags-30-pink",
+          "name": "Pink",
+          "swatch": "#ff4fa3",
+          "image": "/media/flags/pink.png",
+          "imageAlt": "Pink pin flag"
+        },
+        {
+          "id": "pin-flags-30-orange",
+          "name": "Orange",
+          "swatch": "#ff6a00",
+          "image": "/media/flags/orange.png",
+          "imageAlt": "Orange pin flag"
+        },
+        {
+          "id": "pin-flags-30-red",
+          "name": "Red",
+          "swatch": "#d0121a",
+          "image": "/media/flags/red.png",
+          "imageAlt": "Red pin flag"
+        },
+        {
+          "id": "pin-flags-30-yellow",
+          "name": "Yellow",
+          "swatch": "#ffe14a",
+          "image": "/media/flags/yellow.png",
+          "imageAlt": "Yellow pin flag"
+        },
+        {
+          "id": "pin-flags-30-green",
+          "name": "Green",
+          "swatch": "#1f8a3b",
+          "image": "/media/flags/green.png",
+          "imageAlt": "Green pin flag"
+        },
+        {
+          "id": "pin-flags-30-blue",
+          "name": "Blue",
+          "swatch": "#1d4ed8",
+          "image": "/media/flags/blue.png",
+          "imageAlt": "Blue pin flag"
+        }
+      ]
+    },
+    {
+      "id": "stake-48-unpainted",
+      "slug": "stake-48-unpainted",
+      "name": "48-inch survey stakes, unpainted",
+      "category": "stakes",
+      "brand": "MB1Call",
+      "source": "mb1call-2027",
+      "pricingGroup": "stake-48-unpainted",
+      "pricingGroupLabel": "48-inch survey stakes, unpainted",
+      "summary": "Unpainted 48-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. The 2027 retail list prices a bundle, 10 or more bundles, and a 40-bundle pallet.",
+      "callouts": [
+        "Bundle of 50",
+        "5/8\" \u00d7 1\u00bd\" lath",
+        "40 bundles per pallet"
+      ],
+      "packSummary": "Bundle of 50. Ten or more bundles use the 10+ rate. Forty bundles is the pallet price on the 2027 retail list.",
+      "unitLabel": "bundle",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra.",
+      "sectionId": "stake-48-unpainted",
+      "image": "/media/stakes/48-inch.png",
+      "imageAlt": "Unpainted 48-inch wooden survey lath",
+      "inSoppecList": false,
+      "pricing": {
+        "mode": "quantity",
+        "breaks": [
+          {
+            "minQty": 1,
+            "unitCents": 5999,
+            "label": "Bundle"
+          },
+          {
+            "minQty": 10,
+            "unitCents": 5100,
+            "label": "10 or more bundles"
+          },
+          {
+            "minQty": 40,
+            "unitCents": 4380,
+            "label": "Pallet (40 bundles)"
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "stake-48-unpainted",
+          "name": "48-inch survey stakes, unpainted",
+          "swatch": "#c4a574",
+          "image": "/media/stakes/48-inch.png",
+          "imageAlt": "Unpainted 48-inch wooden survey lath"
+        }
+      ]
+    },
+    {
+      "id": "stake-48-pink",
+      "slug": "stake-48-pink",
+      "name": "48-inch survey stakes, pink dipped",
+      "category": "stakes",
+      "brand": "MB1Call",
+      "source": "mb1call-2027",
+      "pricingGroup": "stake-48-pink",
+      "pricingGroupLabel": "48-inch survey stakes, pink dipped",
+      "summary": "Pink-dipped 48-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. The 2027 retail list lists this size as painted. Only the 48-inch stake is dipped.",
+      "callouts": [
+        "Bundle of 50",
+        "5/8\" \u00d7 1\u00bd\" lath",
+        "40 bundles per pallet"
+      ],
+      "packSummary": "Bundle of 50. Ten or more bundles use the 10+ rate. Forty bundles is the pallet price on the 2027 retail list.",
+      "unitLabel": "bundle",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra.",
+      "sectionId": "stake-48-pink",
+      "image": "/media/stakes/selection.png",
+      "imageAlt": "Pink-dipped wooden survey stakes",
+      "inSoppecList": false,
+      "pricing": {
+        "mode": "quantity",
+        "breaks": [
+          {
+            "minQty": 1,
+            "unitCents": 6499,
+            "label": "Bundle"
+          },
+          {
+            "minQty": 10,
+            "unitCents": 5524,
+            "label": "10 or more bundles"
+          },
+          {
+            "minQty": 40,
+            "unitCents": 4745,
+            "label": "Pallet (40 bundles)"
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "stake-48-pink",
+          "name": "48-inch survey stakes, pink dipped",
+          "swatch": "#c4a574",
+          "image": "/media/stakes/selection.png",
+          "imageAlt": "Pink-dipped wooden survey stakes"
+        }
+      ]
+    },
+    {
+      "id": "stake-24-unpainted",
+      "slug": "stake-24-unpainted",
+      "name": "24-inch survey stakes, unpainted",
+      "category": "stakes",
+      "brand": "MB1Call",
+      "source": "mb1call-2027",
+      "pricingGroup": "stake-24-unpainted",
+      "pricingGroupLabel": "24-inch survey stakes, unpainted",
+      "summary": "Unpainted 24-inch wooden survey lath, 5/8 by 1 1/2 inches, in bundles of 50. This length is not pink-dipped. Pallets are listed as 40 or 80 bundles, and the pallet price starts at 40.",
+      "callouts": [
+        "Bundle of 50",
+        "5/8\" \u00d7 1\u00bd\" lath",
+        "Pallet price from 40 bundles (40 or 80 bundles per pallet)"
+      ],
+      "packSummary": "Bundle of 50. Ten or more bundles use the 10+ rate. Forty bundles is the pallet price on the 2027 retail list.",
+      "unitLabel": "bundle",
+      "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra.",
+      "sectionId": "stake-24-unpainted",
+      "image": "/media/stakes/24-inch.png",
+      "imageAlt": "Unpainted 24-inch wooden survey lath",
+      "inSoppecList": false,
+      "pricing": {
+        "mode": "quantity",
+        "breaks": [
+          {
+            "minQty": 1,
+            "unitCents": 4599,
+            "label": "Bundle"
+          },
+          {
+            "minQty": 10,
+            "unitCents": 3910,
+            "label": "10 or more bundles"
+          },
+          {
+            "minQty": 40,
+            "unitCents": 3358,
+            "label": "Pallet (40 or 80 bundles)"
+          }
+        ]
+      },
+      "variants": [
+        {
+          "id": "stake-24-unpainted",
+          "name": "24-inch survey stakes, unpainted",
+          "swatch": "#c4a574",
+          "image": "/media/stakes/24-inch.png",
+          "imageAlt": "Unpainted 24-inch wooden survey lath"
+        }
+      ]
+    }
+  ]
+}

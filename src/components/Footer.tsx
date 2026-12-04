@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
-import { shopLinks, site } from "@/lib/site";
+import { shopLinks } from "@/lib/catalog";
+import { site } from "@/lib/site";
 
 export function Footer() {
   return (
@@ -23,7 +24,7 @@ export function Footer() {
                 Shop
               </Link>
             </li>
-            {shopLinks.map((item) => (
+            {shopLinks().map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="text-white/80 hover:text-white">
                   {item.label}
@@ -31,8 +32,13 @@ export function Footer() {
               </li>
             ))}
             <li>
+              <Link href="/order" className="text-white/80 hover:text-white">
+                Order estimate
+              </Link>
+            </li>
+            <li>
               <Link href="/price-list" className="text-white/80 hover:text-white">
-                Price list
+                Prices
               </Link>
             </li>
           </ul>

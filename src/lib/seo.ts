@@ -87,14 +87,14 @@ export const pageSeo = {
   home: {
     title: "Marking paint, pin flags & survey stakes",
     description:
-      "Winnipeg marking supplies for contractors, surveyors, and utility crews. Soppec paint with the patented TP safety cap, pin flags, and survey stakes. Inquire or order—no online checkout.",
+      "Winnipeg marking supplies for contractors, surveyors, and utility crews. SOPPEC paint, pin flags, and survey stakes. Build a rough order estimate—no online payment.",
     path: "/",
     image: defaultOgImage,
   },
   shop: {
     title: "Shop marking supplies",
     description:
-      "Catalog of MB1Call marking paint, pin flags, and survey stakes. Browse product lines, then inquire or send an order request. Prices are on the current retail PDF.",
+      "The 2027 SOPPEC catalog plus pin flags and survey stakes. Browse lines, then build a rough order estimate. No online payment.",
     path: "/shop",
     image: {
       url: media.allCans,
@@ -104,7 +104,7 @@ export const pageSeo = {
   markingPaint: {
     title: "Soppec marking paint",
     description:
-      "Fluo TP, Pro Marker, and Ideal Spray 360 from Soppec—fluorescent and standard marking paints with the patented TP safety cap. Product sheets and order requests from MB1Call in Winnipeg.",
+      "SOPPEC construction and utility marking paint for 2027: Fluo TP, Pro Marker, Hydro, Ideal Spray, S-Mark, Mark & Go, and Protect Mark. Estimates from MB1Call in Winnipeg.",
     path: "/marking-paint",
     image: {
       url: media.allCans,
@@ -114,7 +114,7 @@ export const pageSeo = {
   whereToBuySoppec: {
     title: "Where to Buy Soppec Marking Paint in Winnipeg",
     description:
-      "Buy Soppec Fluo TP, Pro Marker and Ideal Spray from a Winnipeg supplier. Case and pallet pricing, shipped across Canada. Send an order request today.",
+      "Buy SOPPEC marking paint from a Winnipeg supplier. The 2027 catalog, case and pallet estimates, shipped across Canada.",
     path: "/where-to-buy-soppec-marking-paint-winnipeg",
     image: {
       url: media.allCans,
@@ -150,7 +150,7 @@ export const pageSeo = {
   },
   contact: {
     title: "Contact or order",
-    description: `Call ${site.phoneDisplay}, email ${site.email}, or send an information or order request. MB1Call, 7 Valde Avenue, Winnipeg. Monday–Friday, 8am–4pm.`,
+    description: `Call ${site.phoneDisplay}, email ${site.email}, or send an order estimate. MB1Call, 7 Valde Avenue, Winnipeg. Monday–Friday, 8am–4pm.`,
     path: "/contact",
     image: defaultOgImage,
   },
@@ -162,7 +162,7 @@ export const pageSeo = {
   priceList: {
     title: "Price list",
     description:
-      "Download the 2026 Retail Prices MB1Call marking-supplies sheet. Product pages do not list prices; the PDF is the source of truth.",
+      "MB1Call 2027 retail prices for marking paint, the duo wand, pin flags, and survey stakes. Canadian dollars plus applicable taxes.",
     path: "/price-list",
   },
 } as const satisfies Record<string, PageMetaInput>;
