@@ -27,8 +27,9 @@ export default function HomePage() {
               High quality marking paint, pin flags &amp; survey stakes
             </h1>
             <p className="mt-5 max-w-xl text-lg text-ink-3">
-              SOPPEC marking paint, pin flags and survey stakes for field crews. Pick
-              up in Winnipeg or ship pallets across Canada.
+              We’re an authorized SOPPEC paint distributor in Winnipeg. We also carry
+              pin flags and wooden survey stakes, with local pickup and pallets
+              shipped across Canada.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href="/shop">Browse the catalog</ButtonLink>
