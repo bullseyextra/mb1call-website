@@ -74,7 +74,7 @@ export default function AboutPage() {
               <div className="pointer-events-none absolute inset-0 grid-texture" />
               <Image
                 src={media.heroLogo}
-                alt="MB1Call marking supplies brand lockup"
+                alt="MB1Call Marking Supplies logo with 2027 SOPPEC cans: S-Mark, Fluo TP, Pro Marker, and Ideal Spray"
                 width={1200}
                 height={568}
                 className="relative h-auto w-full object-contain"

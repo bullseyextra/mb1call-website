@@ -44,7 +44,7 @@ export default function HomePage() {
           <div className="min-w-0">
             <Image
               src={media.heroLogo}
-              alt="MB1Call marking supplies logo with Soppec paint cans"
+              alt="MB1Call Marking Supplies logo with 2027 SOPPEC cans: S-Mark, Fluo TP, Pro Marker, and Ideal Spray"
               width={1200}
               height={568}
               priority

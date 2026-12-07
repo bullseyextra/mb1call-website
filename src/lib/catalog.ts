@@ -102,6 +102,8 @@ export const categories: readonly Category[] = [
     title: "Marking accessories",
     summary:
       "Wands, spray handles, a spray gun, and the Driver Purespray trolley. The duo wand has a retail price. The other accessories are price on request.",
+    image: "/media/soppec/duo-wand.png",
+    imageAlt: "SOPPEC Duo marking wand",
   },
   {
     id: "flags",
