@@ -27,9 +27,8 @@ export default function HomePage() {
               High quality marking paint, pin flags &amp; survey stakes
             </h1>
             <p className="mt-5 max-w-xl text-lg text-ink-3">
-              A no-nonsense crew that stocks the 2027 SOPPEC range—black cans,
-              circled-S mark, your peace of mind—plus pin flags and survey
-              stakes. Safe · Sustainable · Superior.
+              SOPPEC marking paint, pin flags and survey stakes for field crews. Pick
+              up in Winnipeg or ship pallets across Canada.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href="/shop">Browse the catalog</ButtonLink>
