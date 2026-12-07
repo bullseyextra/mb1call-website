@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow, Barlow_Condensed } from "next/font/google";
+import { CartProvider } from "@/components/cart/CartProvider";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { MobileCallBar } from "@/components/MobileCallBar";
@@ -74,11 +75,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body
         className={`${barlow.variable} ${display.variable} min-h-screen bg-paper pb-20 font-sans text-ink antialiased lg:pb-0`}
       >
-        <SkipLink />
-        <Header />
-        <div id="content">{children}</div>
-        <Footer />
-        <MobileCallBar />
+        <CartProvider>
+          <SkipLink />
+          <Header />
+          <div id="content">{children}</div>
+          <Footer />
+          <MobileCallBar />
+        </CartProvider>
       </body>
     </html>
   );

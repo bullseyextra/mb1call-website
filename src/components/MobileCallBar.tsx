@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { site } from "@/lib/site";
 
 export function MobileCallBar() {
@@ -10,14 +11,12 @@ export function MobileCallBar() {
         >
           Call {site.phoneDisplay}
         </a>
-        <a
-          href={site.jotforms.order}
+        <Link
+          href="/order"
           className="rounded-full bg-brand px-3 py-2.5 text-center text-sm font-semibold text-night"
-          target="_blank"
-          rel="noopener noreferrer"
         >
-          Order now
-        </a>
+          Order
+        </Link>
       </div>
     </div>
   );

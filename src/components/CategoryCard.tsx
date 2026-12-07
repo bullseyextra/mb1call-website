@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ButtonLink";
+import { Swatch } from "@/components/catalog/Swatch";
 
 export function CategoryCard({
   href,
@@ -8,23 +9,33 @@ export function CategoryCard({
   summary,
   image,
   imageAlt,
+  swatches = [],
 }: {
   href: string;
   title: string;
   summary: string;
-  image: string;
-  imageAlt: string;
+  image?: string;
+  imageAlt?: string;
+  swatches?: readonly string[];
 }) {
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-3xl bg-cream ring-1 ring-line card-shadow">
       <Link href={href} className="block bg-paper-2 p-6">
-        <Image
-          src={image}
-          alt={imageAlt}
-          width={640}
-          height={480}
-          className="mx-auto h-44 w-auto object-contain"
-        />
+        {image ? (
+          <Image
+            src={image}
+            alt={imageAlt ?? ""}
+            width={640}
+            height={480}
+            className="mx-auto h-44 w-auto object-contain"
+          />
+        ) : (
+          <span className="flex h-44 items-center justify-center gap-3">
+            {swatches.map((hex, index) => (
+              <Swatch key={`${hex}-${index}`} hex={hex} className="h-10 w-10" />
+            ))}
+          </span>
+        )}
       </Link>
       <div className="flex flex-1 flex-col p-6">
         <h3 className="font-display text-2xl text-ink">{title}</h3>
@@ -71,15 +82,11 @@ export function CtaBand({
           <p className="mt-3 text-white/75">{body}</p>
         </div>
         <div className="flex flex-wrap gap-3">
-          <ButtonLink href="/contact" variant="primary">
-            Inquire
+          <ButtonLink href="/order" variant="primary">
+            Build an order
           </ButtonLink>
-          <ButtonLink
-            href="https://form.jotform.com/261818054816057"
-            variant="ghost"
-            external
-          >
-            Place an order
+          <ButtonLink href="/contact" variant="ghost">
+            Contact
           </ButtonLink>
         </div>
       </div>

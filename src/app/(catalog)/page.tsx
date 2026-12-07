@@ -9,8 +9,9 @@ import {
   Prose,
   Section,
 } from "@/components/LayoutBits";
+import { categories, productsInCategory } from "@/lib/catalog";
 import { pageMeta, pageSeo } from "@/lib/seo";
-import { categories, media, reasons, site } from "@/lib/site";
+import { media, reasons } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta(pageSeo.home);
 
@@ -26,24 +27,24 @@ export default function HomePage() {
               High quality marking paint, pin flags &amp; survey stakes
             </h1>
             <p className="mt-5 max-w-xl text-lg text-ink-3">
-              A no-nonsense crew that stocks Soppec paint—the pro favourite with
-              the patented TP safety cap—plus responsibly sourced flags and
-              stakes. Safe · Sustainable · Superior.
+              We’re an authorized SOPPEC paint distributor in Winnipeg. We also carry
+              pin flags and wooden survey stakes, with local pickup and pallets
+              shipped across Canada.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href="/shop">Browse the catalog</ButtonLink>
-              <ButtonLink href={site.jotforms.order} variant="ghost" external>
-                Order now
+              <ButtonLink href="/order" variant="ghost">
+                Order estimate
               </ButtonLink>
               <ButtonLink href="/price-list" variant="ghost">
-                Price list
+                Prices
               </ButtonLink>
             </div>
           </div>
           <div className="min-w-0">
             <Image
               src={media.heroLogo}
-              alt="MB1Call marking supplies logo with Soppec paint cans"
+              alt="MB1Call marking supplies logo with 2027 SOPPEC cans: S-Mark, Fluo TP, Pro Marker, and Ideal Spray"
               width={1200}
               height={568}
               priority
@@ -59,19 +60,26 @@ export default function HomePage() {
             <Eyebrow>Three ways to mark a site</Eyebrow>
             <Heading className="mt-3">Paint, flags, and stakes</Heading>
             <p className="mt-4 text-ink-3">
-              Pick a category, read the spec, then inquire or send an order
-              request. There is no cart or checkout on this site.
+              Pick a category, choose a colour and quantity, and see a rough
+              product estimate. There is no payment on this site.
             </p>
           </div>
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {categories.map((category) => (
               <CategoryCard
-                key={category.slug}
+                key={category.id}
                 href={category.href}
-                title={category.cardTitle}
+                title={category.navLabel}
                 summary={category.summary}
                 image={category.image}
                 imageAlt={category.imageAlt}
+                swatches={[
+                  ...new Set(
+                    productsInCategory(category.id).flatMap((product) =>
+                      product.variants.map((variant) => variant.swatch),
+                    ),
+                  ),
+                ].slice(0, 5)}
               />
             ))}
           </div>
@@ -105,14 +113,14 @@ export default function HomePage() {
             <p>
               Our high-quality paint is sold on visibility, quick drying, and
               durability in Canadian weather—fluorescent and standard formulas
-              that apply on grass, pavement, gravel, or concrete. Soppec
+              that apply on grass, pavement, gravel, or concrete. SOPPEC
               positions the TP cap as drip-free and safer to handle than a
               breaking, leaking aerosol.
             </p>
             <p>
               We also carry pin flags, survey stakes, and applicators that work
-              with the paint. Fast shipping is available nationwide. For prices,
-              use the current retail sheet—not a guess on a product card.
+              with the paint. Fast shipping is available nationwide. Product
+              pages show a rough estimate. MB1Call confirms the final price.
             </p>
           </Prose>
         </Container>
