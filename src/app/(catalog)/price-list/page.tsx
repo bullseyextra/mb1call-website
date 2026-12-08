@@ -22,8 +22,8 @@ const paintRows = [
   ["ideal-spray", "Ideal Spray 360°", "12 cans"],
   ["protect-mark", "Protect Mark", "12 cans"],
   ["tracing", "Tracing – Line Tracer", "12 cans"],
-  ["zinc-matte-97", "Galva Zinc Matte 97%", "6 cans per case"],
-  ["ral-premium", "RAL Premium Acrylic", "6 cans per case"],
+  ["zinc-matte-97", "Galva Zinc Matte 97%", "6 cans per case · pallet 168 cases (1,008 cans)"],
+  ["ral-premium", "RAL Premium Acrylic", "6 cans per case · pallet 168 cases (1,008 cans)"],
   ["primer-500", "Primer", "12 cans"],
 ] as const;
 
@@ -87,7 +87,7 @@ export default function PriceListPage() {
                 <th className="py-2 pr-3 font-semibold">Single can or mixed case of 12</th>
                 <th className="py-2 pr-3 font-semibold">Case · per can</th>
                 <th className="py-2 pr-3 font-semibold">10+ cases · per can</th>
-                <th className="py-2 font-semibold">Pallet · 76 cases · per can</th>
+                <th className="py-2 font-semibold">Pallet · per can</th>
               </tr>
             </thead>
             <tbody>
@@ -120,8 +120,10 @@ export default function PriceListPage() {
         </div>
         <p className="mt-3 text-sm text-muted">
           A mixed case of different products uses the single-can price until each product reaches a
-          full case. Colours of the same product are added together. Five or more pallets are not
-          priced here. Contact MB1Call for special pricing.
+          full case. Colours of the same product are added together. RAL Premium and Galva Zinc
+          Matte 97% are 6 cans per case, and a pallet is 168 cases (1,008 cans). The other paints
+          in this table are 12 cans per case, and that pallet price starts at 76 cases (912 cans).
+          Five or more pallets are not priced here. Contact MB1Call for special pricing.
         </p>
 
         {duo && duo.pricing.mode === "quantity" ? (

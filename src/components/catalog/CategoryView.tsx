@@ -42,8 +42,10 @@ export function CategoryView({ categoryId }: { categoryId: CategoryId }) {
             ) : null}
             {categoryId === "colours" ? (
               <p>
-                On the 2027 MB1Call retail list, RAL Premium and Galva Zinc Matte 97% are 6 cans per
-                case, and the pallet price starts at 76 cases. Primer uses the 12-can case columns.
+                RAL Premium, Galva Zinc Matte 97%, and Galva Zinc Alu Gloss are 6 cans per case.
+                A pallet is 168 cases (1,008 cans). On the 2027 MB1Call retail list, that pallet
+                price applies to RAL Premium and Galva Zinc Matte 97%. Primer uses the 12-can case
+                columns.
                 Five or more pallets: contact MB1Call for special pricing.
               </p>
             ) : null}
