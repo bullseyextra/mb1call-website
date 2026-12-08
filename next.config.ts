@@ -70,6 +70,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/products/wheel-free-marking-wand",
+        destination: "/accessories",
+        permanent: true,
+      },
+      {
+        source: "/products/single-wheel-pvc-wand",
+        destination: "/accessories",
+        permanent: true,
+      },
+      {
         source: "/cart",
         destination: "/order/review",
         permanent: false,
