@@ -95,7 +95,7 @@ export function PriceTable({ product }: { product: Product }) {
         {shared} One rate then applies to every can of that product. A mixed case of different
         products stays at the single-can price until each product reaches a full case.
         {product.pricing.capAtPallet
-          ? " Five or more pallets are not given a lower automatic price. Contact MB1Call for special pricing."
+          ? " For orders of 5 pallets or more, please contact MB1Call for special pricing."
           : ""}
       </p>
       <div className="overflow-x-auto">
