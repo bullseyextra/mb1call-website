@@ -55,11 +55,18 @@ if (product("fluo-tp").pricing.breaks.fivePallets || product("fluo-tp").pricing.
 if (cents("mark-and-go", "unit") !== 1023 || cents("fluo-tp-hydro", "unit") !== 1059) {
   fail("Mark & Go or Hydro suggested resale does not match.");
 }
-if (cents("ral-premium", "unit") !== 1379 || product("ral-premium").pricing.caseSize !== 6) {
-  fail("RAL pack or price does not match.");
+if (
+  cents("ral-premium", "unit") !== 1379 ||
+  product("ral-premium").pricing.caseSize !== 6 ||
+  product("ral-premium").pricing.palletCases !== 168
+) {
+  fail("RAL Premium is 6 cans per case, 168 cases per pallet, at the retail unit price.");
 }
-if (product("zinc-matte-97").pricing.palletCases !== 76 || product("zinc-matte-97").pricing.caseSize !== 6) {
-  fail("Galva retail pack is 6 per case and a pallet price at 76 cases.");
+if (product("zinc-matte-97").pricing.palletCases !== 168 || product("zinc-matte-97").pricing.caseSize !== 6) {
+  fail("Galva Zinc Matte 97% is 6 cans per case and 168 cases per pallet.");
+}
+if (product("zinc-alu-gloss").pricing.palletCases !== 168 || product("zinc-alu-gloss").pricing.caseSize !== 6) {
+  fail("Galva Zinc Alu Gloss is 6 cans per case and 168 cases per pallet.");
 }
 if (product("zinc-matte-97").name !== "Galva Zinc Matte 97%") {
   fail("Galva zinc product name must be Galva Zinc Matte 97%.");

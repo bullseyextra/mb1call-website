@@ -909,7 +909,7 @@
         "Several thin coats cover better than one thick coat",
         "Gloss and matt RAL colours on the 2027 Canada list, including jet black in both finishes"
       ],
-      "packSummary": "6 cans per case. MB1Call's 2027 retail pallet price starts at 76 cases (456 cans).",
+      "packSummary": "6 cans per case. On the 2027 MB1Call retail list, a pallet is 168 cases (1,008 cans).",
       "unitLabel": "can",
       "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "ral-premium",
@@ -991,7 +991,7 @@
       "pricing": {
         "mode": "cans",
         "caseSize": 6,
-        "palletCases": 76,
+        "palletCases": 168,
         "breaks": {
           "unit": 1379,
           "case": 1128,
@@ -1020,7 +1020,7 @@
         "Epoxy-ester binder with high-purity zinc",
         "Clean, dry, grease-free metal; spray about 25 cm away in thin coats"
       ],
-      "packSummary": "6 cans per case. MB1Call's 2027 retail pallet price starts at 76 cases (456 cans).",
+      "packSummary": "6 cans per case. On the 2027 MB1Call retail list, a pallet is 168 cases (1,008 cans).",
       "unitLabel": "can",
       "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "galva-zinc-matte",
@@ -1037,7 +1037,7 @@
       "pricing": {
         "mode": "cans",
         "caseSize": 6,
-        "palletCases": 76,
+        "palletCases": 168,
         "breaks": {
           "unit": 1960,
           "case": 1604,
@@ -1114,7 +1114,7 @@
         "Clean, dry, grease-free surface; spray about 25 cm away",
         "No item code on the 2027 Canada list"
       ],
-      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans), the same columns as the other aerosols on the 2027 MB1Call retail list.",
+      "packSummary": "12 cans per case. Pallet price starts at 76 cases (912 cans), the same as the other 12-can aerosols on the 2027 MB1Call retail list.",
       "unitLabel": "can",
       "priceNote": "MB1Call 2027 retail price list. Canadian dollars. Applicable taxes are extra. Five or more pallets: contact MB1Call for special pricing.",
       "sectionId": "primer-500",

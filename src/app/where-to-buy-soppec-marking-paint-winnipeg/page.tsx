@@ -71,7 +71,7 @@ const faqs = [
     question: "How many cans are in a case?",
     segments: [
       {
-        text: "On the 2027 MB1Call retail list, marking aerosols are 12 cans per case and the pallet price starts at 76 cases. RAL Premium and Galva Zinc Matte 97% are 6 cans per case, with the pallet price also starting at 76 cases. Five or more pallets: contact MB1Call for special pricing.",
+        text: "On the 2027 MB1Call retail list, marking aerosols are 12 cans per case and the pallet price starts at 76 cases. RAL Premium and Galva Zinc Matte 97% are 6 cans per case, and a pallet is 168 cases (1,008 cans). Galva Zinc Alu Gloss is the same 6-can case and 168-case pallet. Five or more pallets: contact MB1Call for special pricing.",
       },
     ],
   },
@@ -448,7 +448,7 @@ export default function WhereToBuySoppecPage() {
             <Prose className="mt-5">
               <p>
                 SOPPEC marking aerosols are packed 12 cans to a case and 76 cases to a pallet.
-                On the 2027 retail list, RAL Premium and Galva Zinc Matte 97% are 6 cans per case, and the pallet price starts at 76 cases.
+                RAL Premium, Galva Zinc Matte 97%, and Galva Zinc Alu Gloss are 6 cans per case. A pallet of those is 168 cases (1,008 cans).
               </p>
               <p>
                 You can estimate a single can, a case, or a pallet. Cans in the same range are
