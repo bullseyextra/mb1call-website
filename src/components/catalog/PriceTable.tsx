@@ -89,14 +89,16 @@ export function PriceTable({ product }: { product: Product }) {
     product.pricing.palletCases,
     product.pricing.capAtPallet === true,
   );
+  const fivePalletNote =
+    product.slug === "ral-premium"
+      ? " For orders of 5 pallets or more, please contact MB1Call for special pricing."
+      : " Five or more pallets are not given a lower automatic price. Contact MB1Call for special pricing.";
   return (
     <div className="space-y-3">
       <p className="text-sm text-ink-3">
         {shared} One rate then applies to every can of that product. A mixed case of different
         products stays at the single-can price until each product reaches a full case.
-        {product.pricing.capAtPallet
-          ? " Five or more pallets are not given a lower automatic price. Contact MB1Call for special pricing."
-          : ""}
+        {product.pricing.capAtPallet ? fivePalletNote : ""}
       </p>
       <div className="overflow-x-auto">
       <table className="w-full min-w-[22rem] text-left text-sm">
