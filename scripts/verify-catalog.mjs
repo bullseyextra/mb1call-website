@@ -19,7 +19,7 @@ for (const product of products) {
     if (product.inSoppecList) listed.push({ product, variant });
   }
 }
-if (listed.length !== 87) fail(`Expected 87 SOPPEC lines, found ${listed.length}`);
+if (listed.length !== 85) fail(`Expected 85 SOPPEC lines, found ${listed.length}`);
 
 const paint = listed.filter(
   (item) => item.product.category !== "accessories" && item.product.slug !== "primer-500" && item.variant.sku,
@@ -28,7 +28,10 @@ const primer = listed.filter((item) => item.product.slug === "primer-500");
 const accessories = listed.filter((item) => item.product.category === "accessories");
 if (paint.length !== 79) fail(`Expected 79 paint SKUs, found ${paint.length}`);
 if (primer.length !== 1 || primer[0].variant.sku) fail("Primer must be one line with no SKU.");
-if (accessories.length !== 7) fail(`Expected 7 accessories, found ${accessories.length}`);
+if (accessories.length !== 5) fail(`Expected 5 accessories, found ${accessories.length}`);
+if (product("single-wheel-pvc-wand") || product("wheel-free-marking-wand")) {
+  fail("The single-wheel PVC wand and wheel-free marking wand are no longer in the catalog.");
+}
 
 const ids = products.flatMap((product) => product.variants.map((variant) => variant.id));
 if (new Set(ids).size !== ids.length) fail("Variant ids are not unique.");

@@ -88,8 +88,8 @@ export const categories: readonly Category[] = [
   {
     id: "colours",
     href: "/colours",
-    navLabel: "Colours",
-    title: "RAL, Galva, and primer",
+    navLabel: "Coatings & Primers",
+    title: "Coatings & Primers",
     summary:
       "RAL Premium touch-up colours, Galva zinc coatings, and Primer 500 ml.",
     image: "/media/paint/2027/colours.png",
@@ -279,10 +279,18 @@ function assertPublicCatalog() {
       } else if (variant.sku) paintSkus += 1;
     }
   }
-  if (listed !== 87 || paintSkus !== 79 || primer !== 1 || accessories !== 7) {
+  if (listed !== 85 || paintSkus !== 79 || primer !== 1 || accessories !== 5) {
     throw new Error(
       `Catalog check failed: ${listed} lines, ${paintSkus} paint SKUs, ${primer} primer, ${accessories} accessories.`,
     );
+  }
+  if (
+    products.some(
+      (product) =>
+        product.slug === "single-wheel-pvc-wand" || product.slug === "wheel-free-marking-wand",
+    )
+  ) {
+    throw new Error("Removed marking wands are still in the catalog.");
   }
 }
 

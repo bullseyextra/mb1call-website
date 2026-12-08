@@ -418,7 +418,7 @@ export default function WhereToBuySoppecPage() {
             <ul className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
               <li><TextLink href="/forestry">Forestry</TextLink></li>
               <li><TextLink href="/line-marking">Line marking</TextLink></li>
-              <li><TextLink href="/colours">Colours</TextLink></li>
+              <li><TextLink href="/colours">Coatings & Primers</TextLink></li>
               <li><TextLink href="/accessories">Accessories</TextLink></li>
               <li><TextLink href="/pin-flags">Pin flags</TextLink></li>
               <li><TextLink href="/survey-stakes">Survey stakes</TextLink></li>
