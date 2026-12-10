@@ -94,7 +94,7 @@ const faqs = [
         text: " or build an ",
       },
       { text: "order estimate", href: "/order" },
-      { text: ". Shipping and taxes are extra, and MB1Call confirms the final price." },
+      { text: ". Shipping and taxes are extra. Final prices to be confirmed by our sales team prior to shipping." },
     ],
   },
   {
@@ -491,7 +491,7 @@ export default function WhereToBuySoppecPage() {
             <ol className="mt-6 max-w-3xl list-decimal space-y-4 pl-5 text-ink-3">
               <li>
                 <strong className="text-ink">Choose what you need.</strong> Pick
-                the line, colour, and quantity. The page shows a rough product estimate.
+                the line, colour, and quantity. The page shows a real-time estimate.
               </li>
               <li>
                 <strong className="text-ink">Send the estimate.</strong> Use the{" "}
@@ -500,8 +500,8 @@ export default function WhereToBuySoppecPage() {
                 <TextLink href={`mailto:${site.email}`}>{site.email}</TextLink>.
               </li>
               <li>
-                <strong className="text-ink">We confirm it.</strong> MB1Call checks stock and
-                replies with final pricing. Taxes and shipping are extra.
+                <strong className="text-ink">Our sales team confirms it.</strong> MB1Call checks
+                stock, and final prices are confirmed prior to shipping. Taxes and shipping are extra.
               </li>
             </ol>
             <Prose className="mt-6">
@@ -563,8 +563,8 @@ export default function WhereToBuySoppecPage() {
             Ready to order Soppec marking paint?
           </Heading>
           <p className="mt-4 max-w-2xl text-white/75">
-            Tell us the line, colours and quantity, and we&apos;ll confirm stock
-            and send your estimate.
+            Tell us the line, colours and quantity. Our sales team will confirm
+            stock and send your estimate.
           </p>
           <div className="mt-8">
             <OrderActions onDark />

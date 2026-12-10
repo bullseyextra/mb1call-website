@@ -13,7 +13,7 @@ export function PriceTable({ product }: { product: Product }) {
   if (product.pricing.mode === "on-request") {
     return (
       <p className="rounded-2xl bg-paper-2 p-4 text-sm text-ink-3">
-        Price on request. You can still add it to the order. MB1Call will confirm the price.
+        Price on request. You can still add it to the order. Our sales team will confirm the price.
         The estimated subtotal leaves this line out.
       </p>
     );

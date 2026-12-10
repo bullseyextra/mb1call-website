@@ -60,8 +60,8 @@ export default function HomePage() {
             <Eyebrow>Three ways to mark a site</Eyebrow>
             <Heading className="mt-3">Paint, flags, and stakes</Heading>
             <p className="mt-4 text-ink-3">
-              Pick a category, choose a colour and quantity, and see a rough
-              product estimate. There is no payment on this site.
+              Pick a category, choose a colour and quantity, and see a real-time
+              estimate. There is no payment on this site.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -111,16 +111,16 @@ export default function HomePage() {
               shows up when the crew needs it.
             </p>
             <p>
-              Our high-quality paint is sold on visibility, quick drying, and
-              durability in Canadian weather—fluorescent and standard formulas
-              that apply on grass, pavement, gravel, or concrete. SOPPEC
-              positions the TP cap as drip-free and safer to handle than a
-              breaking, leaking aerosol.
+              Soppec marking paint is quick drying, highly visible, and
+              temperature resistant for Canadian weather. Since Soppec paint
+              doesn’t freeze, it is well suited for use in our Canadian climate.
+              Soppec’s proprietary locking cap and environmentally safe formula
+              ensure safe, clean use in the field.
             </p>
             <p>
               We also carry pin flags, survey stakes, and applicators that work
-              with the paint. Fast shipping is available nationwide. Product
-              pages show a rough estimate. MB1Call confirms the final price.
+              with the paint. Fast shipping is available nationwide. Final
+              prices to be confirmed by our sales team prior to shipping.
             </p>
           </Prose>
         </Container>
@@ -128,7 +128,7 @@ export default function HomePage() {
 
       <CtaBand
         title="Need a pallet, a colour, or a wand?"
-        body="Call the Winnipeg desk, email us, or send the order form. We’ll confirm what’s in stock and how it ships."
+        body="Call the Winnipeg desk, email us, or send the order form. Our sales team will confirm what’s in stock and how it ships."
       />
     </>
   );

@@ -10,8 +10,8 @@ export function Footer() {
         <div className="md:col-span-2">
           <Logo />
           <p className="mt-4 max-w-md text-sm leading-relaxed text-white/70">
-            {site.tagline}. A Winnipeg no-nonsense crew for marking paint, pin
-            flags, and survey stakes.
+            {site.tagline}. Locally owned in Winnipeg. Premium marking supplies
+            at a fair price: SOPPEC marking paint, plus pin flags and survey stakes.
           </p>
         </div>
         <div>

@@ -27,29 +27,25 @@ export default function AboutPage() {
               </Heading>
               <Prose className="mt-6">
                 <p>
-                  We’re a no-nonsense crew in Winnipeg that cuts out the markups
-                  so you can get premium marking supplies without the corporate
-                  price tag. We specialize in Soppec paints—the pro favourite
-                  with the patented TP safety cap that won’t break, drip, or
-                  make a mess.
+                  MB1Call is a locally owned and operated business specializing
+                  in premium marking supplies at a fair price. Our team has over
+                  25 years of experience in the field using these marking
+                  supplies day in and day out. We know the importance of having
+                  good quality supplies that you can trust to work when you need
+                  them.
                 </p>
                 <p>
-                  These deliver bright, long-lasting fluorescent marks (weeks to
-                  years depending on the formula) on pretty much any surface,
-                  with low odor compared with older solvent-heavy marking
-                  paints. We also carry responsibly sourced, high-grade pin
-                  flags and survey stakes at prices that actually make sense.
+                  Our goal is to keep you going in the field with the least
+                  amount of resistance possible. From placing the order, to
+                  getting the supplies to your field team, we attempt to relieve
+                  as many pinch points as we can. This includes offering our
+                  supplies at a fair price with extreme emphasis on customer
+                  service.
                 </p>
-                <p>
-                  We keep things simple because hardworking surveyors,
-                  contractors, and field crews deserve top gear at fair
-                  prices—without the greed. It’s a serious supplies business
-                  built on quality and reliability. Grab what you need and get
-                  back to work.
-                </p>
+                <p>Simple, easy ordering at fair prices. Guaranteed.</p>
               </Prose>
               <ul className="mt-8 grid gap-3 sm:grid-cols-3">
-                {["Cut the markup", "Real quality", "No corporate greed"].map(
+                {["Real people", "Real experience", "Real quality"].map(
                   (item) => (
                     <li
                       key={item}
