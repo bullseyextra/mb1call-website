@@ -111,16 +111,16 @@ export default function HomePage() {
               shows up when the crew needs it.
             </p>
             <p>
-              Our high-quality paint is sold on visibility, quick drying, and
-              durability in Canadian weather—fluorescent and standard formulas
-              that apply on grass, pavement, gravel, or concrete. SOPPEC
-              positions the TP cap as drip-free and safer to handle than a
-              breaking, leaking aerosol.
+              Soppec marking paint is quick drying, highly visible, and
+              temperature resistant for Canadian weather. Since Soppec paint
+              doesn’t freeze, it is well suited for use in our Canadian climate.
+              Soppec’s proprietary locking cap and environmentally safe formula
+              ensure safe, clean use in the field.
             </p>
             <p>
               We also carry pin flags, survey stakes, and applicators that work
-              with the paint. Fast shipping is available nationwide. Product
-              pages show a rough estimate. MB1Call confirms the final price.
+              with the paint. Fast shipping is available nationwide. Final
+              prices to be confirmed by our sales team prior to shipping.
             </p>
           </Prose>
         </Container>

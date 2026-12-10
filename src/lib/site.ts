@@ -64,19 +64,19 @@ export const media = {
 
 export const reasons = [
   {
-    title: "Winnipeg, no-nonsense",
-    body: "A local crew that cuts the markup so field teams can buy premium marking supplies without a corporate price tag.",
+    title: "Locally Owned and Operated",
+    body: "We are a locally owned and operated company focused on providing premium marking supplies at a fair price.",
   },
   {
     title: "SOPPEC paint",
-    body: "The 2027 SOPPEC range, in black cans with the circled-S mark. Your peace of mind, with the patented TP safety cap on the lines that use it.",
+    body: "Soppec is the industry leader in advancing marking paint technology to address issues that users typically see when using traditional marking paint brands.",
   },
   {
     title: "Flags and stakes that match the paint",
-    body: "Pin flags and wooden survey stakes so a crew can mark a site with one supplier, not three catalogs.",
+    body: "Pin flags and survey stakes available in one place. You can mix and match orders to include all of your marking supply needs.",
   },
   {
-    title: "An estimate, not a checkout",
-    body: "Build an order on the site and see a rough product estimate. There is no payment. MB1Call confirms the price, stock, taxes, and shipping.",
+    title: "See what your order will cost",
+    body: "Use our online order builder to see an estimated cost of your order. No hassle, no need to wait on a response. Real-time estimating at your fingertips.",
   },
 ] as const;
