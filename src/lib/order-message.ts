@@ -11,11 +11,11 @@ export type OrderContact = {
 };
 
 export const ESTIMATE_DISCLAIMER = [
-  "This is a rough estimate of the product subtotal. It is pre-tax.",
+  "This is a real-time estimate of the product subtotal. It is pre-tax.",
   "Prices are in Canadian dollars. Applicable taxes are extra.",
   "Pallet orders to a major Canadian city include free shipping on the 2027 retail list. Shipping is extra on other orders.",
   "Ordering 5 or more pallets: contact MB1Call for special pricing.",
-  "MB1Call confirms final pricing and availability.",
+  "Final prices and availability to be confirmed by our sales team prior to shipping.",
   "SOPPEC suggested resale prices, where they still apply, are effective January 1, 2027.",
   "Nothing is charged on this website.",
 ].join(" ");
@@ -34,7 +34,7 @@ export function renderOrderEmail({
   const intro =
     audience === "shop"
       ? `New order estimate ${reference} from the MB1Call website.`
-      : `We received your MB1Call order estimate ${reference}. The Winnipeg shop will confirm price and stock.`;
+      : `We received your MB1Call order estimate ${reference}. Our sales team will confirm the final price and stock prior to shipping.`;
 
   const lines = estimate.lines.map((line, index) => {
     const sku = line.sku ? `SKU ${line.sku}` : "No SKU listed";

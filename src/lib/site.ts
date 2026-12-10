@@ -4,9 +4,10 @@ export const site = {
   shortName: "MB1Call",
   url: "https://mb1call.ca",
   tagline: "Safe · Sustainable · Superior",
-  promise: "Marking paint, pin flags, and survey stakes—without the corporate markup.",
+  promise:
+    "Premium marking supplies at a fair price: SOPPEC marking paint, plus pin flags and survey stakes.",
   description:
-    "Winnipeg marking-supplies shop for contractors, surveyors, and utility crews. SOPPEC marking paint, pin flags, and survey stakes. Build an order estimate—no online payment.",
+    "Locally owned Winnipeg shop for contractors, surveyors, and utility crews. SOPPEC marking paint, plus pin flags and survey stakes. No online payment.",
   phoneDisplay: "204-777-6590",
   phoneTel: "+12047776590",
   email: "info@mb1call.ca",

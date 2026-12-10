@@ -60,8 +60,8 @@ export default function HomePage() {
             <Eyebrow>Three ways to mark a site</Eyebrow>
             <Heading className="mt-3">Paint, flags, and stakes</Heading>
             <p className="mt-4 text-ink-3">
-              Pick a category, choose a colour and quantity, and see a rough
-              product estimate. There is no payment on this site.
+              Pick a category, choose a colour and quantity, and see a real-time
+              estimate. There is no payment on this site.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -128,7 +128,7 @@ export default function HomePage() {
 
       <CtaBand
         title="Need a pallet, a colour, or a wand?"
-        body="Call the Winnipeg desk, email us, or send the order form. We’ll confirm what’s in stock and how it ships."
+        body="Call the Winnipeg desk, email us, or send the order form. Our sales team will confirm what’s in stock and how it ships."
       />
     </>
   );

@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata: Metadata = pageMeta({
   title: "Build an order",
   description:
-    "Pick SOPPEC paint, flags, and stakes by category, choose a colour and quantity, and watch a rough pre-tax estimate. No payment.",
+    "Pick SOPPEC paint, plus pin flags and survey stakes. See a real-time pre-tax estimate. No online payment.",
   path: "/order",
   index: false,
 });

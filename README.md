@@ -2,7 +2,7 @@
 
 A production rebuild of [mb1call.ca](https://mb1call.ca) for review before it replaces the live WordPress site.
 
-This is a marketing catalog plus an order estimate. Customers build a line list and see a rough pre-tax product subtotal. There is no payment.
+This is a marketing catalog plus an order estimate. Customers build a line list and see a real-time pre-tax product subtotal. There is no payment.
 
 ## Local preview
 
@@ -67,7 +67,7 @@ Do not put distributor tier prices in this repository. The word on the site is e
 
 - Next.js App Router, TypeScript, Tailwind CSS
 - Full 2027 SOPPEC catalog, pin flags, and survey stakes
-- Order builder with a rough pre-tax product estimate and no payment
+- Order builder with a real-time pre-tax product estimate and no payment
 - Permanent redirects from old WordPress URLs (see `next.config.ts`)
 - Live-site logo (`public/media/logos/MB1Call-MarkingPaints.png`) for header chrome, OG, and JSON-LD; homepage hero and about use a transparent lockup (`MB1Call-MarkingPaints-hero.png`) so white “Marking Supplies” reads on a dark surface
 - Product photography already on the site. New lines use colour swatches until photos are added

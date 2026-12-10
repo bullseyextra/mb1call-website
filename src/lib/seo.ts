@@ -87,14 +87,14 @@ export const pageSeo = {
   home: {
     title: "Marking paint, pin flags & survey stakes",
     description:
-      "Winnipeg marking supplies for contractors, surveyors, and utility crews. SOPPEC paint, pin flags, and survey stakes. Build a rough order estimate—no online payment.",
+      "Winnipeg marking supplies for contractors, surveyors, and utility crews. SOPPEC paint, plus pin flags and survey stakes. Real-time estimate. No online payment.",
     path: "/",
     image: defaultOgImage,
   },
   shop: {
     title: "Shop marking supplies",
     description:
-      "The 2027 SOPPEC catalog plus pin flags and survey stakes. Browse lines, then build a rough order estimate. No online payment.",
+      "The 2027 SOPPEC catalog plus pin flags and survey stakes. Browse lines, then see a real-time estimate. No online payment.",
     path: "/shop",
     image: {
       url: media.allCans,
@@ -144,7 +144,7 @@ export const pageSeo = {
   about: {
     title: "About MB1Call",
     description:
-      "A no-nonsense Winnipeg crew supplying Soppec marking paint, pin flags, and survey stakes. Safe, sustainable, superior marking supplies without the corporate markup.",
+      "Locally owned in Winnipeg. Premium marking supplies at a fair price. SOPPEC marking paint, plus pin flags and survey stakes.",
     path: "/about",
     image: defaultOgImage,
   },

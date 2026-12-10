@@ -15,7 +15,7 @@ export default function ShopPage() {
         <Container>
           <Eyebrow>Catalog</Eyebrow>
           <Heading as="h1" className="mt-3">
-            SOPPEC paint, pin flags &amp; survey stakes
+            SOPPEC paint, plus pin flags &amp; survey stakes
           </Heading>
           <div className="mt-6">
             <SoppecMark />
@@ -28,7 +28,7 @@ export default function ShopPage() {
             </p>
             <p>
               Prices on paint are SOPPEC&apos;s minimum suggested resale, effective
-              January 1, 2027. Build an order to see a rough estimate. Nothing
+              January 1, 2027. Build an order to see a real-time estimate. Nothing
               is charged on this site.
             </p>
           </Prose>
@@ -65,7 +65,7 @@ export default function ShopPage() {
       </Section>
       <CtaBand
         title="Ready to mark?"
-        body="Tell us the product, colour, and quantity. The estimate is a starting point. We confirm it from Winnipeg."
+        body="Tell us the product, colour, and quantity. See a real-time estimate. Final prices to be confirmed by our sales team prior to shipping."
       />
     </>
   );
