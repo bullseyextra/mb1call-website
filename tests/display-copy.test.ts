@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
+  cardLowFromCanBreaks,
   formatCardPrice,
   formatPalletToSingleRange,
   formatSingleCanPrice,
@@ -70,10 +71,27 @@ test("a missing pallet price leaves the single-can display", () => {
   assert.equal(formatCardPrice(null, null, "can"), "Price on request");
 });
 
-test("every card range uses the lowest break down to the single price", () => {
+test("card low end is the 1-pallet price, never a 5- or 10-pallet break", () => {
+  const fluo = product("fluo-tp");
+  const pro = product("pro-marker");
+  const alu = product("zinc-alu-gloss");
+  assert.equal(cardLowFromCanBreaks(fluo.pricing.breaks ?? {}), 667);
+  assert.equal(cardLowFromCanBreaks(pro.pricing.breaks ?? {}), 667);
+  assert.equal(alu.pricing.breaks?.pallet, 962);
+  assert.equal(alu.pricing.breaks?.tenPallets, 880);
+  assert.equal(cardLowFromCanBreaks(alu.pricing.breaks ?? {}), 962);
   assert.equal(formatCardPrice(667, 1111, "can"), "$6.67 – $11.11 / can");
-  assert.equal(formatCardPrice(6399, 6899, "each"), "$63.99 – $68.99 / each");
-  assert.equal(formatCardPrice(1428, 1650, "bundle"), "$14.28 – $16.50 / bundle");
+  assert.equal(formatCardPrice(962, 1604, "can"), "$9.62 – $16.04 / can");
+  assert.equal(
+    cardLowFromCanBreaks({
+      unit: 1000,
+      case: 800,
+      tenCases: 700,
+      fivePallets: 500,
+      tenPallets: 400,
+    }),
+    700,
+  );
 });
 
 test("varied colour prices use the lowest pallet and highest single-can price", () => {

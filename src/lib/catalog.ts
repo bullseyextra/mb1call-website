@@ -1,4 +1,5 @@
 import raw from "@/data/catalog.json";
+import { cardLowFromCanBreaks, cardLowFromQuantityBreaks } from "@/lib/money";
 import type { CanBreaks, CanTier, Pricing } from "@/lib/pricing";
 
 export type CategoryId =
@@ -354,6 +355,19 @@ export function isShopPath(pathname: string) {
   return categories.some(
     (category) => pathname === category.href || pathname.startsWith(`${category.href}/`),
   );
+}
+
+export function cardLowCents(product: Product): number | null {
+  if (product.pricing.mode === "on-request") return null;
+  if (product.pricing.mode === "quantity") {
+    return cardLowFromQuantityBreaks(
+      product.pricing.breaks,
+      product.pricing.casePack,
+      product.pricing.caseTotalCents,
+    );
+  }
+  if (product.pricing.mode !== "cans" && product.pricing.mode !== "manual-tier") return null;
+  return cardLowFromCanBreaks(product.pricing.breaks);
 }
 
 export function lowestUnitCents(product: Product): number | null {

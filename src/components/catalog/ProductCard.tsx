@@ -2,11 +2,11 @@ import Link from "next/link";
 import { ProductVisual } from "@/components/catalog/ProductVisual";
 import { QuickAdd } from "@/components/catalog/QuickAdd";
 import { Swatch } from "@/components/catalog/Swatch";
-import { lowestUnitCents, productEyebrow, singleUnitCents, type Product } from "@/lib/catalog";
+import { cardLowCents, productEyebrow, singleUnitCents, type Product } from "@/lib/catalog";
 import { formatCardPrice } from "@/lib/money";
 
 function cardPrice(product: Product): string {
-  return formatCardPrice(lowestUnitCents(product), singleUnitCents(product), product.unitLabel);
+  return formatCardPrice(cardLowCents(product), singleUnitCents(product), product.unitLabel);
 }
 
 export function ProductCard({ product }: { product: Product }) {
