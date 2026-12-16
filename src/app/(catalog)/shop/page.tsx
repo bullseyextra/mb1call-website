@@ -23,13 +23,13 @@ export default function ShopPage() {
           <Prose className="mt-6">
             <p>
               The full 2027 SOPPEC Canada list is here: construction and utility
-              paint, forestry, line marking, RAL and Galva colours, primer, and
-              accessories, plus MB1Call pin flags and survey stakes.
+              paint, forestry, line marking, RAL premium acrylic paint, Galva
+              Zinc cold galvanizing paint, primer, and accessories, plus MB1Call
+              pin flags and survey stakes.
             </p>
             <p>
               Prices on paint are SOPPEC&apos;s minimum suggested resale, effective
-              January 1, 2027. Build an order to see a real-time estimate. Nothing
-              is charged on this site.
+              January 1, 2027. Build an order to see a real-time estimate.
             </p>
           </Prose>
           <div className="mt-8 flex flex-wrap gap-3">

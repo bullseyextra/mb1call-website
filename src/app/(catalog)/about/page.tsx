@@ -81,8 +81,8 @@ export default function AboutPage() {
         </Container>
       </Section>
       <CtaBand
-        title="Supplies, not services"
-        body="MB1Call is the marking-supplies counter. For paint, flags, and stakes, this is the catalog. Call the same Winnipeg number if you already know the desk."
+        title="Marking supplies done right"
+        body="MB1Call is a marking supplies dealer, supplying industries with paint, flags and stakes you can trust."
       />
     </>
   );
