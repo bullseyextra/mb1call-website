@@ -118,7 +118,10 @@ export default async function ProductPage({
       {related.length > 0 ? (
         <Section>
           <Container>
-            <h2 className="font-display text-3xl">More in {category.navLabel.toLowerCase()}</h2>
+            <h2 className="font-display text-3xl">
+              More in{" "}
+              {category.id === "construction" ? category.navLabel : category.navLabel.toLowerCase()}
+            </h2>
             <ul className="mt-5 grid gap-3 sm:grid-cols-3">
               {related.map((item) => (
                 <li key={item.slug}>
