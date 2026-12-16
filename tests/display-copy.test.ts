@@ -123,10 +123,12 @@ test("visible construction labels capitalize Utility", () => {
     new URL("../src/app/(catalog)/marking-paint/page.tsx", import.meta.url),
     "utf8",
   );
-  assert.match(marking, /SOPPEC construction and Utility marking paint/);
+  assert.match(marking, /SOPPEC construction and utility marking paint/);
+  assert.doesNotMatch(marking, /construction and Utility/);
 
   const shop = readFileSync(new URL("../src/app/(catalog)/shop/page.tsx", import.meta.url), "utf8");
-  assert.match(shop, /construction and Utility/);
+  assert.match(shop.replace(/\s+/g, " "), /construction and utility paint/);
+  assert.doesNotMatch(shop, /construction and Utility/);
 
   const view = readFileSync(
     new URL("../src/components/catalog/CategoryView.tsx", import.meta.url),

@@ -22,7 +22,7 @@ export default function ShopPage() {
           </div>
           <Prose className="mt-6">
             <p>
-              The full 2027 SOPPEC Canada list is here: construction and Utility
+              The full 2027 SOPPEC Canada list is here: construction and utility
               paint, forestry, line marking, RAL premium acrylic paint, Galva
               Zinc cold galvanizing paint, primer, and accessories, plus MB1Call
               pin flags and survey stakes.
