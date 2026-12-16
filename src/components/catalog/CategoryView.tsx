@@ -31,9 +31,9 @@ export function CategoryView({ categoryId }: { categoryId: CategoryId }) {
             <p>{category.summary}</p>
             {categoryId === "construction" ? (
               <p>
-                Marking aerosols are packed 12 cans to a case. The 2027 retail pallet price starts
-                at 76 cases. A mix of different products stays at the single-can price until each
-                product reaches a full case.{" "}
+                Marking paint quantities: 12 cans per case, 76 cases per pallet. Mix and match SKUs
+                on a pallet. Mixed SKU cases available; case pricing only applies to one SKU per
+                case.{" "}
                 <Link href="/where-to-buy-soppec-marking-paint-winnipeg" className="font-semibold text-brand">
                   Where to buy SOPPEC marking paint in Winnipeg
                 </Link>

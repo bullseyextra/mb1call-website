@@ -104,7 +104,7 @@ export const pageSeo = {
   markingPaint: {
     title: "Soppec marking paint",
     description:
-      "SOPPEC construction and utility marking paint for 2027: Fluo TP, Pro Marker, Hydro, Ideal Spray, S-Mark, Mark & Go, and Protect Mark. Estimates from MB1Call in Winnipeg.",
+      "SOPPEC construction and Utility marking paint for 2027: Fluo TP, Pro Marker, Hydro, Ideal Spray, S-Mark, Mark & Go, and Protect Mark. Estimates from MB1Call in Winnipeg.",
     path: "/marking-paint",
     image: {
       url: media.allCans,
