@@ -51,7 +51,7 @@ export default function PrivacyPage() {
               That can include your name, email address, phone number, company
               name, and any other details you choose to send. The order builder
               keeps the product list in your browser until you send it or clear
-              it. Sending an estimate emails that list to MB1Call. This site
+              it. Sending an order request emails that list to MB1Call. This site
               does not take payment.
             </p>
           </section>
@@ -86,8 +86,8 @@ export default function PrivacyPage() {
             <p className="mt-2">
               We may share information with trusted processors who help run the
               website or forms (for example, form hosting used for order and
-              information requests), with shipping partners when you place an
-              order, and with authorities when the law requires it. Those
+              information requests), with shipping partners when you send an order
+              request, and with authorities when the law requires it. Those
               parties are expected to keep the information confidential.
             </p>
           </section>
@@ -101,12 +101,15 @@ export default function PrivacyPage() {
             </p>
           </section>
           <section>
+            <h2 className="font-display text-2xl text-ink">Documents</h2>
+            <p className="mt-2">Product sheets are PDFs from the manufacturer.</p>
+          </section>
+          <section>
             <h2 className="font-display text-2xl text-ink">Third-party links</h2>
             <p className="mt-2">
-              Product sheets are PDFs from the manufacturer. The order estimate
-              is emailed through Microsoft 365 as info@mb1call.ca. Microsoft
-              processes that message to deliver it. We are not responsible for
-              the privacy practices of sites we link to.
+              The order request is emailed through Microsoft 365 as info@mb1call.ca.
+              Microsoft processes that message to deliver it. We are not responsible
+              for the privacy practices of sites we link to.
             </p>
           </section>
           <section>

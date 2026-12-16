@@ -11,13 +11,13 @@ export type OrderContact = {
 };
 
 export const ESTIMATE_DISCLAIMER = [
-  "This is a real-time estimate of the product subtotal. It is pre-tax.",
-  "Prices are in Canadian dollars. Applicable taxes are extra.",
-  "Pallet orders to a major Canadian city include free shipping on the 2027 retail list. Shipping is extra on other orders.",
-  "Ordering 5 or more pallets: contact MB1Call for special pricing.",
-  "Final prices and availability to be confirmed by our sales team prior to shipping.",
-  "SOPPEC suggested resale prices, where they still apply, are effective January 1, 2027.",
-  "Nothing is charged on this website.",
+  "This is a pre-tax estimate of the product subtotal, using 2027 MB1Call prices in Canadian dollars.",
+  "Taxes are extra.",
+  "Pallet orders to major Canadian cities ship free in 2027.",
+  "Shipping is extra on other orders.",
+  "For 5 or more pallets, contact MB1Call for special pricing.",
+  "We confirm stock and final prices before anything ships.",
+  "Nothing is charged on this site.",
 ].join(" ");
 
 export function renderOrderEmail({
@@ -33,19 +33,19 @@ export function renderOrderEmail({
 }) {
   const intro =
     audience === "shop"
-      ? `New order estimate ${reference} from the MB1Call website.`
-      : `We received your MB1Call order estimate ${reference}. Our sales team will confirm the final price and stock prior to shipping.`;
+      ? `New order request ${reference} from the MB1Call website.`
+      : `We received your MB1Call order request ${reference}. We will confirm stock and the final price before anything ships.`;
 
   const lines = estimate.lines.map((line, index) => {
-    const sku = line.sku ? `SKU ${line.sku}` : "No SKU listed";
+    const sku = line.sku ? ` (item code ${line.sku})` : "";
     const money =
       line.lineCents === null
-        ? "Price on request — not included in the estimate"
+        ? "Price on request. Not included in the estimate"
         : line.unitCents === null
           ? `${formatCount(line.quantity, line.unitLabel)} = ${formatCAD(line.lineCents)}`
-          : `${formatCount(line.quantity, line.unitLabel)} × ${formatCAD(line.unitCents)} = ${formatCAD(line.lineCents)}`;
+          : `${formatCount(line.quantity, line.unitLabel)} x ${formatCAD(line.unitCents)} = ${formatCAD(line.lineCents)}`;
     return [
-      `${index + 1}. ${line.productName} — ${line.variantName} (${sku})`,
+      `${index + 1}. ${line.productName}, ${line.variantName}${sku}`,
       `   ${money}`,
       `   Tier: ${line.tierLabel}${line.tierNote ? `. ${line.tierNote}` : ""}`,
       `   Range: ${line.groupLabel}, ${formatCount(line.groupQuantity, line.unitLabel)} in this order`,
@@ -59,10 +59,10 @@ export function renderOrderEmail({
     "",
     `Reference: ${reference}`,
     `Name: ${contact.name}`,
-    `Company: ${contact.company || "—"}`,
+    `Company: ${contact.company || "not provided"}`,
     `Email: ${contact.email}`,
-    `Phone: ${contact.phone || "—"}`,
-    `Notes: ${contact.notes || "—"}`,
+    `Phone: ${contact.phone || "not provided"}`,
+    `Notes: ${contact.notes || "not provided"}`,
     "",
     "Lines:",
     lines.join("\n\n"),

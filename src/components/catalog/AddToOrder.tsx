@@ -90,7 +90,7 @@ function AddForm({ product }: { product: Product }) {
                   <span>
                     <span className="block font-semibold">{variant.name}</span>
                     {variant.sku ? (
-                      <span className="block text-xs text-muted">{variant.sku}</span>
+                      <span className="block text-xs text-muted">Item code {variant.sku}</span>
                     ) : null}
                   </span>
                 </label>
@@ -98,15 +98,9 @@ function AddForm({ product }: { product: Product }) {
             })}
           </div>
         </fieldset>
-      ) : (
-        <p className="text-sm text-ink-3">
-          {product.variants[0]?.sku ? (
-            <>SKU {product.variants[0].sku}</>
-          ) : (
-            <>No SKU is listed for this product.</>
-          )}
-        </p>
-      )}
+      ) : product.variants[0]?.sku ? (
+        <p className="text-sm text-ink-3">Item code {product.variants[0].sku}</p>
+      ) : null}
 
       {product.pricing.mode === "manual-tier" ? (
         <label className="block text-sm font-semibold">
@@ -158,18 +152,24 @@ function AddForm({ product }: { product: Product }) {
           {previewLine.priced && previewLine.unitCents !== null && previewLine.lineCents !== null ? (
             <>
               {alreadyInOrder > 0
-                ? `Already in the order: ${formatCount(alreadyInOrder, product.unitLabel)}. Adding this again makes it `
-                : "This add is "}
-              {formatCount(previewLine.quantity, product.unitLabel)} at {formatCAD(previewLine.unitCents)} per{" "}
-              {product.unitLabel},{" "}
-              <strong className="text-ink">{formatCAD(previewLine.lineCents)}</strong>.{" "}
-              {product.pricingGroupLabel} would be{" "}
-              {formatCount(previewLine.groupQuantity, product.unitLabel)}, the{" "}
-              {previewLine.tierLabel.toLowerCase()} rate.
-              {previewLine.tierNote ? ` ${previewLine.tierNote}` : ""}
+                ? `Already in the order: ${formatCount(alreadyInOrder, product.unitLabel)}. `
+                : null}
+              Adding {formatCount(previewLine.quantity, product.unitLabel)}
+              {caseSize && previewLine.quantity === caseSize ? " (one case)" : ""} at the{" "}
+              {previewLine.tierLabel.toLowerCase()} rate: {formatCAD(previewLine.unitCents)} per{" "}
+              {product.unitLabel}
+              {previewLine.lineCents !== null ? (
+                <>
+                  , <strong className="text-ink">{formatCAD(previewLine.lineCents)}</strong>
+                </>
+              ) : null}
+              .{previewLine.tierNote ? ` ${previewLine.tierNote}` : ""}
             </>
           ) : (
-            <>This line is price on request, so it will not change the estimated subtotal.</>
+            <>
+              Price on request. Add it to your order and we confirm the price before anything ships.
+              This line is not in the estimate.
+            </>
           )}
         </p>
       ) : null}

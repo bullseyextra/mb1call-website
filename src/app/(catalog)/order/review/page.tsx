@@ -22,7 +22,7 @@ export default function OrderReviewPage() {
         </Heading>
         <Prose className="mt-5">
           <p>
-            Check the lines, then send the estimate. Final prices to be confirmed by our sales team prior to shipping.{" "}
+            Check the lines, then send your order request. We confirm stock and final prices before anything ships.{" "}
             <Link href="/order" className="font-semibold text-brand">
               Add more products
             </Link>

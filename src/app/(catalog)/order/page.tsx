@@ -6,11 +6,11 @@ import { Container, Eyebrow, Heading, Prose, Section } from "@/components/Layout
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Build an order",
+  title: "Build an Order Estimate | MB1Call Winnipeg",
   description:
-    "Pick SOPPEC paint, plus pin flags and survey stakes. See a real-time pre-tax estimate. No online payment.",
+    "Build an order of SOPPEC marking paint, pin flags and survey stakes. See a pre-tax estimate as you go, then send it as an order request. No online payment.",
   path: "/order",
-  index: false,
+  exactTitle: true,
 });
 
 export default function OrderPage() {
@@ -23,8 +23,14 @@ export default function OrderPage() {
         </Heading>
         <Prose className="mt-5">
           <p>
-            Choose a category, then a colour and a quantity. The estimate stays on this page. When
-            the list looks right, review it and send it to MB1Call.
+            Choose a category, then a colour and a quantity. The estimate updates as you go. When
+            the list looks right, review it and send it as an order request. We confirm stock and
+            final prices, then arrange pickup, delivery or shipping.
+          </p>
+          <p>
+            Order by the can, case or pallet. Pin flags and wooden survey stakes are not SOPPEC
+            products. Pickup is at 7 Valde Avenue, Monday to Friday, 8 am to 4 pm. Local delivery
+            is available in Winnipeg.
           </p>
         </Prose>
         <div className="mt-8">

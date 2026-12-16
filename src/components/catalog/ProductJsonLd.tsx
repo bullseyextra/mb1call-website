@@ -17,13 +17,15 @@ export function ProductJsonLd({ product }: { product: Product }) {
     name: product.brand === "SOPPEC" ? `SOPPEC ${product.name}` : product.name,
     description: product.summary,
     sku: product.variants.length === 1 ? product.variants[0]?.sku : undefined,
-    brand: { "@type": "Brand", name: product.brand },
+    ...(product.brand === "SOPPEC"
+      ? { brand: { "@type": "Brand", name: "SOPPEC" } }
+      : {}),
     image: imagePath ? new URL(imagePath, site.url).toString() : undefined,
     url,
     category: product.pricingGroupLabel,
     hasVariant: product.variants.map((variant) => ({
       "@type": "Product",
-      name: `${product.name} — ${variant.name}`,
+      name: variant.name === product.name ? product.name : `${product.name}, ${variant.name}`,
       sku: variant.sku,
       color: variant.name,
       image: variant.image ? new URL(variant.image, site.url).toString() : undefined,

@@ -54,14 +54,19 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/products/fluo-tp-hydro",
+        destination: "/products/fluo-tp",
+        permanent: true,
+      },
+      {
         source: "/products/:slug(fluo-tp-hydro-[A-Za-z0-9-]+)",
-        destination: "/products/fluo-tp-hydro",
+        destination: "/products/fluo-tp",
         permanent: true,
       },
       {
         source:
           "/collections/:collection/products/:slug(fluo-tp-hydro(?:-[A-Za-z0-9-]+)?)",
-        destination: "/products/fluo-tp-hydro",
+        destination: "/products/fluo-tp",
         permanent: true,
       },
       {

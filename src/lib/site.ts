@@ -3,17 +3,17 @@ export const site = {
   legalName: "MB1Call Inc.",
   shortName: "MB1Call",
   url: "https://mb1call.ca",
-  tagline: "Safe · Sustainable · Superior",
+  tagline: "Marking paint, pin flags and survey stakes in Winnipeg",
   promise:
-    "Premium marking supplies at a fair price: SOPPEC marking paint, plus pin flags and survey stakes.",
+    "Authorized SOPPEC paint distributor in Winnipeg. Pin flags and wooden survey stakes too.",
   description:
-    "Locally owned Winnipeg shop for contractors, surveyors, and utility crews. SOPPEC marking paint, plus pin flags and survey stakes. No online payment.",
+    "Authorized SOPPEC marking paint distributor in Winnipeg. Pin flags and wooden survey stakes too. Build an order and see an estimate. No online payment.",
   phoneDisplay: "204-777-6590",
   phoneTel: "+12047776590",
   email: "info@mb1call.ca",
   hours: {
-    display: "Monday–Friday, 8am–4pm",
-    days: "Monday through Friday",
+    display: "Monday to Friday, 8 am to 4 pm",
+    days: "Monday to Friday",
     opens: "08:00",
     closes: "16:00",
   },
@@ -34,7 +34,7 @@ export const site = {
   soppec: "https://soppec-inc.com/en/",
   priceList: {
     href: "/price-list",
-    label: "Price estimates",
+    label: "Price list",
   },
 } as const;
 
@@ -65,19 +65,19 @@ export const media = {
 
 export const reasons = [
   {
-    title: "Locally Owned and Operated",
-    body: "We are a locally owned and operated company focused on providing premium marking supplies at a fair price.",
+    title: "Pick up or delivery in Winnipeg",
+    body: "Pick up at 7 Valde Avenue, Monday to Friday, 8 am to 4 pm. Local delivery is available in Winnipeg.",
   },
   {
-    title: "SOPPEC paint",
-    body: "Soppec is the industry leader in advancing marking paint technology to address issues that users typically see when using traditional marking paint brands.",
+    title: "SOPPEC marking paint",
+    body: "We are an authorized SOPPEC distributor. SOPPEC makes the paint and the marking accessories. The pin flags and wooden survey stakes are not SOPPEC products.",
   },
   {
-    title: "Flags and stakes that match the paint",
-    body: "Pin flags and survey stakes available in one place. You can mix and match orders to include all of your marking supply needs.",
+    title: "Flags and stakes on the same order",
+    body: "Add ethically sourced pin flags and locally made wooden survey stakes to a paint order. They can share a pallet.",
   },
   {
-    title: "See what your order will cost",
-    body: "Use our online order builder to see an estimated cost of your order. No hassle, no need to wait on a response. Real-time estimating at your fingertips.",
+    title: "Build your estimate online",
+    body: "Pick products, colours and quantities and see a pre-tax estimate as you go. Send it to us as an order request. We confirm stock and final prices, then arrange pickup, delivery or shipping. No online payment.",
   },
 ] as const;

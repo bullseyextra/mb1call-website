@@ -19,18 +19,21 @@ for (const product of products) {
     if (product.inSoppecList) listed.push({ product, variant });
   }
 }
-if (listed.length !== 85) fail(`Expected 85 SOPPEC lines, found ${listed.length}`);
+if (listed.length !== 83) fail(`Expected 83 SOPPEC lines, found ${listed.length}`);
 
 const paint = listed.filter(
   (item) => item.product.category !== "accessories" && item.product.slug !== "primer-500" && item.variant.sku,
 );
 const primer = listed.filter((item) => item.product.slug === "primer-500");
 const accessories = listed.filter((item) => item.product.category === "accessories");
-if (paint.length !== 79) fail(`Expected 79 paint SKUs, found ${paint.length}`);
+if (paint.length !== 77) fail(`Expected 77 paint SKUs, found ${paint.length}`);
 if (primer.length !== 1 || primer[0].variant.sku) fail("Primer must be one line with no SKU.");
 if (accessories.length !== 5) fail(`Expected 5 accessories, found ${accessories.length}`);
 if (product("single-wheel-pvc-wand") || product("wheel-free-marking-wand")) {
   fail("The single-wheel PVC wand and wheel-free marking wand are no longer in the catalog.");
+}
+if (product("fluo-tp-hydro")) {
+  fail("Fluo TP Hydro is discontinued and must stay out of the catalog.");
 }
 
 const ids = products.flatMap((product) => product.variants.map((variant) => variant.id));
@@ -52,8 +55,8 @@ if (cents("fluo-tp", "pallet") !== 667 || cents("pro-marker", "pallet") !== 667)
 if (product("fluo-tp").pricing.breaks.fivePallets || product("fluo-tp").pricing.breaks.tenPallets) {
   fail("The 2027 retail list has no automatic 5+ or 10+ pallet price.");
 }
-if (cents("mark-and-go", "unit") !== 1023 || cents("fluo-tp-hydro", "unit") !== 1059) {
-  fail("Mark & Go or Hydro suggested resale does not match.");
+if (cents("mark-and-go", "unit") !== 1023) {
+  fail("Mark & Go price does not match.");
 }
 if (
   cents("ral-premium", "unit") !== 1379 ||

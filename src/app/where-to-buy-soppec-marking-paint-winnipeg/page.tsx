@@ -36,18 +36,18 @@ type Faq = {
 
 const faqs = [
   {
-    question: "Where can I buy Soppec marking paint in Winnipeg?",
+    question: "Where can I buy SOPPEC marking paint in Winnipeg?",
     segments: [
       {
-        text: `${site.name} sells Soppec marking paint from ${site.address.street}, ${site.address.city}, ${site.address.region} (${site.phoneDisplay}). We are open Monday to Friday, 8 am to 4 pm. You can order with our online request form, by phone or by email at ${site.email}.`,
+        text: `${site.name} sells SOPPEC marking paint from ${site.address.street}, ${site.address.city}, ${site.address.region} (${site.phoneDisplay}). We are open Monday to Friday, 8 am to 4 pm. You can send us a note, call, or email ${site.email}.`,
       },
     ],
   },
   {
-    question: "Is Soppec Fluo TP still available in Canada?",
+    question: "Is SOPPEC Fluo TP still available in Canada?",
     segments: [
       {
-        text: "Yes. MB1Call stocks SOPPEC Fluo TP in seven fluorescent colours: pink, red, orange, yellow, green, blue, and violet. We ship across Canada.",
+        text: "Yes. MB1Call stocks SOPPEC Fluo TP in all seven colours: pink, red, orange, yellow, green, blue and violet. You can order it now.",
       },
     ],
   },
@@ -63,7 +63,7 @@ const faqs = [
     question: "Do you deliver across Manitoba and Canada?",
     segments: [
       {
-        text: "MB1Call ships Soppec paint across Canada. In the Winnipeg area, orders of 20 cases or fewer can typically be delivered free within two days. Pallet orders are drop-shipped to your door with about a two-week turnaround, and shipping cost depends on order size.",
+        text: "Local delivery is available in Winnipeg. Outside Winnipeg, pallet orders ship across Canada in about two weeks, and pallets to major Canadian cities ship free in 2027.",
       },
     ],
   },
@@ -87,21 +87,21 @@ const faqs = [
     question: "How do I get pricing or an estimate?",
     segments: [
       {
-        text: "Paint estimates use SOPPEC's minimum suggested resale, effective January 1, 2027, with breaks for a single can, a case, 10 or more cases, a pallet, 5 or more pallets, and 10 or more pallets. See the ",
+        text: "Paint estimates use 2027 MB1Call prices, with breaks for a single can, a case, 10 or more cases, a pallet, 5 or more pallets, and 10 or more pallets. See the ",
       },
-      { text: "price page", href: "/price-list" },
+      { text: "price list", href: "/price-list" },
       {
-        text: " or build an ",
+        text: " or ",
       },
-      { text: "order estimate", href: "/order" },
-      { text: ". Shipping and taxes are extra. Final prices to be confirmed by our sales team prior to shipping." },
+      { text: "build an order", href: "/order" },
+      { text: ". Shipping and taxes are extra. We confirm stock and final prices before anything ships." },
     ],
   },
   {
-    question: "Is MB1Call an authorized Soppec distributor?",
+    question: "Is MB1Call an authorized SOPPEC distributor?",
     segments: [
       {
-        text: "Yes, MB1Call has been an authorized Soppec distributor since 2024. You can buy Soppec marking paint directly from us in Winnipeg or have it shipped across Canada.",
+        text: "Yes, MB1Call has been an authorized SOPPEC distributor since 2024. You can buy SOPPEC marking paint directly from us in Winnipeg or have it shipped across Canada.",
       },
     ],
   },
@@ -114,7 +114,7 @@ function faqAnswerText(faq: Faq) {
 const carriedLines = [
   {
     slug: "fluo-tp",
-    body: "Fluo TP is SOPPEC's fluorescent inverted marking paint. It comes in seven colours: pink, red, orange, yellow, green, blue, and violet. The manufacturer sheet rates it for use down to −15°C.",
+    body: "Fluo TP is SOPPEC's fluorescent inverted marking paint. It comes in seven colours: pink, red, orange, yellow, green, blue and violet. The manufacturer sheet rates it for use down to −20°C. You can order by the can or the case for a single crew, or by the pallet for a full season.",
   },
   {
     slug: "pro-marker",
@@ -145,23 +145,23 @@ const crumbs = [
   { name: "Home", path: "/" },
   { name: "Marking paint", path: "/marking-paint" },
   {
-    name: "Where to Buy Soppec Marking Paint in Winnipeg and Manitoba",
+    name: "Where to Buy SOPPEC Marking Paint in Winnipeg and Manitoba",
     path: pagePath,
   },
 ] as const;
 
 const fulfillment = [
   {
-    title: "In-store pickup.",
+    title: "In-store pickup",
     body: `Pick up at ${site.address.street}, ${site.address.city}, Monday to Friday, 8 am to 4 pm. Stock is available right away when you pick up.`,
   },
   {
-    title: "Local delivery.",
-    body: "Orders of 20 cases or fewer can typically be delivered free within two days in the Winnipeg area.",
+    title: "Local delivery",
+    body: "Local delivery is available in Winnipeg.",
   },
   {
-    title: "Pallet shipping across Canada.",
-    body: "Pallet orders are drop-shipped to your door anywhere in Canada, with a turnaround of about two weeks. Shipping cost depends on order size, and we include it in your estimate.",
+    title: "Pallet shipping across Canada",
+    body: "Pallet orders ship across Canada in about two weeks. Pallets to major Canadian cities ship free in 2027. For other destinations and orders, shipping depends on order size and is confirmed with your estimate.",
   },
 ] as const;
 
@@ -191,7 +191,7 @@ const jsonLd = {
       },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: "Soppec marking paint",
+        name: "SOPPEC marking paint",
         itemListElement: catalogItems.map((item) => ({
           "@type": "Offer",
           itemOffered: {
@@ -336,21 +336,23 @@ export default function WhereToBuySoppecPage() {
             <div>
               <Eyebrow>Winnipeg supplier</Eyebrow>
               <Heading as="h1" className="mt-3 text-balance">
-                Where to Buy Soppec Marking Paint in Winnipeg and Manitoba
+                Where to Buy SOPPEC Marking Paint in Winnipeg and Manitoba
               </Heading>
               <Prose className="mt-6">
                 <p>
-                  {site.name} sells Soppec marking paint from{" "}
-                  {site.address.street} in {site.address.city},{" "}
-                  {site.address.region} {site.address.postal}. We have been an
-                  authorized Soppec distributor since 2024. To order, send an
-                  order request, call {site.phoneDisplay} or email {site.email},
-                  Monday to Friday, 8 am to 4 pm. You can pick up in store,
-                  get local delivery or have it shipped across Canada.
+                  {site.name} is an authorized SOPPEC distributor at{" "}
+                  {site.address.street}, {site.address.city}, {site.address.region}{" "}
+                  {site.address.postal}. We have been an authorized SOPPEC
+                  distributor since 2024.
                 </p>
                 <p>
-                  We keep plenty of inventory in every colour we carry. The
-                  minimum order is one case.
+                  To order, send an order request, call {site.phoneDisplay} or email{" "}
+                  {site.email}, Monday to Friday, 8 am to 4 pm. You can pick up, get
+                  local delivery in Winnipeg or have it shipped across Canada.
+                </p>
+                <p>
+                  We keep plenty of inventory in every colour we carry. You can
+                  order by the can, case or pallet.
                 </p>
               </Prose>
               <div className="mt-8">
@@ -360,7 +362,7 @@ export default function WhereToBuySoppecPage() {
             <div className="rounded-3xl bg-cream p-8 ring-1 ring-line card-shadow">
               <Image
                 src={media.allCans}
-                alt="Soppec Fluo TP, Pro Marker, Ideal Spray, and related cans"
+                alt="SOPPEC Fluo TP, Pro Marker, Ideal Spray and related cans"
                 width={800}
                 height={800}
                 className="mx-auto h-auto w-full max-w-md object-contain"
@@ -373,11 +375,11 @@ export default function WhereToBuySoppecPage() {
 
       <Section className="bg-paper-2">
         <Container>
-          <Eyebrow>Soppec</Eyebrow>
-          <Heading className="mt-3">Soppec lines we carry</Heading>
+          <Eyebrow>SOPPEC</Eyebrow>
+          <Heading className="mt-3">SOPPEC lines we carry</Heading>
           <Prose className="mt-5">
             <p>
-              Every can uses Soppec&apos;s patented TP safety cap. Full details
+              Every can uses SOPPEC&apos;s patented TP safety cap. Full details
               are on our{" "}
               <TextLink href="/marking-paint">marking paint page</TextLink>.
             </p>
@@ -412,8 +414,8 @@ export default function WhereToBuySoppecPage() {
             <h3 className="font-display text-2xl">The rest of the 2027 list</h3>
             <p className="mt-3 max-w-3xl leading-relaxed text-ink-3">
               Forestry, line marking, RAL and Galva colours, primer, and accessories are in the
-              catalog, with their own pages. Pin flags and survey stakes are on the 2027 retail
-              price list.
+              catalog, with their own pages. Pin flags and survey stakes are on the 2027 price
+              list. Pin flags and survey stakes are not SOPPEC products.
             </p>
             <ul className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
               <li><TextLink href="/forestry">Forestry</TextLink></li>
@@ -430,21 +432,17 @@ export default function WhereToBuySoppecPage() {
       <Section>
         <Container className="space-y-16">
           <div>
-            <Heading>Is Soppec Fluo TP still available?</Heading>
+            <Heading>Is SOPPEC Fluo TP still available?</Heading>
             <Prose className="mt-5">
               <p>
-                Yes. MB1Call stocks Soppec Fluo TP in all seven fluorescent
-                colours, and you can order it today.
-              </p>
-              <p>
-                You can order it by the case for a single crew or by the pallet
-                for a full season.
+                Yes. MB1Call stocks SOPPEC Fluo TP in all seven colours and you can
+                order it now.
               </p>
             </Prose>
           </div>
 
           <div>
-            <Heading>Buying by the case or pallet</Heading>
+            <Heading>Buying by the can, case or pallet</Heading>
             <Prose className="mt-5">
               <p>
                 SOPPEC marking aerosols are packed 12 cans to a case and 76 cases to a pallet.
@@ -457,8 +455,8 @@ export default function WhereToBuySoppecPage() {
               </p>
               <p>
                 The breaks are single can, case, 10 or more cases, pallet, 5 or more pallets, and
-                10 or more pallets. Suggested resale prices are effective January 1, 2027. See the{" "}
-                <TextLink href="/price-list">price page</TextLink> or open a product.
+                10 or more pallets. Paint estimates use 2027 MB1Call prices. See the{" "}
+                <TextLink href="/price-list">price list</TextLink> or open a product.
               </p>
             </Prose>
           </div>
@@ -490,24 +488,25 @@ export default function WhereToBuySoppecPage() {
             </Prose>
             <ol className="mt-6 max-w-3xl list-decimal space-y-4 pl-5 text-ink-3">
               <li>
-                <strong className="text-ink">Choose what you need.</strong> Pick
-                the line, colour, and quantity. The page shows a real-time estimate.
+                <strong className="text-ink">Build your estimate.</strong> Pick the line, colour
+                and quantity. The order builder shows a pre-tax estimate as you go.
               </li>
               <li>
-                <strong className="text-ink">Send the estimate.</strong> Use the{" "}
-                <TextLink href="/order">order builder</TextLink>, call{" "}
+                <strong className="text-ink">Send an order request.</strong> Send it from the{" "}
+                <TextLink href="/order">order builder</TextLink>, or call{" "}
                 <TextLink href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</TextLink> or email{" "}
-                <TextLink href={`mailto:${site.email}`}>{site.email}</TextLink>.
+                <TextLink href={`mailto:${site.email}`}>{site.email}</TextLink> with the same
+                details.
               </li>
               <li>
-                <strong className="text-ink">Our sales team confirms it.</strong> MB1Call checks
-                stock, and final prices are confirmed prior to shipping. Taxes and shipping are extra.
+                <strong className="text-ink">We confirm.</strong> We check stock, confirm final
+                prices and arrange pickup, delivery or shipping. Taxes and shipping are extra
+                unless noted. Nothing is paid on this site.
               </li>
             </ol>
             <Prose className="mt-6">
               <p>
-                If you have questions before you order, use the information
-                request form on our{" "}
+                If you have questions before you order, send us a note on our{" "}
                 <TextLink href="/contact">contact page</TextLink>.
               </p>
             </Prose>
@@ -521,12 +520,13 @@ export default function WhereToBuySoppecPage() {
           <Prose className="mt-5">
             <p>
               You can add them to your paint order and they can share a pallet.
+              Our pin flags are ethically sourced. Our survey stakes are made by a
+              local carpentry shop.
             </p>
             <p>
-              <strong className="text-ink">Pin flags</strong> come in the
-              standard 21&quot; size, with a 4&times;5&quot; flag, in bundles of
-              100 and cases of 10 bundles. We can bring in 30&quot; pin flags
-              on request. See <TextLink href="/pin-flags">pin flags</TextLink>.
+              <strong className="text-ink">Pin flags</strong> come with a 21-inch
+              or 30-inch staff and a 4 × 5-inch flag, in bundles of 100 and cases
+              of 10 bundles. See <TextLink href="/pin-flags">pin flags</TextLink>.
             </p>
             <p>
               <strong className="text-ink">Survey stakes</strong> come in
@@ -560,11 +560,11 @@ export default function WhereToBuySoppecPage() {
       <section className="bg-night text-white">
         <Container className="py-14">
           <Heading className="text-white">
-            Ready to order Soppec marking paint?
+            Ready to order SOPPEC marking paint?
           </Heading>
           <p className="mt-4 max-w-2xl text-white/75">
             Tell us the line, colours and quantity. Our sales team will confirm
-            stock and send your estimate.
+            stock and final prices.
           </p>
           <div className="mt-8">
             <OrderActions onDark />

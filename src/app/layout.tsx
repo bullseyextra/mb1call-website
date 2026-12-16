@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   keywords: [
     "marking paint",
-    "Soppec",
+    "SOPPEC",
     "Fluo TP",
     "pin flags",
     "survey stakes",

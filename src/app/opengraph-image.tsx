@@ -33,10 +33,7 @@ export default function OpenGraphImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
           <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1.05 }}>
-            Marking paint, pin flags & survey stakes
-          </div>
-          <div style={{ fontSize: 32, color: "#ff8800" }}>
-            Safe · Sustainable · Superior
+            Marking paint, pin flags and survey stakes
           </div>
         </div>
         <div style={{ fontSize: 24, color: "#c9c5d6" }}>
