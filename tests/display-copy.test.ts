@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
+  formatCardPrice,
   formatPalletToSingleRange,
   formatSingleCanPrice,
   rangeFromBreakRows,
@@ -65,6 +66,14 @@ test("construction cards show pallet-to-single ranges from catalog breaks", () =
 test("a missing pallet price leaves the single-can display", () => {
   assert.equal(rangeFromBreakRows([{ unitCents: 1111 }]), null);
   assert.equal(formatSingleCanPrice(1111, "can"), "$11.11 / can");
+  assert.equal(formatCardPrice(1111, 1111, "can"), "$11.11 / can");
+  assert.equal(formatCardPrice(null, null, "can"), "Price on request");
+});
+
+test("every card range uses the lowest break down to the single price", () => {
+  assert.equal(formatCardPrice(667, 1111, "can"), "$6.67 – $11.11 / can");
+  assert.equal(formatCardPrice(6399, 6899, "each"), "$63.99 – $68.99 / each");
+  assert.equal(formatCardPrice(1428, 1650, "bundle"), "$14.28 – $16.50 / bundle");
 });
 
 test("varied colour prices use the lowest pallet and highest single-can price", () => {
@@ -122,5 +131,6 @@ test("visible construction labels capitalize Utility", () => {
     new URL("../src/components/catalog/ProductCard.tsx", import.meta.url),
     "utf8",
   );
-  for (const slug of rangeSlugs) assert.match(card, new RegExp(`"${slug}"`));
+  assert.doesNotMatch(card, /PALLET_RANGE_SLUGS/);
+  assert.match(card, /formatCardPrice/);
 });

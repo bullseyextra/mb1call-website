@@ -2,31 +2,11 @@ import Link from "next/link";
 import { ProductVisual } from "@/components/catalog/ProductVisual";
 import { QuickAdd } from "@/components/catalog/QuickAdd";
 import { Swatch } from "@/components/catalog/Swatch";
-import { productEyebrow, singleUnitCents, type Product } from "@/lib/catalog";
-import {
-  formatPalletToSingleRange,
-  formatSingleCanPrice,
-  rangeFromBreakRows,
-} from "@/lib/money";
-
-const PALLET_RANGE_SLUGS = new Set([
-  "fluo-tp",
-  "pro-marker",
-  "ideal-spray",
-]);
+import { lowestUnitCents, productEyebrow, singleUnitCents, type Product } from "@/lib/catalog";
+import { formatCardPrice } from "@/lib/money";
 
 function cardPrice(product: Product): string {
-  const unit = singleUnitCents(product);
-  if (unit === null) return "Price on request";
-  const single = formatSingleCanPrice(unit, product.unitLabel);
-  if (!PALLET_RANGE_SLUGS.has(product.slug)) return single;
-  const pricing = product.pricing;
-  if (pricing.mode !== "cans" && pricing.mode !== "manual-tier") return single;
-  const ends = rangeFromBreakRows([
-    { palletCents: pricing.breaks.pallet, unitCents: pricing.breaks.unit },
-  ]);
-  if (!ends) return single;
-  return formatPalletToSingleRange(ends.palletCents, ends.unitCents, product.unitLabel);
+  return formatCardPrice(lowestUnitCents(product), singleUnitCents(product), product.unitLabel);
 }
 
 export function ProductCard({ product }: { product: Product }) {

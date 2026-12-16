@@ -23,6 +23,18 @@ export function formatPalletToSingleRange(
   return `${formatCAD(palletCents)} – ${formatCAD(unitCents)} / ${unitLabel}`;
 }
 
+export function formatCardPrice(
+  lowCents: number | null,
+  highCents: number | null,
+  unitLabel: string,
+): string {
+  if (lowCents === null || highCents === null) return "Price on request";
+  if (lowCents >= highCents) return formatSingleCanPrice(highCents, unitLabel);
+  const ends = rangeFromBreakRows([{ palletCents: lowCents, unitCents: highCents }]);
+  if (!ends || ends.palletCents >= ends.unitCents) return formatSingleCanPrice(highCents, unitLabel);
+  return formatPalletToSingleRange(ends.palletCents, ends.unitCents, unitLabel);
+}
+
 export function rangeFromBreakRows(
   rows: readonly { palletCents?: number; unitCents?: number }[],
 ): { palletCents: number; unitCents: number } | null {
