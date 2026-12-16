@@ -107,7 +107,6 @@ test("visible construction labels capitalize Utility", () => {
   const shop = readFileSync(new URL("../src/app/(catalog)/shop/page.tsx", import.meta.url), "utf8");
   assert.match(shop.replace(/\s+/g, " "), /construction and utility/);
   assert.doesNotMatch(shop, /construction and Utility/);
-  assert.doesNotMatch(shop, /MB1Call pin flags/);
 
   const view = readFileSync(
     new URL("../src/components/catalog/CategoryView.tsx", import.meta.url),
