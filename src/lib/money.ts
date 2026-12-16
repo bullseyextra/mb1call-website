@@ -10,6 +10,37 @@ export function formatCAD(cents: number): string {
   return `${negative ? "-" : ""}$${body}`;
 }
 
+export function formatSingleCanPrice(unitCents: number, unitLabel: string): string {
+  return `${formatCAD(unitCents)} / ${unitLabel}`;
+}
+
+/** Pallet per-can price, then the single-can price. */
+export function formatPalletToSingleRange(
+  palletCents: number,
+  unitCents: number,
+  unitLabel: string,
+): string {
+  return `${formatCAD(palletCents)} – ${formatCAD(unitCents)} / ${unitLabel}`;
+}
+
+export function rangeFromBreakRows(
+  rows: readonly { palletCents?: number; unitCents?: number }[],
+): { palletCents: number; unitCents: number } | null {
+  let palletCents: number | null = null;
+  let unitCents: number | null = null;
+  for (const row of rows) {
+    if (typeof row.palletCents === "number") {
+      palletCents =
+        palletCents === null ? row.palletCents : Math.min(palletCents, row.palletCents);
+    }
+    if (typeof row.unitCents === "number") {
+      unitCents = unitCents === null ? row.unitCents : Math.max(unitCents, row.unitCents);
+    }
+  }
+  if (palletCents === null || unitCents === null) return null;
+  return { palletCents, unitCents };
+}
+
 export function formatCount(count: number, unit: string): string {
   const amount = count.toLocaleString("en-CA");
   if (unit === "each") return `${amount} each`;

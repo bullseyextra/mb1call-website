@@ -60,8 +60,8 @@ export const categories: readonly Category[] = [
   {
     id: "construction",
     href: "/marking-paint",
-    navLabel: "Construction & utility",
-    title: "Construction and utility marking paint",
+    navLabel: "Construction & Utility",
+    title: "Construction & Utility marking",
     summary:
       "SOPPEC inverted marking paint for construction, surveying, utilities and roadworks. Fluorescent and standard colours, including Fluo TP, Pro Marker and Ideal Spray.",
     image: "/media/paint/2027/construction.png",

@@ -3,10 +3,35 @@ import { ProductVisual } from "@/components/catalog/ProductVisual";
 import { QuickAdd } from "@/components/catalog/QuickAdd";
 import { Swatch } from "@/components/catalog/Swatch";
 import { productEyebrow, singleUnitCents, type Product } from "@/lib/catalog";
-import { formatCAD } from "@/lib/money";
+import {
+  formatPalletToSingleRange,
+  formatSingleCanPrice,
+  rangeFromBreakRows,
+} from "@/lib/money";
+
+const PALLET_RANGE_SLUGS = new Set([
+  "fluo-tp",
+  "pro-marker",
+  "ideal-spray",
+]);
+
+function cardPrice(product: Product): string {
+  const unit = singleUnitCents(product);
+  if (unit === null) return "Price on request";
+  const single = formatSingleCanPrice(unit, product.unitLabel);
+  if (!PALLET_RANGE_SLUGS.has(product.slug)) return single;
+  const pricing = product.pricing;
+  if (pricing.mode !== "cans" && pricing.mode !== "manual-tier") return single;
+  const ends = rangeFromBreakRows([
+    { palletCents: pricing.breaks.pallet, unitCents: pricing.breaks.unit },
+  ]);
+  if (!ends) return single;
+  return formatPalletToSingleRange(ends.palletCents, ends.unitCents, product.unitLabel);
+}
 
 export function ProductCard({ product }: { product: Product }) {
   const unit = singleUnitCents(product);
+  const price = cardPrice(product);
   const swatches = product.variants.slice(0, 12);
   const extra = product.variants.length - swatches.length;
   return (
@@ -43,9 +68,7 @@ export function ProductCard({ product }: { product: Product }) {
           </ul>
         ) : null}
         <p className="mt-4 text-sm text-ink-3">{product.packSummary}</p>
-        <p className="mt-3 font-semibold">
-          {unit === null ? "Price on request" : `${formatCAD(unit)} / ${product.unitLabel}`}
-        </p>
+        <p className="mt-3 font-semibold">{price}</p>
         {unit === null ? (
           <p className="mt-2 text-sm text-ink-3">
             Price on request. Add it to your order and we confirm the price before anything ships.

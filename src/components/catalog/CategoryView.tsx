@@ -31,15 +31,14 @@ export function CategoryView({ categoryId }: { categoryId: CategoryId }) {
                   the ground without bending.
                 </p>
                 <p>
-                  SOPPEC marking aerosols come 12 cans to a case, and pallet pricing starts at 76
-                  cases. Colours of the same product count together toward case and pallet prices.
-                  Different products in one case are priced per can until each product reaches a
-                  full case. Pickup is in Winnipeg and pallets ship across Canada.{" "}
+                  Marking paint quantities: 12 cans per case, 76 cases per pallet. Mix and match SKUs
+                  on a pallet. Mixed SKU cases available; case pricing only applies to one SKU per
+                  case.{" "}
                   <Link
                     href="/where-to-buy-soppec-marking-paint-winnipeg"
                     className="font-semibold text-brand"
                   >
-                    See where to buy SOPPEC marking paint in Winnipeg
+                    Where to buy SOPPEC marking paint in Winnipeg
                   </Link>
                   .
                 </p>
