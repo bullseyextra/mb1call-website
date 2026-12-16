@@ -254,7 +254,7 @@ function Confirmation({
             ? ` Another copy went to ${email}.`
             : ` We could not send a copy to ${email}. Keep this reference and call if you do not hear back.`}
         </p>
-        <p className="mt-3 text-ink-3">Nothing has been charged. We confirm stock and final prices before anything ships. Taxes and shipping are extra unless noted.</p>
+        <p className="mt-3 text-ink-3">We confirm stock and final prices before anything ships. Taxes and shipping are extra unless noted.</p>
       </div>
       <ul className="space-y-3">
         {estimate.lines.map((line) => (

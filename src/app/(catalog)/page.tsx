@@ -61,8 +61,7 @@ export default function HomePage() {
             <Heading className="mt-3">Shop by category</Heading>
             <p className="mt-4 text-ink-3">
               Choose a category, then colours and quantities, and see an estimate as
-              you go. Send it as an order request when it looks right. Nothing is
-              charged on this site.
+              you go. Send it as an order request when it looks right.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">

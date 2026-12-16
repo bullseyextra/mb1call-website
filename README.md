@@ -23,7 +23,7 @@ npm start
 
 ## Order email
 
-mb1call.ca mail is on Microsoft 365. The site sends the estimate with the Microsoft Graph `sendMail` API, as `info@mb1call.ca`, to `info@mb1call.ca`. Reply-To is the customer. A second message tries to copy the customer. Nothing is charged.
+mb1call.ca mail is on Microsoft 365. The site sends the estimate with the Microsoft Graph `sendMail` API, as `info@mb1call.ca`, to `info@mb1call.ca`. Reply-To is the customer. A second message tries to copy the customer.
 
 On Vercel, add these four values as Secrets (Production and Preview). Do not commit them.
 

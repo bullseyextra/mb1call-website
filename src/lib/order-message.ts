@@ -17,7 +17,6 @@ export const ESTIMATE_DISCLAIMER = [
   "Shipping is extra on other orders.",
   "For 5 or more pallets, contact MB1Call for special pricing.",
   "We confirm stock and final prices before anything ships.",
-  "Nothing is charged on this site.",
 ].join(" ");
 
 export function renderOrderEmail({
