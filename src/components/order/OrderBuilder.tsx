@@ -108,7 +108,7 @@ export function OrderBuilder() {
                       )}
                     </h2>
                     <p className="mt-1 text-sm text-muted">
-                      {line.sku ? `SKU ${line.sku}` : "No SKU listed"}
+                      {line.sku ? `Item code ${line.sku}` : null}
                     </p>
                     </div>
                   </div>
@@ -174,18 +174,18 @@ export function OrderBuilder() {
       <div className="rounded-3xl bg-night p-5 text-white">
         <p className="text-sm uppercase tracking-[0.18em] text-brand">Estimated product subtotal</p>
         <p className="mt-2 font-display text-4xl">{formatCAD(estimate.subtotalCents)}</p>
-        <p className="mt-2 text-sm text-white/75">Pre-tax. Shipping not included.</p>
+        <p className="mt-2 text-sm text-white/75">
+          Pre-tax. Shipping not included. Pallets to major Canadian cities ship free.
+        </p>
         {estimate.unpricedCount > 0 ? (
           <p className="mt-2 text-sm text-white/75">
-            {estimate.unpricedCount === 1
-              ? "1 line is price on request and is not included in this estimate."
-              : `${estimate.unpricedCount} lines are price on request and are not included in this estimate.`}
+            Estimate does not include items marked price on request.
           </p>
         ) : null}
       </div>
 
       <fieldset className="space-y-4 rounded-3xl bg-cream p-5 ring-1 ring-line" disabled={lines.length === 0}>
-        <legend className="px-1 font-display text-3xl">Send this estimate</legend>
+        <legend className="px-1 font-display text-3xl">Send this order request</legend>
         <p className="text-sm text-ink-3">
           MB1Call reads the full line list. There is no payment on this page.
         </p>
@@ -224,7 +224,7 @@ export function OrderBuilder() {
           disabled={sending || lines.length === 0}
           className="inline-flex min-h-11 items-center rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-night hover:bg-brand-dark disabled:opacity-60"
         >
-          {sending ? "Sending estimate…" : "Send estimate to MB1Call"}
+          {sending ? "Sending order request…" : "Send order request"}
         </button>
       </fieldset>
       <p className="text-sm text-muted">{ESTIMATE_DISCLAIMER}</p>
@@ -246,15 +246,15 @@ function Confirmation({
   return (
     <div className="space-y-6" role="status">
       <div className="rounded-3xl bg-cream p-6 ring-1 ring-line">
-        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-brand">Estimate sent</p>
-        <h2 className="mt-2 font-display text-4xl">We have your order estimate</h2>
+        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-brand">Order request sent</p>
+        <h2 className="mt-2 font-display text-4xl">We have your order request</h2>
         <p className="mt-3 text-ink-3">
           Reference <strong className="text-ink">{reference}</strong>. A copy went to {site.email}.
           {customerCopy
             ? ` Another copy went to ${email}.`
             : ` We could not send a copy to ${email}. Keep this reference and call if you do not hear back.`}
         </p>
-        <p className="mt-3 text-ink-3">Final prices to be confirmed by our sales team prior to shipping, along with stock, taxes, and shipping.</p>
+        <p className="mt-3 text-ink-3">We confirm stock and final prices before anything ships. Taxes and shipping are extra unless noted.</p>
       </div>
       <ul className="space-y-3">
         {estimate.lines.map((line) => (
@@ -287,7 +287,7 @@ function Confirmation({
 
 function Fallback({ result }: { result: SendResult }) {
   const text = result.emailText ?? "";
-  const subject = encodeURIComponent(`MB1Call order estimate ${result.reference ?? ""}`.trim());
+  const subject = encodeURIComponent(`MB1Call order request ${result.reference ?? ""}`.trim());
   const mailto = `mailto:${site.email}?subject=${subject}&body=${encodeURIComponent(text)}`;
   return (
     <div role="alert" className="space-y-3 rounded-2xl bg-paper-2 p-4 text-sm">
@@ -301,7 +301,7 @@ function Fallback({ result }: { result: SendResult }) {
       {text ? (
         <>
           <a href={mailto} className="inline-flex font-semibold text-brand">
-            Open this estimate in your email app
+            Open this order request in your email app
           </a>
           <textarea readOnly value={text} rows={8} className="w-full rounded-2xl border border-line bg-paper px-3 py-2" />
         </>

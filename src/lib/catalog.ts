@@ -1,4 +1,5 @@
 import raw from "@/data/catalog.json";
+import { cardLowFromCanBreaks, cardLowFromQuantityBreaks } from "@/lib/money";
 import type { CanBreaks, CanTier, Pricing } from "@/lib/pricing";
 
 export type CategoryId =
@@ -51,6 +52,7 @@ export type Category = {
   navLabel: string;
   title: string;
   summary: string;
+  pageLead?: string;
   image?: string;
   imageAlt?: string;
 };
@@ -62,17 +64,17 @@ export const categories: readonly Category[] = [
     navLabel: "Construction & Utility",
     title: "Construction & Utility marking",
     summary:
-      "SOPPEC inverted marking paint for construction, surveying, utilities, and roadworks. Fluorescent and standard colours, including Fluo TP, Pro Marker, and Ideal Spray.",
+      "SOPPEC inverted marking paint for construction, surveying, utilities and roadworks. Fluorescent and standard colours, including Fluo TP, Pro Marker and Ideal Spray.",
     image: "/media/paint/2027/construction.png",
-    imageAlt: "2027 SOPPEC construction marking cans: S-Mark, Fluo TP Hydro, Fluo TP, Pro Marker, and Ideal Spray",
+    imageAlt: "2027 SOPPEC construction marking cans: S-Mark, Fluo TP, Pro Marker and Ideal Spray",
   },
   {
     id: "forestry",
     href: "/forestry",
     navLabel: "Forestry",
-    title: "Forestry marking",
+    title: "Forestry marking paint",
     summary:
-      "SOPPEC forestry aerosols: Fluo Marker, Strong Marker, Standard Marker, and WLT Marker.",
+      "SOPPEC forestry aerosols: Fluo Marker, Strong Marker, Standard Marker and WLT Marker.",
     image: "/media/paint/2027/forestry.png",
     imageAlt: "2027 SOPPEC forestry cans: Standard Marker, Fluo Marker, Strong Marker, and WLT Marker",
   },
@@ -81,9 +83,11 @@ export const categories: readonly Category[] = [
     href: "/line-marking",
     navLabel: "Line marking",
     title: "Line marking",
-    summary: "SOPPEC Tracing line-marking paint in 500 ml cans.",
+    summary: "SOPPEC Tracing - Line Tracer line-marking paint in 500 ml cans.",
+    pageLead:
+      "SOPPEC Tracing - Line Tracer is a 500 ml line-marking paint for indoor and outdoor layout in low-traffic areas: warehouses, sports grounds, cycle paths and parkades. Colours: white, blue, black, red, green and yellow. Apply between +5 and 30 degrees C. Use it with a spray handle or the line-marking trolley and duo wand on the accessories page.",
     image: "/media/paint/2027/tracing.png",
-    imageAlt: "2027 SOPPEC Tracing 500 ml line-marking can",
+    imageAlt: "2027 SOPPEC Tracing - Line Tracer 500 ml line-marking can",
   },
   {
     id: "colours",
@@ -101,7 +105,7 @@ export const categories: readonly Category[] = [
     navLabel: "Accessories",
     title: "Marking accessories",
     summary:
-      "Wands, spray handles, a spray gun, and the Driver Purespray trolley. The duo wand has a retail price. The other accessories are price on request.",
+      "A marking wand, spray handles, a spray gun and a four-wheel line-marking trolley. The duo wand has a listed price. Items without a listed price can be added to your order, and we confirm the price before anything ships.",
     image: "/media/soppec/duo-wand.png",
     imageAlt: "SOPPEC Duo marking wand",
   },
@@ -109,9 +113,11 @@ export const categories: readonly Category[] = [
     id: "flags",
     href: "/pin-flags",
     navLabel: "Pin flags",
-    title: "Pin flags",
+    title: "Pin flags for construction, surveying and utility marking",
     summary:
-      "Pin flags on a 21-inch or 30-inch staff, with a 4 × 5-inch flag. 2027 retail prices, bundles of 100.",
+      "Pin flags in six colours on a 21-inch or 30-inch staff, with a 4 × 5-inch flag. Sold by the bundle of 100 or the case of 10 bundles. Ethically sourced.",
+    pageLead:
+      "Pin flags in six colours: pink, orange, red, yellow, green and blue. Choose a 21-inch or 30-inch staff with a 4 × 5-inch flag. Our pin flags are ethically sourced. Pin flags are not SOPPEC products. They can go on the same order and the same pallet as your SOPPEC paint.",
     image: "/media/flags/orange.png",
     imageAlt: "Orange survey pin flag",
   },
@@ -119,9 +125,11 @@ export const categories: readonly Category[] = [
     id: "stakes",
     href: "/survey-stakes",
     navLabel: "Survey stakes",
-    title: "Survey stakes",
+    title: "Wooden survey stakes (lath)",
     summary:
-      "Wooden survey lath in 24-inch and 48-inch lengths, bundles of 50. 2027 retail prices. Only the 48-inch size is pink-dipped.",
+      "Wooden survey lath in 24-inch and 48-inch lengths, in bundles of 50. The 48-inch length is also available pink-dipped.",
+    pageLead:
+      "Wooden survey stakes, also called lath, in 24-inch and 48-inch lengths. Each stake is 5/8 by 1 1/2 inches and sold in bundles of 50. Only the 48-inch length comes pink-dipped. Our survey stakes are made by a local carpentry shop. They are not SOPPEC products.",
     image: "/media/stakes/selection.png",
     imageAlt: "Wooden survey stakes with pink-dipped ends",
   },
@@ -279,10 +287,13 @@ function assertPublicCatalog() {
       } else if (variant.sku) paintSkus += 1;
     }
   }
-  if (listed !== 85 || paintSkus !== 79 || primer !== 1 || accessories !== 5) {
+  if (listed !== 83 || paintSkus !== 77 || primer !== 1 || accessories !== 5) {
     throw new Error(
       `Catalog check failed: ${listed} lines, ${paintSkus} paint SKUs, ${primer} primer, ${accessories} accessories.`,
     );
+  }
+  if (products.some((product) => product.slug === "fluo-tp-hydro")) {
+    throw new Error("Fluo TP Hydro is discontinued and must stay out of the catalog.");
   }
   if (
     products.some(
@@ -302,6 +313,12 @@ for (const product of products) {
   for (const variant of product.variants) {
     byVariant.set(variant.id, { product, variant });
   }
+}
+
+export function productEyebrow(product: Product) {
+  if (product.category === "flags") return "Ethically sourced";
+  if (product.category === "stakes") return "Locally made";
+  return product.brand;
 }
 
 export function getProduct(slug: string) {
@@ -338,6 +355,19 @@ export function isShopPath(pathname: string) {
   return categories.some(
     (category) => pathname === category.href || pathname.startsWith(`${category.href}/`),
   );
+}
+
+export function cardLowCents(product: Product): number | null {
+  if (product.pricing.mode === "on-request") return null;
+  if (product.pricing.mode === "quantity") {
+    return cardLowFromQuantityBreaks(
+      product.pricing.breaks,
+      product.pricing.casePack,
+      product.pricing.caseTotalCents,
+    );
+  }
+  if (product.pricing.mode !== "cans" && product.pricing.mode !== "manual-tier") return null;
+  return cardLowFromCanBreaks(product.pricing.breaks);
 }
 
 export function lowestUnitCents(product: Product): number | null {

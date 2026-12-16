@@ -24,7 +24,7 @@ export default function HomePage() {
           <div>
             <Eyebrow>Winnipeg marking supplies</Eyebrow>
             <h1 className="mt-4 font-display text-5xl leading-[0.95] tracking-tight sm:text-6xl">
-              High quality marking paint, pin flags &amp; survey stakes
+              Marking paint, pin flags and survey stakes in Winnipeg
             </h1>
             <p className="mt-5 max-w-xl text-lg text-ink-3">
               We’re an authorized SOPPEC paint distributor in Winnipeg. We also carry
@@ -34,10 +34,10 @@ export default function HomePage() {
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href="/shop">Browse the catalog</ButtonLink>
               <ButtonLink href="/order" variant="ghost">
-                Order estimate
+                Build an order
               </ButtonLink>
               <ButtonLink href="/price-list" variant="ghost">
-                Prices
+                Price list
               </ButtonLink>
             </div>
           </div>
@@ -57,11 +57,11 @@ export default function HomePage() {
       <Section>
         <Container>
           <div className="mb-10 max-w-2xl">
-            <Eyebrow>Three ways to mark a site</Eyebrow>
-            <Heading className="mt-3">Paint, flags, and stakes</Heading>
+            <Eyebrow>Catalog</Eyebrow>
+            <Heading className="mt-3">Shop by category</Heading>
             <p className="mt-4 text-ink-3">
-              Pick a category, choose a colour and quantity, and see a real-time
-              estimate. There is no payment on this site.
+              Choose a category, then colours and quantities, and see an estimate as
+              you go. Send it as an order request when it looks right.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -105,30 +105,23 @@ export default function HomePage() {
           </div>
           <Prose className="mt-12">
             <p>
-              At MB1Call we supply marking paint and professional marking
-              solutions used by contractors, surveyors, and utility teams across
-              Canada. The job is simple: clear marks, fair prices, and gear that
-              shows up when the crew needs it.
+              MB1Call sells marking paint, pin flags and wooden survey stakes to
+              contractors, surveyors, utility locators and forestry crews. The
+              paint is SOPPEC. Pin flags and survey stakes are not.
             </p>
             <p>
-              Soppec marking paint is quick drying, highly visible, and
-              temperature resistant for Canadian weather. Since Soppec paint
-              doesn’t freeze, it is well suited for use in our Canadian climate.
-              Soppec’s proprietary locking cap and environmentally safe formula
-              ensure safe, clean use in the field.
-            </p>
-            <p>
-              We also carry pin flags, survey stakes, and applicators that work
-              with the paint. Fast shipping is available nationwide. Final
-              prices to be confirmed by our sales team prior to shipping.
+              Marking aerosols come 12 cans to a case, and you can order by the
+              can, case or pallet. Pickup is in Winnipeg, smaller orders can be
+              delivered locally, and pallets ship across Canada in about two
+              weeks. Pallet orders to major Canadian cities ship free in 2027.
             </p>
           </Prose>
         </Container>
       </Section>
 
       <CtaBand
-        title="Need a pallet, a colour, or a wand?"
-        body="Call the Winnipeg desk, email us, or send the order form. Our sales team will confirm what’s in stock and how it ships."
+        title="Ready to order?"
+        body="Build an order and send it as an order request, or call 204-777-6590. We confirm stock and arrange pickup, delivery or shipping."
       />
     </>
   );

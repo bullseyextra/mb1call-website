@@ -9,10 +9,11 @@ import { formatCAD } from "@/lib/money";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "2027 retail price list",
+  title: "2027 Marking Paint, Pin Flag and Survey Stake Prices | MB1Call",
   description:
-    "MB1Call 2027 retail prices for marking paint, the duo wand, pin flags, and wooden survey stakes. Canadian dollars plus applicable taxes. Free shipping on pallet orders to major Canadian cities.",
+    "2027 MB1Call prices for SOPPEC marking paint, the duo wand, pin flags and wooden survey stakes. Canadian dollars plus tax. Free pallet shipping to major cities.",
   path: "/price-list",
+  exactTitle: true,
 });
 
 const paintRows = [
@@ -21,7 +22,7 @@ const paintRows = [
   ["mark-and-go", "Mark & Go", "12 cans · chalk paint"],
   ["ideal-spray", "Ideal Spray 360°", "12 cans"],
   ["protect-mark", "Protect Mark", "12 cans"],
-  ["tracing", "Tracing – Line Tracer", "12 cans"],
+  ["tracing", "Tracing - Line Tracer", "12 cans"],
   ["zinc-matte-97", "Galva Zinc Matte 97%", "6 cans per case · pallet 168 cases (1,008 cans)"],
   ["ral-premium", "RAL Premium Acrylic", "6 cans per case · pallet 168 cases (1,008 cans)"],
   ["primer-500", "Primer", "12 cans"],
@@ -59,6 +60,10 @@ export default function PriceListPage() {
           </h1>
           <p className="mt-2 text-white/70">
             Paint · flags · survey stakes · Prices in Canadian dollars + applicable taxes
+          </p>
+          <p className="mt-3 max-w-xl text-sm text-white/80">
+            Prices match the order builder. Build an order and send it as an order request. We
+            confirm final prices before shipping.
           </p>
         </div>
       </div>
@@ -134,13 +139,12 @@ export default function PriceListPage() {
                 {duo.name}
               </Link>
               : {formatCAD(duo.pricing.breaks[0].unitCents)} each, or{" "}
-              {formatCAD(duo.pricing.breaks[1].unitCents)} each when you order 10 or more. The
-              pallet column on the sheet is not priced.
+              {formatCAD(duo.pricing.breaks[1].unitCents)} each when you order 10 or more.
             </p>
           </>
         ) : null}
 
-        <h2 className="mt-12 font-display text-3xl">Marking flags</h2>
+        <h2 className="mt-12 font-display text-3xl">Pin flags</h2>
         <p className="mt-2 text-sm text-muted">4″ × 5″ flag, all colours. Price per bundle or case.</p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[32rem] text-left text-sm">
@@ -182,8 +186,8 @@ export default function PriceListPage() {
           </table>
         </div>
 
-        <h2 className="mt-12 font-display text-3xl">Wooden lath</h2>
-        <p className="mt-2 text-sm text-muted">Survey stakes. Prices per bundle of 50.</p>
+        <h2 className="mt-12 font-display text-3xl">Wooden survey stakes (lath)</h2>
+        <p className="mt-2 text-sm text-muted">Prices per bundle of 50.</p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[44rem] text-left text-sm">
             <thead>

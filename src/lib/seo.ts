@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { media, site } from "@/lib/site";
 
 export const defaultTitle = {
-  default: `${site.shortName} | Marking paint, pin flags & survey stakes`,
+  default: `${site.shortName} | Marking paint, pin flags and survey stakes`,
   template: `%s | ${site.shortName}`,
 };
 
@@ -10,7 +10,7 @@ export const defaultOgImage = {
   url: media.logo,
   width: 1200,
   height: 568,
-  alt: "MB1Call marking supplies logo with Soppec paint cans",
+  alt: "MB1Call marking supplies logo with SOPPEC paint cans",
 };
 
 export type PageMetaInput = {
@@ -24,6 +24,7 @@ export type PageMetaInput = {
     height?: number;
   };
   index?: boolean;
+  exactTitle?: boolean;
 };
 
 export function canonicalUrl(path: string) {
@@ -37,6 +38,7 @@ export function pageMeta({
   path,
   image,
   index = true,
+  exactTitle = false,
 }: PageMetaInput): Metadata {
   const url = canonicalUrl(path);
   const ogImage = image
@@ -49,7 +51,7 @@ export function pageMeta({
         },
       ]
     : [defaultOgImage];
-  const brandedTitle = `${title} | ${site.shortName}`;
+  const brandedTitle = exactTitle ? title : `${title} | ${site.shortName}`;
 
   return {
     title: { absolute: brandedTitle },
@@ -85,74 +87,82 @@ export function pageMeta({
 
 export const pageSeo = {
   home: {
-    title: "Marking paint, pin flags & survey stakes",
+    title: "Marking Paint in Winnipeg | SOPPEC Distributor | MB1Call",
     description:
-      "Winnipeg marking supplies for contractors, surveyors, and utility crews. SOPPEC paint, plus pin flags and survey stakes. Real-time estimate. No online payment.",
+      "Authorized SOPPEC marking paint distributor in Winnipeg. Pin flags and wooden survey stakes too. Build an order and see an estimate. No online payment.",
     path: "/",
     image: defaultOgImage,
+    exactTitle: true,
   },
   shop: {
-    title: "Shop marking supplies",
+    title: "Marking Paint, Pin Flags and Survey Stakes | MB1Call Winnipeg",
     description:
-      "The 2027 SOPPEC catalog plus pin flags and survey stakes. Browse lines, then see a real-time estimate. No online payment.",
+      "Browse SOPPEC marking paint, pin flags and wooden survey stakes from MB1Call in Winnipeg. Build an order and see an estimate. No online payment.",
     path: "/shop",
     image: {
       url: media.allCans,
-      alt: "Soppec marking paint cans stocked by MB1Call",
+      alt: "SOPPEC marking paint cans stocked by MB1Call",
     },
+    exactTitle: true,
   },
   markingPaint: {
-    title: "Soppec marking paint",
+    title: "SOPPEC Marking Paint in Winnipeg | Construction and Utility",
     description:
-      "SOPPEC construction and utility marking paint for 2027: Fluo TP, Pro Marker, Hydro, Ideal Spray, S-Mark, Mark & Go, and Protect Mark. Estimates from MB1Call in Winnipeg.",
+      "SOPPEC inverted marking paint in Winnipeg: Fluo TP, Pro Marker, Ideal Spray, S-Mark, Mark & Go and Protect Mark. By the can, case or pallet.",
     path: "/marking-paint",
     image: {
       url: media.allCans,
-      alt: "Soppec Fluo TP, Pro Marker, and Ideal Spray cans",
+      alt: "SOPPEC Fluo TP, Pro Marker and Ideal Spray cans",
     },
+    exactTitle: true,
   },
   whereToBuySoppec: {
-    title: "Where to Buy Soppec Marking Paint in Winnipeg",
+    title: "Where to Buy SOPPEC Marking Paint in Winnipeg | MB1Call",
     description:
-      "Buy SOPPEC marking paint from a Winnipeg supplier. The 2027 catalog, case and pallet estimates, shipped across Canada.",
+      "MB1Call is an authorized SOPPEC distributor at 7 Valde Avenue, Winnipeg. Pick up, local delivery in Winnipeg, or pallets shipped across Canada. Build an order estimate online.",
     path: "/where-to-buy-soppec-marking-paint-winnipeg",
     image: {
       url: media.allCans,
-      alt: "Soppec Fluo TP, Pro Marker, and Ideal Spray cans",
+      alt: "SOPPEC Fluo TP, Pro Marker and Ideal Spray cans",
     },
+    exactTitle: true,
   },
   pinFlags: {
-    title: "Pin flags for professional marking",
+    title: "Pin Flags in Winnipeg, by the Bundle or Case | MB1Call",
     description:
-      "Responsibly sourced pin flags in six colours. 21-inch stake with a 4 × 5-inch flag, bundles of 100, from MB1Call in Winnipeg.",
+      "Pin flags in six colours, 21-inch and 30-inch. Bundles of 100 or cases of 10. Pick up in Winnipeg or ship across Canada.",
     path: "/pin-flags",
     image: {
       url: media.flagOrange,
       alt: "Orange survey pin flag",
     },
+    exactTitle: true,
   },
   surveyStakes: {
-    title: "Wooden survey stakes",
+    title: "Wooden Survey Stakes and Lath in Winnipeg | MB1Call",
     description:
-      "Wooden lath survey stakes in 24-inch and 48-inch lengths, bundles of 50. Only the 48-inch size is pink-dipped; the 24-inch size is unpainted. From MB1Call in Winnipeg.",
+      "Wooden survey stakes (lath) in 24-inch and 48-inch lengths, bundles of 50. Locally made. Pink-dipped 48-inch available. Pick up in Winnipeg or ship across Canada.",
     path: "/survey-stakes",
     image: {
       url: media.stakesSelection,
       alt: "Wooden survey stakes with pink-dipped ends",
     },
+    exactTitle: true,
   },
   about: {
-    title: "About MB1Call",
+    title: "About MB1Call | Winnipeg SOPPEC Distributor",
     description:
-      "Locally owned in Winnipeg. Premium marking supplies at a fair price. SOPPEC marking paint, plus pin flags and survey stakes.",
+      "MB1Call is a locally owned Winnipeg supplier and authorized SOPPEC distributor. Marking paint, pin flags and survey stakes for field crews.",
     path: "/about",
     image: defaultOgImage,
+    exactTitle: true,
   },
   contact: {
-    title: "Contact or order",
-    description: `Call ${site.phoneDisplay}, email ${site.email}, or send an order estimate. MB1Call, 7 Valde Avenue, Winnipeg. Monday–Friday, 8am–4pm.`,
+    title: "Contact MB1Call | Winnipeg Marking Supplies",
+    description: `Call ${site.phoneDisplay}, email ${site.email}, or build an order estimate. MB1Call, 7 Valde Avenue, Winnipeg. Monday to Friday, 8 am to 4 pm.`,
     path: "/contact",
     image: defaultOgImage,
+    exactTitle: true,
   },
   privacy: {
     title: "Privacy policy",
@@ -160,9 +170,10 @@ export const pageSeo = {
     path: "/privacy",
   },
   priceList: {
-    title: "Price list",
+    title: "2027 Marking Paint, Pin Flag and Survey Stake Prices | MB1Call",
     description:
-      "MB1Call 2027 retail prices for marking paint, the duo wand, pin flags, and survey stakes. Canadian dollars plus applicable taxes.",
+      "2027 MB1Call prices for SOPPEC marking paint, the duo wand, pin flags and wooden survey stakes. Canadian dollars plus tax. Free pallet shipping to major cities.",
     path: "/price-list",
+    exactTitle: true,
   },
 } as const satisfies Record<string, PageMetaInput>;

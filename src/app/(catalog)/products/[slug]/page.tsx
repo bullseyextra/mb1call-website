@@ -6,10 +6,10 @@ import { EstimateNotice } from "@/components/catalog/EstimateNotice";
 import { PriceTable } from "@/components/catalog/PriceTable";
 import { ProductJsonLd } from "@/components/catalog/ProductJsonLd";
 import { ProductVisual } from "@/components/catalog/ProductVisual";
-import { SoppecMark } from "@/components/catalog/SoppecMark";
 import { ButtonLink } from "@/components/ButtonLink";
 import { Container, Eyebrow, Heading, Section } from "@/components/LayoutBits";
-import { categoryById, getProduct, products, productsInCategory } from "@/lib/catalog";
+import { categoryById, getProduct, productEyebrow, products, productsInCategory } from "@/lib/catalog";
+import { productDocumentTitle, productHeadline, productMetaDescription } from "@/lib/product-seo";
 import { pageMeta } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -25,9 +25,10 @@ export async function generateMetadata({
   const product = getProduct(slug);
   if (!product) return {};
   return pageMeta({
-    title: product.brand === "SOPPEC" ? `SOPPEC ${product.name}` : product.name,
-    description: product.summary,
+    title: productDocumentTitle(product),
+    description: productMetaDescription(product),
     path: `/products/${product.slug}`,
+    exactTitle: true,
     image: product.image
       ? { url: product.image, alt: product.imageAlt ?? product.name }
       : undefined,
@@ -74,12 +75,17 @@ export default async function ProductPage({
           <div className="mt-8 grid items-start gap-10 lg:grid-cols-2">
             <ProductVisual product={product} priority />
             <div>
-              <Eyebrow>{product.brand}</Eyebrow>
+              <Eyebrow>{productEyebrow(product)}</Eyebrow>
               <Heading as="h1" className="mt-3">
-                {product.name}
+                {productHeadline(product)}
               </Heading>
-              {product.brand === "SOPPEC" ? <SoppecMark className="mt-5" /> : null}
               <p className="mt-5 text-ink-3">{product.summary}</p>
+              {product.slug === "fluo-tp" ? (
+                <p className="mt-3 text-ink-3">
+                  MB1Call stocks Fluo TP in all seven colours: pink, red, orange, yellow, green, blue
+                  and violet.
+                </p>
+              ) : null}
               {product.badge ? (
                 <p className="mt-3 text-sm font-semibold text-brand">{product.badge}</p>
               ) : null}

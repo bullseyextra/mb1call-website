@@ -77,7 +77,7 @@ export async function POST(request: Request) {
   const shop = await sendGraphMail({
     to: shopMailbox,
     replyTo: contactResult.contact.email,
-    subject: `Order estimate ${reference} from ${contactResult.contact.name}`,
+    subject: `Order request ${reference} from ${contactResult.contact.name}`,
     text: shopText,
   });
   if (!shop.ok) {
@@ -97,7 +97,7 @@ export async function POST(request: Request) {
   const copy = await sendGraphMail({
     to: contactResult.contact.email,
     replyTo: shopMailbox,
-    subject: `We received your MB1Call order estimate ${reference}`,
+    subject: `We received your MB1Call order request ${reference}`,
     text: customerText,
   });
 

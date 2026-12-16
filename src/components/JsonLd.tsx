@@ -55,9 +55,9 @@ export function JsonLd() {
         },
         knowsAbout: [
           "Marking paint",
-          "Soppec Fluo TP",
-          "Soppec Pro Marker",
-          "Soppec Ideal Spray",
+          "SOPPEC Fluo TP",
+          "SOPPEC Pro Marker",
+          "SOPPEC Ideal Spray",
           "Pin flags",
           "Survey stakes",
         ],

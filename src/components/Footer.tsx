@@ -10,8 +10,9 @@ export function Footer() {
         <div className="md:col-span-2">
           <Logo />
           <p className="mt-4 max-w-md text-sm leading-relaxed text-white/70">
-            {site.tagline}. Locally owned in Winnipeg. Premium marking supplies
-            at a fair price: SOPPEC marking paint, plus pin flags and survey stakes.
+            MB1Call Inc. Authorized SOPPEC distributor in Winnipeg. SOPPEC marking
+            paint, plus pin flags and wooden survey stakes that are not SOPPEC
+            products.
           </p>
         </div>
         <div>
@@ -33,12 +34,12 @@ export function Footer() {
             ))}
             <li>
               <Link href="/order" className="text-white/80 hover:text-white">
-                Order estimate
+                Build an order
               </Link>
             </li>
             <li>
               <Link href="/price-list" className="text-white/80 hover:text-white">
-                Prices
+                Price list
               </Link>
             </li>
           </ul>

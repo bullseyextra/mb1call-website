@@ -1,13 +1,7 @@
 import type { Metadata } from "next";
 import { ButtonLink } from "@/components/ButtonLink";
 import { ContactForm } from "@/components/ContactForm";
-import {
-  Container,
-  Eyebrow,
-  Heading,
-  Prose,
-  Section,
-} from "@/components/LayoutBits";
+import { Container, Eyebrow, Heading, Prose, Section } from "@/components/LayoutBits";
 import { pageMeta, pageSeo } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -19,18 +13,18 @@ export default function ContactPage() {
       <Container>
         <Eyebrow>Winnipeg desk</Eyebrow>
         <Heading as="h1" className="mt-3">
-          Contact us today
+          Contact MB1Call
         </Heading>
         <Prose className="mt-6">
           <p>
-            Get in touch with MB1Call. We’re here to help you find the right
-            marking paint, pin flags, survey stakes, and professional marking
-            supplies for the next project.
+            Call, email or send a note about marking paint, pin flags, survey
+            stakes or accessories. If you have a list of products and quantities,
+            the order builder is quicker.
           </p>
           <p>
-            Questions, colour help, or a bulk order—the team replies from the
-            shop. There is no online payment. For a line-item estimate, use the
-            order builder.
+            Questions, colour help or a bulk order: call or email and our team
+            will reply. There is no online payment. For an estimate with
+            quantities, use the order builder.
           </p>
         </Prose>
         <div className="mt-8 flex flex-wrap gap-3">
@@ -66,12 +60,15 @@ export default function ContactPage() {
                 </a>
               </p>
             </address>
+            <p className="mt-6 max-w-md text-sm text-ink-3">
+              Pickup is at this address. Local delivery is available in Winnipeg.
+            </p>
           </div>
           <div>
             <h2 className="font-display text-3xl">Send a quick note</h2>
             <p className="mt-2 text-sm text-muted">
-              Opens your email app. For line-item quantities and colours, the
-              order form is clearer.
+              Opens your email app. For quantities and colours, the order builder
+              is clearer.
             </p>
             <div className="mt-4">
               <ContactForm />

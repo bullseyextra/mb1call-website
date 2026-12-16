@@ -106,13 +106,13 @@ function EstimateSummary() {
   return (
     <aside className="order-first sticky top-20 z-20 rounded-3xl bg-night p-5 text-white ring-1 ring-white/10 lg:order-none">
       <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand">Running estimate</p>
-      <p className="mt-2 font-display text-4xl">{ready ? formatCAD(estimate.subtotalCents) : "—"}</p>
-      <p className="mt-1 text-sm text-white/70">Pre-tax. Shipping not included.</p>
+      <p className="mt-2 font-display text-4xl">{ready ? formatCAD(estimate.subtotalCents) : "…"}</p>
+      <p className="mt-1 text-sm text-white/70">
+        Pre-tax. Shipping not included. Pallets to major Canadian cities ship free.
+      </p>
       {estimate.unpricedCount > 0 ? (
         <p className="mt-2 text-sm text-white/70">
-          {estimate.unpricedCount === 1
-            ? "1 line is price on request and is not included."
-            : `${estimate.unpricedCount} lines are price on request and are not included.`}
+          Estimate does not include items marked price on request.
         </p>
       ) : null}
       <ul className="mt-4 space-y-2 text-sm">
@@ -142,7 +142,7 @@ function EstimateSummary() {
         href="/order/review"
         className="mt-5 inline-flex min-h-11 w-full items-center justify-center rounded-full bg-brand px-4 py-2.5 text-sm font-semibold text-night hover:bg-brand-dark"
       >
-        Review and send
+        Review and send order request
       </Link>
     </aside>
   );

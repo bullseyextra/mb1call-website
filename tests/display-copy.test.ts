@@ -2,6 +2,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
+  cardLowFromCanBreaks,
+  formatCardPrice,
   formatPalletToSingleRange,
   formatSingleCanPrice,
   rangeFromBreakRows,
@@ -28,12 +30,11 @@ const catalog = JSON.parse(
   }[];
 };
 
-const rangeSlugs = ["fluo-tp", "pro-marker", "fluo-tp-hydro", "ideal-spray"] as const;
+const rangeSlugs = ["fluo-tp", "pro-marker", "ideal-spray"] as const;
 
 const expectedRanges: Record<(typeof rangeSlugs)[number], string> = {
   "fluo-tp": "$6.67 – $11.11 / can",
   "pro-marker": "$6.67 – $11.11 / can",
-  "fluo-tp-hydro": "$6.35 – $10.59 / can",
   "ideal-spray": "$7.16 – $11.95 / can",
 };
 
@@ -66,6 +67,31 @@ test("construction cards show pallet-to-single ranges from catalog breaks", () =
 test("a missing pallet price leaves the single-can display", () => {
   assert.equal(rangeFromBreakRows([{ unitCents: 1111 }]), null);
   assert.equal(formatSingleCanPrice(1111, "can"), "$11.11 / can");
+  assert.equal(formatCardPrice(1111, 1111, "can"), "$11.11 / can");
+  assert.equal(formatCardPrice(null, null, "can"), "Price on request");
+});
+
+test("card low end is the 1-pallet price, never a 5- or 10-pallet break", () => {
+  const fluo = product("fluo-tp");
+  const pro = product("pro-marker");
+  const alu = product("zinc-alu-gloss");
+  assert.equal(cardLowFromCanBreaks(fluo.pricing.breaks ?? {}), 667);
+  assert.equal(cardLowFromCanBreaks(pro.pricing.breaks ?? {}), 667);
+  assert.equal(alu.pricing.breaks?.pallet, 962);
+  assert.equal(alu.pricing.breaks?.tenPallets, 880);
+  assert.equal(cardLowFromCanBreaks(alu.pricing.breaks ?? {}), 962);
+  assert.equal(formatCardPrice(667, 1111, "can"), "$6.67 – $11.11 / can");
+  assert.equal(formatCardPrice(962, 1604, "can"), "$9.62 – $16.04 / can");
+  assert.equal(
+    cardLowFromCanBreaks({
+      unit: 1000,
+      case: 800,
+      tenCases: 700,
+      fivePallets: 500,
+      tenPallets: 400,
+    }),
+    700,
+  );
 });
 
 test("varied colour prices use the lowest pallet and highest single-can price", () => {
@@ -77,15 +103,7 @@ test("varied colour prices use the lowest pallet and highest single-can price", 
   assert.equal(formatPalletToSingleRange(650, 1200, "can"), "$6.50 – $12.00 / can");
 });
 
-test("Fluo TP Hydro card range uses the pallet break, not the 5- or 10-pallet breaks", () => {
-  const item = product("fluo-tp-hydro");
-  assert.equal(item.pricing.breaks?.pallet, 635);
-  assert.equal(item.pricing.breaks?.fivePallets, 602);
-  assert.equal(item.pricing.breaks?.tenPallets, 581);
-  assert.equal(expectedRanges["fluo-tp-hydro"].startsWith("$6.35"), true);
-});
-
-test("the four paint pages add freeze and full-can points with EVERY in caps", () => {
+test("Fluo TP, Pro Marker and Ideal Spray add freeze and full-can points with EVERY in caps", () => {
   for (const slug of rangeSlugs) {
     const callouts = product(slug).callouts;
     assert.ok(callouts.includes("Doesn't freeze"));
@@ -97,21 +115,11 @@ test("the four paint pages add freeze and full-can points with EVERY in caps", (
   }
 });
 
-test("Pro Marker and Fluo TP Hydro colour lines, and Hydro drops the 50 m point", () => {
+test("Pro Marker lists its colours without a Canada-list line", () => {
   const pro = product("pro-marker").callouts;
   assert.ok(pro.includes("Available in red, yellow, white, black, and grey"));
   assert.equal(pro.some((item) => item.startsWith("Canada list colours")), false);
-
-  const hydro = product("fluo-tp-hydro").callouts;
-  assert.ok(hydro.includes("Available in orange and pink"));
-  assert.equal(
-    hydro.some((item) => /50 m|50m|visible from/i.test(item)),
-    false,
-  );
-  assert.equal(
-    hydro.some((item) => item.includes("Canada list")),
-    false,
-  );
+  assert.equal(catalog.products.some((item) => item.slug === "fluo-tp-hydro"), false);
 });
 
 test("visible construction labels capitalize Utility", () => {
@@ -119,15 +127,12 @@ test("visible construction labels capitalize Utility", () => {
   assert.match(catalogSource, /navLabel: "Construction & Utility"/);
   assert.match(catalogSource, /title: "Construction & Utility marking"/);
 
-  const marking = readFileSync(
-    new URL("../src/app/(catalog)/marking-paint/page.tsx", import.meta.url),
-    "utf8",
-  );
-  assert.match(marking, /SOPPEC construction and utility marking paint/);
-  assert.doesNotMatch(marking, /construction and Utility/);
+  const seo = readFileSync(new URL("../src/lib/seo.ts", import.meta.url), "utf8");
+  assert.match(seo, /SOPPEC Marking Paint in Winnipeg \| Construction and Utility/);
+  assert.doesNotMatch(seo, /construction and Utility/);
 
   const shop = readFileSync(new URL("../src/app/(catalog)/shop/page.tsx", import.meta.url), "utf8");
-  assert.match(shop.replace(/\s+/g, " "), /construction and utility paint/);
+  assert.match(shop.replace(/\s+/g, " "), /construction and utility/);
   assert.doesNotMatch(shop, /construction and Utility/);
 
   const view = readFileSync(
@@ -144,5 +149,6 @@ test("visible construction labels capitalize Utility", () => {
     new URL("../src/components/catalog/ProductCard.tsx", import.meta.url),
     "utf8",
   );
-  for (const slug of rangeSlugs) assert.match(card, new RegExp(`"${slug}"`));
+  assert.doesNotMatch(card, /PALLET_RANGE_SLUGS/);
+  assert.match(card, /formatCardPrice/);
 });
