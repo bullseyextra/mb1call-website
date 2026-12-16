@@ -17,7 +17,6 @@ export const ESTIMATE_DISCLAIMER = [
   "Ordering 5 or more pallets: contact MB1Call for special pricing.",
   "Final prices and availability to be confirmed by our sales team prior to shipping.",
   "SOPPEC suggested resale prices, where they still apply, are effective January 1, 2027.",
-  "Nothing is charged on this website.",
 ].join(" ");
 
 export function renderOrderEmail({

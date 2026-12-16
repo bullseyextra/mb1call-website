@@ -66,10 +66,6 @@ export default function ContactPage() {
                 </a>
               </p>
             </address>
-            <p className="mt-6 max-w-md text-sm text-muted">
-              Email {site.email}. The header, footer, and the form on this page
-              all use that address.
-            </p>
           </div>
           <div>
             <h2 className="font-display text-3xl">Send a quick note</h2>
