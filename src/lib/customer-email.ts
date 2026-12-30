@@ -3,10 +3,9 @@ import type { OrderContact } from "./order-message";
 import type { Estimate, EstimatedLine } from "./pricing";
 import { site } from "./site";
 
-export const CUSTOMER_EMAIL_LOGO =
-  "https://mb1call.ca/email/mb1call-logo-email.png";
-export const CUSTOMER_EMAIL_LOGO_WIDTH = 168;
-export const CUSTOMER_EMAIL_LOGO_HEIGHT = 139;
+export const CUSTOMER_EMAIL_HEADER =
+  "https://mb1call.ca/email/mb1call-email-header.png";
+export const CUSTOMER_EMAIL_HEADER_WIDTH = 600;
 
 const FONT = "Barlow, Arial, Helvetica, sans-serif";
 const DISPLAY = "'Barlow Condensed', Arial, Helvetica, sans-serif";
@@ -150,14 +149,8 @@ function renderCustomerHtml({
       <td align="center" bgcolor="#efeae3" style="padding:24px 12px;background-color:#efeae3;">
         <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:600px;background-color:#ffffff;">
           <tr>
-            <td bgcolor="#000000" style="background-color:#000000;padding:0;border-bottom:4px solid #ff8800;">
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#000000" style="background-color:#000000;">
-                <tr>
-                  <td bgcolor="#000000" style="background-color:#000000;padding:22px 24px;">
-                    <img src="${CUSTOMER_EMAIL_LOGO}" width="${CUSTOMER_EMAIL_LOGO_WIDTH}" height="${CUSTOMER_EMAIL_LOGO_HEIGHT}" alt="MB1Call" style="display:block;width:${CUSTOMER_EMAIL_LOGO_WIDTH}px;height:${CUSTOMER_EMAIL_LOGO_HEIGHT}px;border:0;">
-                  </td>
-                </tr>
-              </table>
+            <td style="padding:0;line-height:0;font-size:0;">
+              <img src="${CUSTOMER_EMAIL_HEADER}" width="${CUSTOMER_EMAIL_HEADER_WIDTH}" alt="MB1Call Marking Supplies" style="display:block;width:100%;max-width:600px;height:auto;border:0">
             </td>
           </tr>
           <tr>
