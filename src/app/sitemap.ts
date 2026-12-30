@@ -28,6 +28,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/order", priority: 0.8, changeFrequency: "weekly" },
     { path: "/price-list", priority: 0.6, changeFrequency: "monthly" },
     { path: "/privacy", priority: 0.3, changeFrequency: "monthly" },
+    { path: "/crm-terms", priority: 0.2, changeFrequency: "monthly" },
+    { path: "/crm-privacy", priority: 0.2, changeFrequency: "monthly" },
   ];
 
   for (const product of products) {

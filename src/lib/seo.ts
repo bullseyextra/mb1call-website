@@ -169,6 +169,18 @@ export const pageSeo = {
     description: `How ${site.legalName} collects and uses personal information through mb1call.ca.`,
     path: "/privacy",
   },
+  crmTerms: {
+    title: "MB1Call CRM terms of use",
+    description:
+      "End-user license agreement for MB1Call CRM, an internal staff tool used by MB1Call Inc. in Winnipeg. No public access and no fees.",
+    path: "/crm-terms",
+  },
+  crmPrivacy: {
+    title: "MB1Call CRM privacy policy",
+    description:
+      "How MB1Call CRM handles QuickBooks Online data for internal order tracking. Information is never sold or shared.",
+    path: "/crm-privacy",
+  },
   priceList: {
     title: "2027 Marking Paint, Pin Flag and Survey Stake Prices | MB1Call",
     description:
