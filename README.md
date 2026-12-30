@@ -36,6 +36,17 @@ On Vercel, add these four values as Secrets (Production and Preview). Do not com
 
 If any of them is missing, or Microsoft refuses the send, the order stays in the browser. The page tells the customer to call 204-777-6590 or email info@mb1call.ca.
 
+## Order board
+
+After the shop email succeeds, the same server route also posts the order to the MB1Call order board. The browser never calls the board. A board failure is logged on the server and does not change the customer result.
+
+On Vercel, add these two values as Secrets (Production and Preview). Do not commit them.
+
+| Name | What it is |
+| --- | --- |
+| `CRM_APP_TOKEN` | Grok Build team API key. Sent as `x-cursor-app-token`. |
+| `CRM_INTAKE_SECRET` | The CRM app secret `MB1CALL_INTAKE_SECRET`. Sent as `x-mb1call-intake-secret`. |
+
 ### Set this up in Microsoft (no coding)
 
 These steps follow the current Microsoft Learn guides linked below. You need someone who can register apps and grant admin consent, and someone who can run Exchange Online PowerShell if you lock the app to one mailbox.
