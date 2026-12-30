@@ -2,6 +2,7 @@ import { randomInt } from "node:crypto";
 import { products } from "@/lib/catalog";
 import { sendWebsiteOrderToCrm } from "@/lib/crm-intake";
 import { graphMailConfig, sendGraphMail, shopMailbox } from "@/lib/graph-mail";
+import { renderCustomerOrderEmail } from "@/lib/customer-email";
 import { cleanContact, renderOrderEmail } from "@/lib/order-message";
 import { estimateLines, isCanTier, type CartLineInput } from "@/lib/pricing";
 import { site } from "@/lib/site";
@@ -54,11 +55,10 @@ export async function POST(request: Request) {
     estimate: priced.estimate,
     audience: "shop",
   });
-  const customerText = renderOrderEmail({
+  const customerEmail = renderCustomerOrderEmail({
     reference,
     contact: contactResult.contact,
     estimate: priced.estimate,
-    audience: "customer",
   });
 
   if (!graphMailConfig()) {
@@ -99,7 +99,8 @@ export async function POST(request: Request) {
     to: contactResult.contact.email,
     replyTo: shopMailbox,
     subject: `We received your MB1Call order request ${reference}`,
-    text: customerText,
+    text: customerEmail.text,
+    html: customerEmail.html,
   });
 
   try {
