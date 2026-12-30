@@ -3,6 +3,8 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
   CUSTOMER_EMAIL_LOGO,
+  CUSTOMER_EMAIL_LOGO_HEIGHT,
+  CUSTOMER_EMAIL_LOGO_WIDTH,
   formatPhoneDisplay,
   renderCustomerOrderEmail,
 } from "../src/lib/customer-email.ts";
@@ -49,6 +51,13 @@ test("customer email is branded HTML with a matching plain-text alternative", ()
   assert.match(email.html, /Thanks, Jane Doe — we got your order request/);
   assert.match(email.html, /Reference MB-20261230-AB12/);
   assert.match(email.html, new RegExp(CUSTOMER_EMAIL_LOGO.replaceAll(".", "\\.")));
+  assert.match(email.html, new RegExp(`width="${CUSTOMER_EMAIL_LOGO_WIDTH}"`));
+  assert.match(email.html, new RegExp(`height="${CUSTOMER_EMAIL_LOGO_HEIGHT}"`));
+  assert.match(email.html, /bgcolor="#000000"/);
+  assert.match(email.html, /background-color:#000000/);
+  assert.doesNotMatch(email.html, /background:#/);
+  assert.doesNotMatch(email.html, /prefers-color-scheme/);
+  assert.doesNotMatch(email.html, /logo-onDark/);
   assert.match(email.html, /#ff8800/);
   assert.match(email.html, /Barlow/);
   assert.match(email.html, /Fluo TP/);
@@ -101,6 +110,16 @@ test("shop email stays the existing plain-text layout", () => {
   assert.match(shop, /Range: \$\{line\.groupLabel\}/);
   assert.match(shop, /Every line has an estimated price/);
   assert.equal(formatPhoneDisplay("2045550100"), "204-555-0100");
+});
+
+test("email header logo is an opaque black PNG", () => {
+  const png = readFileSync(
+    new URL("../public/email/mb1call-logo-email.png", import.meta.url),
+  );
+  assert.equal(png.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
+  assert.equal(png[25], 2, "PNG colour type must be RGB, with no alpha");
+  assert.equal(png.readUInt32BE(16), 336);
+  assert.equal(png.readUInt32BE(20), 277);
 });
 
 test("order route sends HTML only on the customer copy", () => {

@@ -4,7 +4,9 @@ import type { Estimate, EstimatedLine } from "./pricing";
 import { site } from "./site";
 
 export const CUSTOMER_EMAIL_LOGO =
-  "https://mb1call.ca/media/logos/logo-onDark.png";
+  "https://mb1call.ca/email/mb1call-logo-email.png";
+export const CUSTOMER_EMAIL_LOGO_WIDTH = 168;
+export const CUSTOMER_EMAIL_LOGO_HEIGHT = 139;
 
 const FONT = "Barlow, Arial, Helvetica, sans-serif";
 const DISPLAY = "'Barlow Condensed', Arial, Helvetica, sans-serif";
@@ -133,8 +135,8 @@ function renderCustomerHtml({
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <meta name="supported-color-schemes" content="light dark">
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light">
   <title>We received your MB1Call order request ${escapeHtml(reference)}</title>
   <!--[if mso]>
   <style type="text/css">
@@ -142,14 +144,20 @@ function renderCustomerHtml({
   </style>
   <![endif]-->
 </head>
-<body style="margin:0;padding:0;background:#efeae3;">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#efeae3;">
+<body style="margin:0;padding:0;background-color:#efeae3;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#efeae3" style="background-color:#efeae3;">
     <tr>
-      <td align="center" style="padding:24px 12px;">
-        <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#ffffff;">
+      <td align="center" bgcolor="#efeae3" style="padding:24px 12px;background-color:#efeae3;">
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:600px;background-color:#ffffff;">
           <tr>
-            <td style="background:#000000;padding:22px 24px;border-bottom:4px solid #ff8800;">
-              <img src="${CUSTOMER_EMAIL_LOGO}" width="168" alt="MB1Call" style="display:block;width:168px;max-width:70%;height:auto;border:0;">
+            <td bgcolor="#000000" style="background-color:#000000;padding:0;border-bottom:4px solid #ff8800;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#000000" style="background-color:#000000;">
+                <tr>
+                  <td bgcolor="#000000" style="background-color:#000000;padding:22px 24px;">
+                    <img src="${CUSTOMER_EMAIL_LOGO}" width="${CUSTOMER_EMAIL_LOGO_WIDTH}" height="${CUSTOMER_EMAIL_LOGO_HEIGHT}" alt="MB1Call" style="display:block;width:${CUSTOMER_EMAIL_LOGO_WIDTH}px;height:${CUSTOMER_EMAIL_LOGO_HEIGHT}px;border:0;">
+                  </td>
+                </tr>
+              </table>
             </td>
           </tr>
           <tr>
@@ -161,7 +169,7 @@ function renderCustomerHtml({
             <td style="padding:0 24px 20px;">
               <table role="presentation" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  <td style="background:#ff8800;color:#000000;font-family:${FONT};font-size:13px;font-weight:700;letter-spacing:0.04em;padding:8px 12px;">
+                  <td bgcolor="#ff8800" style="background-color:#ff8800;color:#000000;font-family:${FONT};font-size:13px;font-weight:700;letter-spacing:0.04em;padding:8px 12px;">
                     Reference ${escapeHtml(reference)}
                   </td>
                 </tr>
@@ -236,7 +244,7 @@ function renderCustomerHtml({
             </td>
           </tr>
           <tr>
-            <td style="background:#000000;padding:20px 24px;border-top:4px solid #ff8800;font-family:${FONT};font-size:13px;line-height:20px;color:#f6f3ee;">
+            <td bgcolor="#000000" style="background-color:#000000;padding:20px 24px;border-top:4px solid #ff8800;font-family:${FONT};font-size:13px;line-height:20px;color:#f6f3ee;">
               ${escapeHtml(site.legalName)}<br>
               ${escapeHtml(site.address.line)}<br>
               <a href="tel:${site.phoneTel}" style="color:#ff8800;text-decoration:none;">${escapeHtml(site.phoneDisplay)}</a><br>
