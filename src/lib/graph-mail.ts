@@ -28,41 +28,112 @@ export async function sendGraphMail({
   replyTo,
   subject,
   text,
+  html,
 }: {
   to: string;
   replyTo: string;
   subject: string;
   text: string;
+  html?: string;
 }) {
   const config = graphMailConfig();
   if (!config) return { ok: false as const, reason: "not_configured" as const };
 
   try {
     const token = await accessToken(config);
-    const response = await fetch(
-      `https://graph.microsoft.com/v1.0/users/${encodeURIComponent(config.sender)}/sendMail`,
-      {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${token}`,
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          message: {
-            subject,
-            body: { contentType: "Text", content: text },
-            toRecipients: [{ emailAddress: { address: to } }],
-            replyTo: [{ emailAddress: { address: replyTo } }],
+    const response = html
+      ? await fetch(
+          `https://graph.microsoft.com/v1.0/users/${encodeURIComponent(config.sender)}/sendMail`,
+          {
+            method: "POST",
+            headers: {
+              Authorization: `Bearer ${token}`,
+              "Content-Type": "text/plain",
+            },
+            body: Buffer.from(
+              buildMultipartEmail({
+                from: config.sender,
+                to,
+                replyTo,
+                subject,
+                text,
+                html,
+              }),
+            ).toString("base64"),
+            signal: AbortSignal.timeout(12_000),
           },
-          saveToSentItems: true,
-        }),
-        signal: AbortSignal.timeout(12_000),
-      },
-    );
+        )
+      : await fetch(
+          `https://graph.microsoft.com/v1.0/users/${encodeURIComponent(config.sender)}/sendMail`,
+          {
+            method: "POST",
+            headers: {
+              Authorization: `Bearer ${token}`,
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+              message: {
+                subject,
+                body: { contentType: "Text", content: text },
+                toRecipients: [{ emailAddress: { address: to } }],
+                replyTo: [{ emailAddress: { address: replyTo } }],
+              },
+              saveToSentItems: true,
+            }),
+            signal: AbortSignal.timeout(12_000),
+          },
+        );
     return { ok: response.status === 202 || response.ok };
   } catch {
     return { ok: false as const, reason: "send_failed" as const };
   }
+}
+
+export function buildMultipartEmail({
+  from,
+  to,
+  replyTo,
+  subject,
+  text,
+  html,
+}: {
+  from: string;
+  to: string;
+  replyTo: string;
+  subject: string;
+  text: string;
+  html: string;
+}) {
+  const boundary = `mb1call-${Date.now().toString(36)}`;
+  return [
+    `From: ${from}`,
+    `To: ${to}`,
+    `Reply-To: ${replyTo}`,
+    `Subject: ${encodeHeader(subject)}`,
+    "MIME-Version: 1.0",
+    `Content-Type: multipart/alternative; boundary="${boundary}"`,
+    "",
+    `--${boundary}`,
+    'Content-Type: text/plain; charset="UTF-8"',
+    "Content-Transfer-Encoding: base64",
+    "",
+    wrapBase64(text),
+    `--${boundary}`,
+    'Content-Type: text/html; charset="UTF-8"',
+    "Content-Transfer-Encoding: base64",
+    "",
+    wrapBase64(html),
+    `--${boundary}--`,
+    "",
+  ].join("\r\n");
+}
+
+function encodeHeader(value: string) {
+  return `=?UTF-8?B?${Buffer.from(value).toString("base64")}?=`;
+}
+
+function wrapBase64(value: string) {
+  return Buffer.from(value, "utf8").toString("base64").replace(/(.{76})/g, "$1\r\n");
 }
 
 async function accessToken(config: GraphConfig) {
