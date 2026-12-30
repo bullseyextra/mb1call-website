@@ -73,9 +73,15 @@ export function Footer() {
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <div className="flex gap-4">
+          <div className="flex flex-wrap gap-x-4 gap-y-2">
             <Link href="/privacy" className="hover:text-white">
               Privacy
+            </Link>
+            <Link href="/crm-terms" className="hover:text-white">
+              CRM terms
+            </Link>
+            <Link href="/crm-privacy" className="hover:text-white">
+              CRM privacy
             </Link>
             <Link href="/about" className="hover:text-white">
               About
