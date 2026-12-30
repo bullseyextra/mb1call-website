@@ -1,5 +1,6 @@
 import { randomInt } from "node:crypto";
 import { products } from "@/lib/catalog";
+import { sendWebsiteOrderToCrm } from "@/lib/crm-intake";
 import { graphMailConfig, sendGraphMail, shopMailbox } from "@/lib/graph-mail";
 import { cleanContact, renderOrderEmail } from "@/lib/order-message";
 import { estimateLines, isCanTier, type CartLineInput } from "@/lib/pricing";
@@ -100,6 +101,16 @@ export async function POST(request: Request) {
     subject: `We received your MB1Call order request ${reference}`,
     text: customerText,
   });
+
+  try {
+    await sendWebsiteOrderToCrm({
+      reference,
+      contact: contactResult.contact,
+      estimate: priced.estimate,
+    });
+  } catch {
+    console.error("CRM intake failed.", { reference, reason: "unexpected" });
+  }
 
   return Response.json({
     ok: true,
